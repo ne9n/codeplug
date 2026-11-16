@@ -1,0 +1,3287 @@
+No.,Radio ID,Name,Call Type,Call Alert
+1,101,Tac-101,Group Call,None
+2,102,Tac-102,Group Call,None
+3,103,Tac 103,Group Call,None
+4,104,Tac-104,Group Call,None
+5,105,Tac-105,Group Call,None
+6,106,Tac-106,Group Call,None
+7,107,Tac-107,Group Call,None
+8,108,Tac-108,Group Call,None
+9,109,Tac-109,Group Call,None
+10,110,North America,Group Call,None
+11,111,Europe,Group Call,None
+12,112,Asia Pacific,Group Call,None
+13,113,World Wide English,Group Call,None
+14,114,World Wide,Group Call,None
+15,115,HAM BAND HOOK UP,Group Call,None
+16,116,United Kingdom,Group Call,None
+17,117,THE HF/MESHTASTIC MASH,Group Call,None
+18,118,LUSOFONA (Echolink),Group Call,None
+19,119,The Complaint Department,Group Call,None
+20,120,N4LLC Allstar HUB,Group Call,None
+21,121,UK 1 to 1 Chats,Group Call,None
+22,122,Fun House Chat,Group Call,None
+23,123,Trucker Talk,Group Call,None
+24,124,BlueDV/DudeStar,Group Call,None
+25,125,Drink Beer Get Drunk Talk DMR,Group Call,None
+26,126,Debate,Group Call,None
+27,127,KC1MAC,Group Call,None
+28,128,Network Radios,Group Call,None
+29,129,DMR-Current Events-Emcomm,Group Call,None
+30,130,TGIF SKYWARN,Group Call,None
+31,131,Pirate Signal Broadcasting,Group Call,None
+32,132,Connecticut,Group Call,None
+33,133,133,Group Call,None
+34,134,TGIF 24/7 lounge,Group Call,None
+35,135,Northern New Mexico,Group Call,None
+36,136,Japan 136,Group Call,None
+37,137,NRT JPN Group,Group Call,None
+38,138,XLX138 XNexus Thailand,Group Call,None
+39,139,Kingman Arizona,Group Call,None
+40,140,Ham Projects,Group Call,None
+41,141,US Australia Mateship,Group Call,None
+42,142,W6MDA Talk Group,Group Call,None
+43,143,Ham Support,Group Call,None
+44,144,Allstar Echolink Connection,Group Call,None
+45,145,NFLARC,Group Call,None
+46,146,Computer Lounge,Group Call,None
+47,147,TG IND,Group Call,None
+48,148,XLX148 Thailand,Group Call,None
+49,149,XLX149 Thailand,Group Call,None
+50,150,SSTV,Group Call,None
+51,151,Wild West Amateur Radio Club,Group Call,None
+52,152,Beginners Lounge,Group Call,None
+53,153,FRANKLIN MOUNTAIN DIGITAL,Group Call,None
+54,154,HELLAS - MAGNESIA,Group Call,None
+55,155,Caldwell County Severe WeatherNet,Group Call,None
+56,156,Lenoir Amateur Radio Group,Group Call,None
+57,157,Caldwell County AUXCOMM,Group Call,None
+58,158,HELLAS-29250MHz FM,Group Call,None
+59,159,Iu7nlw,Group Call,None
+60,160,Urban Ops,Group Call,None
+61,161,West Indies,Group Call,None
+62,162,Campfire Chat,Group Call,None
+63,163,Bluegrass Kentucky SkyWarn,Group Call,None
+64,164,K4FSG,Group Call,None
+65,165,XLX165-DIGITAL VOICE GREECE,Group Call,None
+66,166,Route 66,Group Call,None
+67,167,dragon dragon dragon,Group Call,None
+68,168,Owariasahi Aichi DMR digipeater (i-ro-ha),Group Call,None
+69,169,PacNW WA Hams,Group Call,None
+70,170,The Gentlemans Club HF DX Group,Group Call,None
+71,171,DX WORLD-WIDE,Group Call,None
+72,172,11 Cats,Group Call,None
+73,173,New Ham Elmer's Shack,Group Call,None
+74,174,American Weather Spotters,Group Call,None
+75,175,JDCC Group,Group Call,None
+76,176,ORLANDO FLORIDA MEET UP,Group Call,None
+77,177,Spiritual Thetahealing Worldwide,Group Call,None
+78,178,Buxton Radio Club,Group Call,None
+79,180,CRARC,Group Call,None
+80,181,Old Buzzards,Group Call,None
+81,182,ATV (All Terrain Vehicles),Group Call,None
+82,183,CPS - Radio Code Plug software,Group Call,None
+83,184,Alliance Network,Group Call,None
+84,186,Klamath County CERT,Group Call,None
+85,187,BoneHead Digital,Group Call,None
+86,188,dragon dragon dragon,Group Call,None
+87,189,189,Group Call,None
+88,190,NWPA DMR,Group Call,None
+89,191,Photography,Group Call,None
+90,192,DEJIPIKEN,Group Call,None
+91,193,Bate papo,Group Call,None
+92,194,Hitachi AllStarLink,Group Call,None
+93,195,N.Va I-95 and Surrounding Area TG,Group Call,None
+94,196,QuadNet Tech Chat,Group Call,None
+95,197,GR DMR to YSF,Group Call,None
+96,198,Gen-X Remembered,Group Call,None
+97,199,Ham Radio Works,Group Call,None
+98,200,Suffolk Ham Works,Group Call,None
+99,201,Testing/Experimentation,Group Call,None
+100,202,Testing/Experimentation,Group Call,None
+101,203,Florida Skywarn spotters network,Group Call,None
+102,204,IMAS-LINK,Group Call,None
+103,205,Elevated RF,Group Call,None
+104,206,BELGIUM MAIN TALKGROUP,Group Call,None
+105,207,Northern Maine Group,Group Call,None
+106,208,North Idaho Network,Group Call,None
+107,209,Oregon ARES,Group Call,None
+108,210,Bridgecom Systems Users,Group Call,None
+109,211,HELLAS CQ Zone - DX HF Net,Group Call,None
+110,212,NRT2 JPN Group,Group Call,None
+111,213,Los Angeles California,Group Call,None
+112,214,Southern Pennsylvania Amateur Radio Club,Group Call,None
+113,215,Philadelphia,Group Call,None
+114,216,216,Group Call,None
+115,217,Ham Radio Society of Catalonia,Group Call,None
+116,218,Klamath Basin Amateur Radio Association,Group Call,None
+117,219,Ham Vegas,Group Call,None
+118,220,KC5T 220Mhz,Group Call,None
+119,221,Sherlock Hams,Group Call,None
+120,222,CERT-SPAIN,Group Call,None
+121,223,FreeDMR-ITALY,Group Call,None
+122,224,Amateur Television Network,Group Call,None
+123,225,Sapporo Japan,Group Call,None
+124,226,Romania,Group Call,None
+125,227,NA0D,Group Call,None
+126,228,Switzerland,Group Call,None
+127,229,DMR in KIJ,Group Call,None
+128,230,OK1KKY,Group Call,None
+129,231,North Ottawa Amateur Radio Club (NOARC),Group Call,None
+130,232,Austria,Group Call,None
+131,233,233,Group Call,None
+132,234,UK Leicestersire,Group Call,None
+133,235,235 Alive,Group Call,None
+134,236,HamCam,Group Call,None
+135,237,CQ-WORLD,Group Call,None
+136,238,Denmark,Group Call,None
+137,239,URF401 RI Bridge,Group Call,None
+138,240,Sweden,Group Call,None
+139,241,Pacific Communications,Group Call,None
+140,242,NORWAY,Group Call,None
+141,243,Hitachi ASL3 XLX245-T DMR-Bridge 2,Group Call,None
+142,244,South Devon Radio Club G4SSD,Group Call,None
+143,245,Hitachi Digipeater,Group Call,None
+144,246,STARFIELD ARC,Group Call,None
+145,247,UK RAGCHEW,Group Call,None
+146,248,LincsLink,Group Call,None
+147,249,Possum Lodge,Group Call,None
+148,250,CCARS,Group Call,None
+149,252,Northeast NC,Group Call,None
+150,253,KC3YWT,Group Call,None
+151,254,Pi-Star,Group Call,None
+152,255,HAM Radio Suratthani,Group Call,None
+153,256,WX4ALA TG256,Group Call,None
+154,257,ACB Radio Amateurs,Group Call,None
+155,258,KW4U hangout,Group Call,None
+156,259,AICHI DIDITAL RADIO ASSOCIATION,Group Call,None
+157,260,Poland,Group Call,None
+158,261,PU2RZV QRVP,Group Call,None
+159,262,GGM Radio,Group Call,None
+160,265,SCARSVOIP,Group Call,None
+161,267,pasola club,Group Call,None
+162,268,Portugal Nacional,Group Call,None
+163,269,BASS/Crappie Fishing,Group Call,None
+164,270,Johnston Amateur Radio Society,Group Call,None
+165,271,Hertz + Daggers,Group Call,None
+166,272,Colorado Repeater Association,Group Call,None
+167,275,Prepping-Preparing-Everyday Carry Gear,Group Call,None
+168,276,Southwestern Virginia,Group Call,None
+169,277,Yokohama Bayside Radio,Group Call,None
+170,278,Malta,Group Call,None
+171,281,Sandbar Nation,Group Call,None
+172,284,Bulgaria,Group Call,None
+173,286,Turkey,Group Call,None
+174,287,North New Jersey,Group Call,None
+175,288,Faroe Islands,Group Call,None
+176,289,Iwaki289,Group Call,None
+177,290,YSF_America_Link,Group Call,None
+178,293,P25 talk,Group Call,None
+179,294,Makedonija,Group Call,None
+180,295,Digital Watering Hole,Group Call,None
+181,296,Hitachi Digipeater (VHF),Group Call,None
+182,297,TG297,Group Call,None
+183,300,The Cigar Lounge,Group Call,None
+184,302,Canada Wide,Group Call,None
+185,303,NorvinHamclub,Group Call,None
+186,304,Welcome to the 304,Group Call,None
+187,305,HAM and IT,Group Call,None
+188,306,Appalachian-Weather-WV-1,Group Call,None
+189,307,Wyoming,Group Call,None
+190,308,The Palmetto Campfire Chat,Group Call,None
+191,309,Western Illinois,Group Call,None
+192,310,InterConnection Enjoy Room,Group Call,None
+193,311,Japanese TGIF 311,Group Call,None
+194,312,West Central Florida,Group Call,None
+195,313,Ogemaw County ARES RACES Group,Group Call,None
+196,314,PA CREW,Group Call,None
+197,315,FCARCNC,Group Call,None
+198,317,Indy 317,Group Call,None
+199,318,Michigan,Group Call,None
+200,319,YLSystem,Group Call,None
+201,320,QuadNet Array,Group Call,None
+202,321,1776,Group Call,None
+203,322,Link dei due golfi,Group Call,None
+204,323,California State (323),Group Call,None
+205,324,Gulfcoast Amateur Radio Club,Group Call,None
+206,325,FreeSTAR Worldwide,Group Call,None
+207,326,Fireside Radio Network,Group Call,None
+208,327,Side by Side Chat,Group Call,None
+209,328,Thin Blue Line Users,Group Call,None
+210,329,Skymira-Demo,Group Call,None
+211,330,Puerto Rico,Group Call,None
+212,333,Pecos County ARC,Group Call,None
+213,334,Mexico,Group Call,None
+214,335,Roach Radio,Group Call,None
+215,340,USVI,Group Call,None
+216,341,XLX341,Group Call,None
+217,343,Southern Auxcomm Amateur Radio Group,Group Call,None
+218,344,WM7C,Group Call,None
+219,345,Rockingham Co NC ARC,Group Call,None
+220,347,Digital Advance,Group Call,None
+221,349,HKC IRC,Group Call,None
+222,350,KOTA-LINK,Group Call,None
+223,351,ATEAM,Group Call,None
+224,352,Friendliest Repeater Link,Group Call,None
+225,353,Nixa (NPS),Group Call,None
+226,354,Big Kahuna's House,Group Call,None
+227,356,Digital Learning Net,Group Call,None
+228,357,All Freemasons Worldwide,Group Call,None
+229,358,CSRA TALK,Group Call,None
+230,359,TG_359,Group Call,None
+231,360,Ferndale ACS,Group Call,None
+232,361,ORLANDO_FLORIDA_XLX361E/YSF361/ALLSTAR510401/,Group Call,None
+233,363,N4HHD - Henk,Group Call,None
+234,365,TGIF365,Group Call,None
+235,366,Porkies,Group Call,None
+236,367,Bottomdwellers,Group Call,None
+237,368,Cuba TGIF Group,Group Call,None
+238,369,FusionNet,Group Call,None
+239,370,RESENHA DIGITAL,Group Call,None
+240,373,TGIF 373,Group Call,None
+241,374,Trinidad and Tobago,Group Call,None
+242,377,PARC RADIO,Group Call,None
+243,381,M7TNO,Group Call,None
+244,386,Digital Voice DMR,Group Call,None
+245,390,W4JMD NC 390,Group Call,None
+246,391,W4JMD NC 390+123,Group Call,None
+247,392,W4JMD 390+123,Group Call,None
+248,399,Cardinal Talk Mesa AZ XLX399,Group Call,None
+249,400,UAV Talk,Group Call,None
+250,401,Anytone 578 &amp; 878,Group Call,None
+251,402,Northeast Nebraska,Group Call,None
+252,403,N3LF Mid TN,Group Call,None
+253,404,404 Not Found,Group Call,None
+254,405,Lake Royale NC,Group Call,None
+255,406,Studio B,Group Call,None
+256,407,Outer Banks NC,Group Call,None
+257,409,Lake Sam Rayburn TX,Group Call,None
+258,410,Eastern NC,Group Call,None
+259,411,The Carolinas,Group Call,None
+260,412,Raleigh,Group Call,None
+261,413,Sri Lanka Amateur Radio Group DMR+,Group Call,None
+262,414,41 for Freedom,Group Call,None
+263,415,The 415,Group Call,None
+264,416,The 416,Group Call,None
+265,417,Elarz,Group Call,None
+266,419,Kuwait,Group Call,None
+267,420,420 Super Freq Digital/Special K,Group Call,None
+268,421,CITMIL,Group Call,None
+269,422,dragon-dragon-dragon,Group Call,None
+270,424,K6KCP jimlips,Group Call,None
+271,425,Israel Network,Group Call,None
+272,426,Bahrain A92AA,Group Call,None
+273,431,W5CBT Group,Group Call,None
+274,432,Jedi Signal Corps,Group Call,None
+275,433,(eXit 91) AB6FD Brad,Group Call,None
+276,434,CVILLE,Group Call,None
+277,437,RAF Ramsbury,Group Call,None
+278,440,Carolina 440,Group Call,None
+279,441,Camp Lejeune NC,Group Call,None
+280,442,C 440 CHAT 2,Group Call,None
+281,443,Northeast Hike &amp; Camp,Group Call,None
+282,444,Twin Rivers Amateur Radio Club,Group Call,None
+283,445,445 Alive,Group Call,None
+284,450,(TPRFN) Packet Radio Forwarding Network,Group Call,None
+285,451,Blue Knights International LE Motorcycle Club,Group Call,None
+286,452,VIETNAM,Group Call,None
+287,454,PR-RAW/RARE/SMOKED,Group Call,None
+288,455,PR Smoke House,Group Call,None
+289,456,Storm Chasers and Spotters,Group Call,None
+290,459,4040290,Group Call,None
+291,460,China Internet,Group Call,None
+292,461,China 461 TGIF,Group Call,None
+293,463,Koinonia,Group Call,None
+294,466,Bluestone Amateur Radio Club,Group Call,None
+295,469,DFW Metro,Group Call,None
+296,470,Bangladesh TGIF,Group Call,None
+297,473,AllStarLink DAB+ World Discussion,Group Call,None
+298,479,Arkansas Baptist Disaster Relief,Group Call,None
+299,484,Ave Maria,Group Call,None
+300,485,W4CQ digital system,Group Call,None
+301,488,Amateur Satellites,Group Call,None
+302,490,EastCoast Chat,Group Call,None
+303,500,W6LIE,Group Call,None
+304,501,BBQ,Group Call,None
+305,502,GUATEMALA,Group Call,None
+306,503,El Salvador,Group Call,None
+307,504,CAJAN NATION LINKED,Group Call,None
+308,505,Santa Fe,Group Call,None
+309,508,New England Roundtable,Group Call,None
+310,509,Washington State,Group Call,None
+311,510,Indonesian Amateur,Group Call,None
+312,511,Dayton Ohio,Group Call,None
+313,512,xplane12 and ms2020 flights,Group Call,None
+314,513,Outdoors Michigan,Group Call,None
+315,514,JP7FSO_room,Group Call,None
+316,515,PILIPINAS 515,Group Call,None
+317,517,RadioSC D-STAR and URF517 Multimode,Group Call,None
+318,518,ADK,Group Call,None
+319,520,Northern Neck Virginia,Group Call,None
+320,523,Metamucil Guys,Group Call,None
+321,525,Montrose Amateur Radio Club,Group Call,None
+322,527,SWCRS Southwest Community Radio System,Group Call,None
+323,529,Miami CQ-DX Hub,Group Call,None
+324,530,New Zealand ZL,Group Call,None
+325,531,8075AMC,Group Call,None
+326,545,Twisted Minds Radio,Group Call,None
+327,550,Calumet Radio Group,Group Call,None
+328,555,Beekeepers,Group Call,None
+329,556,ARFCOMM,Group Call,None
+330,559,Central Valley CA USA,Group Call,None
+331,565,DMR Talk,Group Call,None
+332,573,NC East,Group Call,None
+333,575,Southern New Mexico,Group Call,None
+334,577,myGMRS,Group Call,None
+335,578,SW OHIO,Group Call,None
+336,579,579 Interlink,Group Call,None
+337,585,Western New York,Group Call,None
+338,589,Science Talk,Group Call,None
+339,592,Guyana TG7592,Group Call,None
+340,595,KD0KAH P25,Group Call,None
+341,599,Radio Bug,Group Call,None
+342,600,Rio Rancho NM,Group Call,None
+343,601,Magnolia Link,Group Call,None
+344,602,West Valley DMR,Group Call,None
+345,603,GS Radio Club,Group Call,None
+346,604,TGIF MAROC,Group Call,None
+347,605,TGIF Digital youth net,Group Call,None
+348,606,Southeastern Kentutcky,Group Call,None
+349,607,Ham Radio Community,Group Call,None
+350,608,Multi conferenza Roma Napoli,Group Call,None
+351,609,AREA 609,Group Call,None
+352,610,Zone of action DMR Ocala FL,Group Call,None
+353,611,Radio Corner,Group Call,None
+354,612,Drones,Group Call,None
+355,613,Ottawa The National Capital TG 613,Group Call,None
+356,614,Rick's Private TG,Group Call,None
+357,615,Table of Wisdom,Group Call,None
+358,616,HAMS USA Spanish,Group Call,None
+359,618,618Comms,Group Call,None
+360,619,Hide,Group Call,None
+361,623,Space Coast Florida Area,Group Call,None
+362,625,XLX625 CQ-Michigan,Group Call,None
+363,629,Patriots Corner Lowcountry Way,Group Call,None
+364,631,W2YMM_HUB,Group Call,None
+365,634,Yamanashi-EMR,Group Call,None
+366,637,W6IDK,Group Call,None
+367,638,WP4QPP-PR,Group Call,None
+368,640,DMR Support,Group Call,None
+369,650,CaribLink,Group Call,None
+370,654,N2FED Multi-Mode Repeater System,Group Call,None
+371,661,Tehachapi CA,Group Call,None
+372,662,DixieDMR,Group Call,None
+373,664,DAD TALK NET,Group Call,None
+374,665,TGIF HamCation Group,Group Call,None
+375,666,HAMS &amp; the Paranormal,Group Call,None
+376,676,520 Hooligans,Group Call,None
+377,677,Park2Park Network,Group Call,None
+378,678,678,Group Call,None
+379,681,PREPPERS GROUP NET,Group Call,None
+380,690,KOOLBEANZ 69ZERO GROUP,Group Call,None
+381,692,WP4QPZ-R,Group Call,None
+382,693,QQ-NET,Group Call,None
+383,696,URS Ottawa Ontario Amateur Radio Club,Group Call,None
+384,700,Albuquerque NM,Group Call,None
+385,701,OPLive Live PD,Group Call,None
+386,702,702,Group Call,None
+387,704,Carolina Storm Spotters,Group Call,None
+388,705,PeterboroughARC,Group Call,None
+389,706,Dogpound,Group Call,None
+390,707,Rural Minnesota,Group Call,None
+391,708,North Dakota,Group Call,None
+392,709,Fargo ND,Group Call,None
+393,710,Nicaragua,Group Call,None
+394,711,The Las Vegas Connection,Group Call,None
+395,712,Costa Rica,Group Call,None
+396,713,Houston Metro,Group Call,None
+397,715,Nakoso,Group Call,None
+398,716,Peru,Group Call,None
+399,717,DMR-717,Group Call,None
+400,718,The Fusion Net,Group Call,None
+401,720,Colorado 720 Interlink,Group Call,None
+402,721,OZARC NET,Group Call,None
+403,724,Brazil,Group Call,None
+404,725,SALA DOS BRASILEIROS,Group Call,None
+405,726,Alamo City TGIF,Group Call,None
+406,727,Illinois Search and Rescue,Group Call,None
+407,728,South Florida,Group Call,None
+408,730,Chile,Group Call,None
+409,732,ZONA HJ Y HK,Group Call,None
+410,733,PINELLAS,Group Call,None
+411,734,MCC VENEZUELA,Group Call,None
+412,735,BuddingHams,Group Call,None
+413,737,Flight Simulator Enthusiasts,Group Call,None
+414,738,VU2HS,Group Call,None
+415,740,Drinking Water Operator Network,Group Call,None
+416,741,SevenFortyOne,Group Call,None
+417,744,BAY AREA RADIO CLUB,Group Call,None
+418,747,ADS-B Planespotting,Group Call,None
+419,750,Gaston County ARES,Group Call,None
+420,753,KARG North Grenville,Group Call,None
+421,754,SC-HoneyBadgers,Group Call,None
+422,755,NTX Texoma,Group Call,None
+423,756,Ham Radio Life,Group Call,None
+424,757,Southeastern Virginia,Group Call,None
+425,758,YYG 758,Group Call,None
+426,761,TAZ 625,Group Call,None
+427,762,Hammocks and Overlanding,Group Call,None
+428,765,AZ Cacti,Group Call,None
+429,767,Airline Pilots,Group Call,None
+430,772,Team Coast Guard,Group Call,None
+431,781,GB7XN,Group Call,None
+432,784,ST VINCENT,Group Call,None
+433,786,The Other Perspective,Group Call,None
+434,787,MS Flight Simulator 2020,Group Call,None
+435,788,The Big Kahuna,Group Call,None
+436,789,SCARC OPS,Group Call,None
+437,791,FTS EHIME HAM CLUB,Group Call,None
+438,797,TexasGMRS Network,Group Call,None
+439,798,BOYSCOUT TOKYO KITA1,Group Call,None
+440,799,hamradiohack,Group Call,None
+441,800,Central Indiana D M R,Group Call,None
+442,801,MI-UT Link,Group Call,None
+443,802,Ham Garage,Group Call,None
+444,803,Satellite Busters Garage,Group Call,None
+445,805,US-RocketCity-AL,Group Call,None
+446,806,TG Group 806,Group Call,None
+447,807,Kanto  VoIP Network,Group Call,None
+448,808,808,Group Call,None
+449,809,Chruch Security,Group Call,None
+450,810,All-R-WELCOME,Group Call,None
+451,811,Oakland County Skywarn,Group Call,None
+452,812,Kids on the air KOTA,Group Call,None
+453,813,Good Old Boys MI,Group Call,None
+454,814,Western Pennsylvania DMR,Group Call,None
+455,815,Fun Machine Linked Repeater System,Group Call,None
+456,818,XLX818,Group Call,None
+457,819,CCO,Group Call,None
+458,820,HumberLink 820,Group Call,None
+459,823,XLX823,Group Call,None
+460,824,Lids of Discord,Group Call,None
+461,825,NWMG,Group Call,None
+462,826,MK&amp;S ham club,Group Call,None
+463,828,WNC-link,Group Call,None
+464,831,Santa Cruz,Group Call,None
+465,834,Tokai Degital communication Ham Club,Group Call,None
+466,835,Catskill Hamsters,Group Call,None
+467,838,Overland Bound 6556,Group Call,None
+468,839,Outlaws Radio Network,Group Call,None
+469,840,Prepper Radio Network,Group Call,None
+470,841,ORN Special Operations,Group Call,None
+471,842,United States Radio Club,Group Call,None
+472,843,Grand Strand Talk,Group Call,None
+473,845,Ham and Tech,Group Call,None
+474,846,POTA Home,Group Call,None
+475,847,North Shore Hamsters,Group Call,None
+476,850,Florida Panhandle Ragchew,Group Call,None
+477,851,ZMR Group 851,Group Call,None
+478,852,LONG ISLAND DMR NETWORK,Group Call,None
+479,855,Casa Grande-Maricopa MARA,Group Call,None
+480,863,Hardee County FL Radio Group,Group Call,None
+481,864,SC Upstate,Group Call,None
+482,865,Knoxville Digital Group,Group Call,None
+483,868,dragon dragon dragon,Group Call,None
+484,869,Paranormal Net,Group Call,None
+485,870,The Arkansas Round Table,Group Call,None
+486,872,Right Wing Politics,Group Call,None
+487,880,NeoLink,Group Call,None
+488,886,Dragons upon dragons upon dragons,Group Call,None
+489,888,Mike's Playhouse,Group Call,None
+490,889,Lucky LMR,Group Call,None
+491,890,89 Radio Club JAPAN,Group Call,None
+492,893,893 Net Japan,Group Call,None
+493,900,ZMR Group 900,Group Call,None
+494,901,Memphis TN Metro,Group Call,None
+495,902,900 MHz,Group Call,None
+496,903,TARA-TAC,Group Call,None
+497,904,Atrandom-Kure Hiroshima 904,Group Call,None
+498,906,KC8NWS Yooper Amateur Radio Club,Group Call,None
+499,907,JOTA,Group Call,None
+500,909,Samson Collective,Group Call,None
+501,910,Cape Fear Amateur Radio Society,Group Call,None
+502,911,Emergencias Zello,Group Call,None
+503,912,GRANADA,Group Call,None
+504,913,KF0RIZ Digital Cross Mode,Group Call,None
+505,915,WW-Portuguese,Group Call,None
+506,916,kettering and Distric Amateur radio Society,Group Call,None
+507,918,Tulsa Oklahoma Metro,Group Call,None
+508,919,OCRA (NC),Group Call,None
+509,925,COTA,Group Call,None
+510,927,Maryland Crab Cakes Hub,Group Call,None
+511,928,The Kingman's Table,Group Call,None
+512,930,PAN HELLENIC,Group Call,None
+513,931,ARESMCTN,Group Call,None
+514,932,Decamps,Group Call,None
+515,934,Kawaguchi 934ch,Group Call,None
+516,936,VARG,Group Call,None
+517,938,XLX138 Thailand,Group Call,None
+518,940,EMERGENCY DMR MAIN TAC,Group Call,None
+519,941,Sarasota and Manatee County Florida,Group Call,None
+520,945,The Parkway,Group Call,None
+521,946,K2FTS,Group Call,None
+522,949,JJ2ZAA Q-chan CQ,Group Call,None
+523,950,TG 950,Group Call,None
+524,951,IE,Group Call,None
+525,960,PWH-NorCal,Group Call,None
+526,961,Beirut,Group Call,None
+527,966,North country rag chew,Group Call,None
+528,970,Ole Virginia Hams,Group Call,None
+529,973,CEEN,Group Call,None
+530,974,974 ALT.,Group Call,None
+531,980,Lino's Corner,Group Call,None
+532,985,ARCCC Inc.,Group Call,None
+533,986,ctga,Group Call,None
+534,987,Tehachapi Area Radio Reflector,Group Call,None
+535,988,MidMichigan,Group Call,None
+536,989,BAARC / Bay City Michigan,Group Call,None
+537,993,BurningStarIV,Group Call,None
+538,994,G3AGM group reflector,Group Call,None
+539,995,BARTS Tucson-Cowpaddy-Fishook 995,Group Call,None
+540,997,NC3M Allstar HamVoip Digital Bridge,Group Call,None
+541,999,Italy,Group Call,None
+542,1000,DXMarathon,Group Call,None
+543,1001,Central Texas Crossroads,Group Call,None
+544,1004,Palm Springs / Coachella Valley,Group Call,None
+545,1007,Harley Hangout,Group Call,None
+546,1008,TAC 1007,Group Call,None
+547,1010,WWARC,Group Call,None
+548,1014,SWFL LEE,Group Call,None
+549,1015,Uk Digital Ham Radio Station,Group Call,None
+550,1017,M17 project,Group Call,None
+551,1020,RDC rede digital de comunicação,Group Call,None
+552,1021,Western Colorado Amateur Radio Club,Group Call,None
+553,1022,Northwest Colorado ARES Region 9,Group Call,None
+554,1023,SAILORTG,Group Call,None
+555,1024,Northeast Colorado ARES Region 3 District 3,Group Call,None
+556,1025,Georgia Tacnet 1025,Group Call,None
+557,1033,The Scanner Junkies,Group Call,None
+558,1050,NC3M DMR-YSF Bridge,Group Call,None
+559,1055,Oeiras,Group Call,None
+560,1056,Guarda 1056 Portugal,Group Call,None
+561,1059,(SWRClub),Group Call,None
+562,1097,NC3M Allstar ASL3 Digital Bridge,Group Call,None
+563,1102,Fire Rescue Talk,Group Call,None
+564,1105,US-D-Friends,Group Call,None
+565,1111,Cw morse code,Group Call,None
+566,1112,THE TONES,Group Call,None
+567,1113,DMR Friends,Group Call,None
+568,1114,STARFIELD,Group Call,None
+569,1115,D-Friends Network,Group Call,None
+570,1119,Knights Templar,Group Call,None
+571,1120,EMERGENCIAS ANDALUCIA,Group Call,None
+572,1122,Internet Hams,Group Call,None
+573,1129,Good Meat,Group Call,None
+574,1130,Free Style AMC,Group Call,None
+575,1138,Resistance Radio,Group Call,None
+576,1143,TGLLIRIA,Group Call,None
+577,1155,K4NCU The Underground,Group Call,None
+578,1169,Northern Maine TalkGroup,Group Call,None
+579,1173,Vegas Digi,Group Call,None
+580,1182,Lannom Family,Group Call,None
+581,1184,AARN Nets,Group Call,None
+582,1186,Portable Zero Contests,Group Call,None
+583,1196,Tim Miller Memorial Club,Group Call,None
+584,1198,RETASO ALLIED HAMS,Group Call,None
+585,1207,Mid Maine,Group Call,None
+586,1211,Cincinnati FM Club,Group Call,None
+587,1212,DAH DIT DAH,Group Call,None
+588,1213,EmpireNYARC,Group Call,None
+589,1218,JS1YTM Katsuura TANTAN,Group Call,None
+590,1222,West Alabama Hams,Group Call,None
+591,1223,STCARC,Group Call,None
+592,1225,Railfanning/heads up,Group Call,None
+593,1234,MAREMAGNUM,Group Call,None
+594,1251,Siquijor Island Philippines,Group Call,None
+595,1257,GB-LADAR,Group Call,None
+596,1259,Nature Coast Gigacycles,Group Call,None
+597,1260,M1ke users group,Group Call,None
+598,1277,LACDCS,Group Call,None
+599,1306,Old School Radio Society,Group Call,None
+600,1307,VK4 QLD Australia,Group Call,None
+601,1313,Motorcycle and 3 wheel talk,Group Call,None
+602,1316,Skywarn Oklahoma,Group Call,None
+603,1317,MAGNET-HF,Group Call,None
+604,1320,Kentucky Courage,Group Call,None
+605,1325,8 USC 1325 LEO/EMS W7BPA,Group Call,None
+606,1330,The Trapline,Group Call,None
+607,1334,UGO ROOM,Group Call,None
+608,1335,Maritimes,Group Call,None
+609,1337,1337 sp34k,Group Call,None
+610,1345,Gunzels,Group Call,None
+611,1360,FL/GA Group,Group Call,None
+612,1367,NaganoPref-IidaCity DMR Digi,Group Call,None
+613,1371,Aussie Truckies,Group Call,None
+614,1375,We Talk Football,Group Call,None
+615,1393,Hatsune Miku Voip circle,Group Call,None
+616,1401,Southern WV Boys,Group Call,None
+617,1420,Alien Probe,Group Call,None
+618,1433,Ham Hang Out,Group Call,None
+619,1440,Haguro Room,Group Call,None
+620,1442,Southeast VHF SSB,Group Call,None
+621,1453,turk konferans odasi,Group Call,None
+622,1458,Isle Of Avalon,Group Call,None
+623,1468,CENTRAL COAST WYONG DownUnder,Group Call,None
+624,1488,FCC Big Dumb,Group Call,None
+625,1492,K5NJ - Personal Bridge,Group Call,None
+626,1508,Cape Cod,Group Call,None
+627,1509,FOG,Group Call,None
+628,1511,BAURU RADIOAMADOR,Group Call,None
+629,1521,Toyota Overland,Group Call,None
+630,1527,Wheel Tappers and Shunters Club,Group Call,None
+631,1529,stokie oatcakes 1979,Group Call,None
+632,1538,Friends of 538,Group Call,None
+633,1555,W4OTS-Western North Carolina Special Events,Group Call,None
+634,1608,YJE VoIP_Link_Group,Group Call,None
+635,1613,The Rubber Boot Net,Group Call,None
+636,1616,TA HAMRADİO,Group Call,None
+637,1635,TBLabs Amateur Radio Club,Group Call,None
+638,1701,Out Of This World,Group Call,None
+639,1716,Lake Effect Link,Group Call,None
+640,1717,DroidStarNet,Group Call,None
+641,1738,PCRRN-TXHCARN,Group Call,None
+642,1745,US Patriots,Group Call,None
+643,1752,Electricians,Group Call,None
+644,1757,DMR SJC e VALE PARAIBA,Group Call,None
+645,1765,Liberty Preppers Network,Group Call,None
+646,1775,SFMF,Group Call,None
+647,1776,PrepperNet,Group Call,None
+648,1777,MPURN,Group Call,None
+649,1778,Appalachian Irregulars,Group Call,None
+650,1784,J88HAMS,Group Call,None
+651,1786,Georgia Freemasons,Group Call,None
+652,1787,The Shop,Group Call,None
+653,1789,AmRRON,Group Call,None
+654,1801,SC Gamecock talk,Group Call,None
+655,1804,Haiti - Independence,Group Call,None
+656,1806,Hotspot Hangout,Group Call,None
+657,1818,Chaverim Radio Club,Group Call,None
+658,1829,CougarNet Digital Radio,Group Call,None
+659,1835,The Mark Twain Connection,Group Call,None
+660,1836,Arkansas,Group Call,None
+661,1841,CQ-Michigan,Group Call,None
+662,1842,The Citadel,Group Call,None
+663,1860,Classical Music,Group Call,None
+664,1861,GSOCS,Group Call,None
+665,1863,Carolina Coast to The Coalfields EMCOMM TalkGroup,Group Call,None
+666,1864,Nevada- The Battle Born State,Group Call,None
+667,1866,Southeast On The Road,Group Call,None
+668,1870,CLUB CHAT,Group Call,None
+669,1873,SASS Cowboy Action Shooting,Group Call,None
+670,1879,MESHCORE TALKGROUP,Group Call,None
+671,1881,King George Amateur Radio Operators,Group Call,None
+672,1900,3 DISTRITO ESCOTEIRO SAO PAULO DE PIRATININGA,Group Call,None
+673,1901,Alabama Prepper Survival Talk group,Group Call,None
+674,1907,Scout Radio Network,Group Call,None
+675,1909,Sam's Corner,Group Call,None
+676,1911,Midnight Madness,Group Call,None
+677,1912,Arizona Cactus Link,Group Call,None
+678,1914,SCAN - Nevada,Group Call,None
+679,1915,El Paso DMR,Group Call,None
+680,1919,American Legion Department of North Carolina,Group Call,None
+681,1921,Highlands County Radio Network (HCRN),Group Call,None
+682,1923,TURK Konferans,Group Call,None
+683,1928,Motorola Enthusiast,Group Call,None
+684,1934,Philosophy/Literature Ham,Group Call,None
+685,1938,Bury Radio Society,Group Call,None
+686,1939,NIARA,Group Call,None
+687,1940,CenTex CrossRoads,Group Call,None
+688,1942,AMATEURS LEARNING JOURNEY,Group Call,None
+689,1945,WW 2 History,Group Call,None
+690,1947,UFO (UAP) Witness Group,Group Call,None
+691,1948,ohenrosan,Group Call,None
+692,1950,DBVS / CONQUIS / PATHFINDERS,Group Call,None
+693,1952,SCRG,Group Call,None
+694,1953,Ham Radio Pisa,Group Call,None
+695,1954,R.A.V.,Group Call,None
+696,1956,Do Drop In,Group Call,None
+697,1957,Sci Chat Science Discussion,Group Call,None
+698,1960,CO/TN,Group Call,None
+699,1961,9J2RD_TEST,Group Call,None
+700,1963,PAUSE-FOR-THE-CAUSE,Group Call,None
+701,1964,Atlantic Amateur Radio Society - Channel 1,Group Call,None
+702,1965,ik1icf,Group Call,None
+703,1966,1966 RADIO CLUB,Group Call,None
+704,1967,Concho Valley,Group Call,None
+705,1968,Digital Dorks,Group Call,None
+706,1969,Baofeng Boiz,Group Call,None
+707,1970,Atlantic Amateur Radio Society - Channel 2,Group Call,None
+708,1971,Midlands Talk,Group Call,None
+709,1972,DXHAMS Amateur Radio Group,Group Call,None
+710,1973,Washington State Hams,Group Call,None
+711,1975,BosNET,Group Call,None
+712,1976,Hamr,Group Call,None
+713,1978,Mohave-Link,Group Call,None
+714,1979,Kentuckiana,Group Call,None
+715,1980,AmateurWire,Group Call,None
+716,1981,NASA - Space / Ground Communications,Group Call,None
+717,1983,Stubblefield Repeater Club,Group Call,None
+718,1984,NEW HAMPSHIRE UNDERGROUND,Group Call,None
+719,1985,N4RMZ BR,Group Call,None
+720,1989,<br>,Group Call,None
+721,1990,YOUNG HAMS HANGOUT SPOT,Group Call,None
+722,1992,Welsh-Connections,Group Call,None
+723,1993,KD2RPP ROOM,Group Call,None
+724,1994,I-LOVE-DMR,Group Call,None
+725,1995,Connecticut State Wide,Group Call,None
+726,1996,Rhode Island State Wide,Group Call,None
+727,1997,Vermont State Wide,Group Call,None
+728,1998,Massachusetts State Wide,Group Call,None
+729,1999,New Hampshire State Wide,Group Call,None
+730,2000,Maine State Wide,Group Call,None
+731,2001,Heady Music Chat,Group Call,None
+732,2002,AKDENIZ RADYO AMATORLERI,Group Call,None
+733,2003,turk konferans,Group Call,None
+734,2004,Linux Talk,Group Call,None
+735,2005,SKYWARN OF MAINE,Group Call,None
+736,2009,Motorcycle Hams,Group Call,None
+737,2013,GB13COL,Group Call,None
+738,2014,Bartlesville Stake DMR EmComm Network,Group Call,None
+739,2016,GRIMES COUNTY TX,Group Call,None
+740,2017,Easy to Hear Nite Chat,Group Call,None
+741,2020,Economics beer and conspiracies,Group Call,None
+742,2021,Free Speech Radio,Group Call,None
+743,2022,Patriot,Group Call,None
+744,2023,SMD,Group Call,None
+745,2024,LETS GO BRANDON,Group Call,None
+746,2025,HELLAS - RHODES - DODECANESE ISLAND,Group Call,None
+747,2026,HELLAS - EPIRUS,Group Call,None
+748,2027,Hellas-2027,Group Call,None
+749,2028,HELLAS - AEGEAN SEA ISLAND,Group Call,None
+750,2029,HELLAS CREETE,Group Call,None
+751,2041,Netherlands,Group Call,None
+752,2042,Kingston Chat - Wayne,Group Call,None
+753,2044,RadioForUs MutliMode,Group Call,None
+754,2045,The Chatter Box,Group Call,None
+755,2054,Lanarkshire Live,Group Call,None
+756,2061,BELGIUM FLEMISCH,Group Call,None
+757,2069,D STAR HF,Group Call,None
+758,2091,Klamath County ARES,Group Call,None
+759,2100,100 Watts and a Wire,Group Call,None
+760,2101,HCARA,Group Call,None
+761,2107,Lada Poland Club,Group Call,None
+762,2110,TV Engineers,Group Call,None
+763,2111,Zicsi,Group Call,None
+764,2112,Drummers Worldwide,Group Call,None
+765,2116,English Squark Box,Group Call,None
+766,2120,TG-2120,Group Call,None
+767,2121,ZL2BBC-Allstar link,Group Call,None
+768,2133,2MC,Group Call,None
+769,2135,Somos Latinos USA,Group Call,None
+770,2140,SPAIN-LINK,Group Call,None
+771,2143,Regional Catalunya,Group Call,None
+772,2145,EARadio,Group Call,None
+773,2146,TG BALEARES,Group Call,None
+774,2147,SALA ANDALUCIA,Group Call,None
+775,2165,K6JWN AllStar Bridge Node 2165,Group Call,None
+776,2170,The Oregon Trail,Group Call,None
+777,2171,Model Railroading,Group Call,None
+778,2179,HOUSE_66,Group Call,None
+779,2182,AIS and vessel tracking,Group Call,None
+780,2200,Oz Cafe,Group Call,None
+781,2211,Fat Bike,Group Call,None
+782,2215,New Mexico ZERT,Group Call,None
+783,2222,Youth Link,Group Call,None
+784,2236,Digital Talk ITA,Group Call,None
+785,2241,TGIF Cyber Veins official TG - TEST,Group Call,None
+786,2242,Fed United DMR,Group Call,None
+787,2249,Sicilia,Group Call,None
+788,2250,Procida Island,Group Call,None
+789,2261,District YO Romania,Group Call,None
+790,2262,YO-Banat,Group Call,None
+791,2263,District YO3 - Romania,Group Call,None
+792,2265,TG ARDEALUL,Group Call,None
+793,2266,BridgeCom,Group Call,None
+794,2272,D7AUXTAC,Group Call,None
+795,2280,Antique Radio Restoration,Group Call,None
+796,2281,Suisse romande,Group Call,None
+797,2322,Salisbury and District Amateur Radio Society,Group Call,None
+798,2323,Ghost Spirits Demons &amp; Paranormal,Group Call,None
+799,2327,Tirol,Group Call,None
+800,2340,The Black Sheep Pub,Group Call,None
+801,2345,CQ North,Group Call,None
+802,2348,Grumpy Old Gits,Group Call,None
+803,2350,UK ChatterBOX,Group Call,None
+804,2351,CQ-UK World Wide Wires-X 27793,Group Call,None
+805,2352,UK ChatterBOX Chat 2,Group Call,None
+806,2353,UK ChatterBOX Chat 3,Group Call,None
+807,2354,UK ChatterBOX Chat 4,Group Call,None
+808,2355,Scotland,Group Call,None
+809,2356,Wales,Group Call,None
+810,2357,ISLE of MAN,Group Call,None
+811,2358,Digital England,Group Call,None
+812,2359,Night Owls Nook,Group Call,None
+813,2368,BDRG,Group Call,None
+814,2376,AFRN,Group Call,None
+815,2378,CERT,Group Call,None
+816,2380,UK Chat 1,Group Call,None
+817,2382,UK Chat 3,Group Call,None
+818,2384,UK Chat 5,Group Call,None
+819,2400,Disc Golf Worldwide,Group Call,None
+820,2401,JH9ZAV Group,Group Call,None
+821,2403,TG 2403,Group Call,None
+822,2405,Sweden SM5,Group Call,None
+823,2406,Sweden SM6 2406,Group Call,None
+824,2407,Sweden SM7,Group Call,None
+825,2408,Teknik,Group Call,None
+826,2410,BARF Benzie Amateur Radio Friends,Group Call,None
+827,2413,MRI BRIDGE - ALLSTAR 59460,Group Call,None
+828,2416,D7AUXCOMM,Group Call,None
+829,2424,R2D3PO,Group Call,None
+830,2428,BitByBitHams,Group Call,None
+831,2430,Cherry Spice Radio Meet,Group Call,None
+832,2442,ConquestArms,Group Call,None
+833,2450,Gifu Mizuho DMR,Group Call,None
+834,2451,BAGNOLI RADIO OM NAPOLI SUD ITALIA,Group Call,None
+835,2473,Baltimore Orioles,Group Call,None
+836,2500,The Hide Out,Group Call,None
+837,2501,Russia,Group Call,None
+838,2507,RnD-61,Group Call,None
+839,2516,Useful tips,Group Call,None
+840,2525,TG2525,Group Call,None
+841,2544,Black Sheep Hangout,Group Call,None
+842,2548,Kairali Hams,Group Call,None
+843,2550,Bell Ville Link Argentina,Group Call,None
+844,2551,Ukraine,Group Call,None
+845,2555,All-Ukrainian Chat,Group Call,None
+846,2572,The Cone of Silence,Group Call,None
+847,2585,ROC-HAM Radio Network,Group Call,None
+848,2600,Drones,Group Call,None
+849,2601,Firefighter Network,Group Call,None
+850,2602,TGIF POLONIA,Group Call,None
+851,2610,ARPR,Group Call,None
+852,2625,ZRB Ex,Group Call,None
+853,2626,RSO-26,Group Call,None
+854,2628,Bavaria,Group Call,None
+855,2629,DL-TGIF-Users,Group Call,None
+856,2640,DXCODE,Group Call,None
+857,2681,NE Tennessee/SW Virginia Talk Group,Group Call,None
+858,2700,Old Melbourne Repeater Association,Group Call,None
+859,2705,Thunder Ridge Radio,Group Call,None
+860,2721,Echo India - Ireland,Group Call,None
+861,2735,Potomac Radio,Group Call,None
+862,2737,Kentucky ARES 1,Group Call,None
+863,2754,Churchill,Group Call,None
+864,2760,Coastal Greatstone Kent!,Group Call,None
+865,2775,WARNS Upstate SC,Group Call,None
+866,2781,YO2/HD,Group Call,None
+867,2784,2784 Neighbors,Group Call,None
+868,2790,PBC-REACT-TEAM,Group Call,None
+869,2800,NC Raleigh-Garner,Group Call,None
+870,2812,PUTTE,Group Call,None
+871,2817,Cal-CV-Friends,Group Call,None
+872,2834,E25XLD,Group Call,None
+873,2840,TGIF-FDMR-BG,Group Call,None
+874,2857,Cab Coun,Group Call,None
+875,2860,BOLGE-0,Group Call,None
+876,2861,QRV73,Group Call,None
+877,2866,Turkish Radio Amateurs Union Ankara,Group Call,None
+878,2867,Iredell AuxComm,Group Call,None
+879,2900,FM29ers,Group Call,None
+880,2901,JH9ZAV SFR Group,Group Call,None
+881,2910,JH9YXU SFR Group,Group Call,None
+882,2917,Guns N Ammo,Group Call,None
+883,2918,West Georgia Radio,Group Call,None
+884,2929,aoba-club,Group Call,None
+885,2939,NC Emergency Communications Group,Group Call,None
+886,2950,Ham Radio Drama Free Worldwide,Group Call,None
+887,2968,TG CAMPANIA,Group Call,None
+888,2969,Worldwide PRIDE,Group Call,None
+889,3000,N7PSR,Group Call,None
+890,3008,CANWARN - NFLD,Group Call,None
+891,3009,CANWARN - NOVA SCOTIA,Group Call,None
+892,3010,CANWARN - NEW BRUNSWICK,Group Call,None
+893,3011,CANWARN - QUEBEC (Fr),Group Call,None
+894,3012,CANWARN - ONTARIO,Group Call,None
+895,3013,CANWARN - MANITOBA,Group Call,None
+896,3014,CANWARN - SASKATCHEWAN,Group Call,None
+897,3015,CANWARN - ALBERTA,Group Call,None
+898,3016,CANWARN - BRITISH COLUMBIA,Group Call,None
+899,3017,CANWARN - YUKON,Group Call,None
+900,3018,CANWARN - NORTHWEST TERRITORIES,Group Call,None
+901,3019,CANWARN - NUNAVUT,Group Call,None
+902,3020,Canada's National Capital Region,Group Call,None
+903,3021,Manotick Amateur Radio Group,Group Call,None
+904,3022,Francophone Canada,Group Call,None
+905,3023,Ontario Bridge to DMR+ and BM,Group Call,None
+906,3024,SODA,Group Call,None
+907,3025,Russian Speaking USA Mobile Club,Group Call,None
+908,3026,Alberta Link,Group Call,None
+909,3030,CANADA'S ADVENTURES AND COMMUNICATIONS,Group Call,None
+910,3031,Meshtastic &amp; ISM,Group Call,None
+911,3039,native new yorker,Group Call,None
+912,3050,Atlantic Canada,Group Call,None
+913,3060,Night Chat,Group Call,None
+914,3083,k3sdl,Group Call,None
+915,3102,Alaska,Group Call,None
+916,3103,Civil Development Network,Group Call,None
+917,3104,Arizona,Group Call,None
+918,3105,Little Rock Metro,Group Call,None
+919,3106,NW Phoenix Az,Group Call,None
+920,3108,The Dashing H.A.M.S,Group Call,None
+921,3109,NEDR - Connecticut Statewide,Group Call,None
+922,3110,Delaware Statewide,Group Call,None
+923,3112,Florida Statewide,Group Call,None
+924,3113,Georgia,Group Call,None
+925,3118,INDIANA STATE,Group Call,None
+926,3120,Lexington Kentucky,Group Call,None
+927,3121,Kentucky Statewide,Group Call,None
+928,3122,Louisiana Statewide,Group Call,None
+929,3123,NEDR - Maine Statewide,Group Call,None
+930,3124,Maryland State-Wide,Group Call,None
+931,3125,NEDR - Massachusetts Statewide,Group Call,None
+932,3126,Michigan Statewide,Group Call,None
+933,3127,Minnesota State,Group Call,None
+934,3128,Mississippi,Group Call,None
+935,3129,Missouri,Group Call,None
+936,3132,Nevada Statewide,Group Call,None
+937,3133,NEDR - New Hampshire Statewide,Group Call,None
+938,3134,New Jersey,Group Call,None
+939,3135,New Mexico (NM),Group Call,None
+940,3137,North Carolina,Group Call,None
+941,3139,Ohio TGIF,Group Call,None
+942,3140,OKLAHOMA,Group Call,None
+943,3141,HANDIHAM RADIO CLUB NET,Group Call,None
+944,3142,Pennsylvania Statewide,Group Call,None
+945,3144,Rhode Island Chat,Group Call,None
+946,3145,South Carolina,Group Call,None
+947,3146,South Dakota,Group Call,None
+948,3147,Tennessee,Group Call,None
+949,3148,Texas,Group Call,None
+950,3149,Utah,Group Call,None
+951,3150,NEDR - Vermont Statewide,Group Call,None
+952,3151,Oregon,Group Call,None
+953,3152,Northern Virginia Hams,Group Call,None
+954,3154,BUFFALO Radio Group,Group Call,None
+955,3155,Wisconsin,Group Call,None
+956,3156,Wyoming Alt,Group Call,None
+957,3157,Jax Ham Mesh Users,Group Call,None
+958,3158,North Florida Amateur Radio,Group Call,None
+959,3159,North Florida Amateur Radio,Group Call,None
+960,3160,Florida Open Talkgroup,Group Call,None
+961,3161,UnifiedRadios,Group Call,None
+962,3162,La Isla,Group Call,None
+963,3165,RF Radio Signals,Group Call,None
+964,3169,USA Midwest,Group Call,None
+965,3171,3171,Group Call,None
+966,3174,Allstar 21791 Dstar XLX073G Link,Group Call,None
+967,3175,The FOG,Group Call,None
+968,3179,DMR-MARC Midwest,Group Call,None
+969,3180,MO PREPPERS &amp; VETS,Group Call,None
+970,3181,Southwest Michigan,Group Call,None
+971,3185,Greater Bridgeport ARC,Group Call,None
+972,3189,SKYWARN USA,Group Call,None
+973,3198,VOIP WX Net (National Hurricane Center),Group Call,None
+974,3200,Oregon statewide,Group Call,None
+975,3201,DM-32 &amp; UV-32 TG,Group Call,None
+976,3206,kaliman,Group Call,None
+977,3232,Ham Tech,Group Call,None
+978,3233,SIGLAT,Group Call,None
+979,3307,Northwinds Link (XLX159C),Group Call,None
+980,3326,POTUS,Group Call,None
+981,3333,3333,Group Call,None
+982,3340,MEXICO TGIF-FreeDMR-AllStar-IRLP BRIDGE,Group Call,None
+983,3341,APRSMX,Group Call,None
+984,3342,XE1JMB,Group Call,None
+985,3345,XE1GT,Group Call,None
+986,3357,NJ Masonic Amateur Radio Club,Group Call,None
+987,3363,Talk All You Want,Group Call,None
+988,3373,No Agenda Hams,Group Call,None
+989,3375,Mountain Toppers,Group Call,None
+990,3388,Hong Kong,Group Call,None
+991,3420,The Canada Hub,Group Call,None
+992,3435,Vector,Group Call,None
+993,3445,Georgia Radio,Group Call,None
+994,3456,Skyscraper,Group Call,None
+995,3473,The Campfire,Group Call,None
+996,3481,Dunstable Downs Radio Club,Group Call,None
+997,3495,AMBULANCE TALK,Group Call,None
+998,3501,NJDXERS,Group Call,None
+999,3517,KI4WOC NET,Group Call,None
+1000,3521,CSIRT Italia,Group Call,None
+1001,3550,Kyoto DAIGO_VoIP_Network,Group Call,None
+1002,3551,Kyoto DAIGO_VoIP_Network(VHF),Group Call,None
+1003,3563,The Jeep Life,Group Call,None
+1004,3622,Warawara Network,Group Call,None
+1005,3630,Tsu-city Oku,Group Call,None
+1006,3690,Dr Parrot's Office,Group Call,None
+1007,3698,World Wide Ragchew Amateur Radio Net,Group Call,None
+1008,3700,El Kiosko,Group Call,None
+1009,3701,Quisqueya Group,Group Call,None
+1010,3720,Haiti Digital,Group Call,None
+1011,3728,Departement Sud-Est Haiti,Group Call,None
+1012,3740,REACT,Group Call,None
+1013,3742,Corujas da Noite,Group Call,None
+1014,3776,narusawabase,Group Call,None
+1015,3777,PNW Overlanders,Group Call,None
+1016,3803,K3SDL-DIGITAL,Group Call,None
+1017,3814,StMax,Group Call,None
+1018,3816,Nuts of 3.816,Group Call,None
+1019,3819,3819 HF Net,Group Call,None
+1020,3824,Vanilla TG,Group Call,None
+1021,3839,SC3839R,Group Call,None
+1022,3843,Three Blind Rats,Group Call,None
+1023,3860,Potomac Valley Hams,Group Call,None
+1024,3871,Donny Lads,Group Call,None
+1025,3907,AB3C 3907 Talkgroup,Group Call,None
+1026,3916,Freewheelers,Group Call,None
+1027,3923,NCBM DR,Group Call,None
+1028,3926,V55 KERAMAT,Group Call,None
+1029,3933,Black Sheep Lounge,Group Call,None
+1030,3939,Hatsune Miku Voip circle3,Group Call,None
+1031,3990,Rooster Net,Group Call,None
+1032,4001,KA9AMP,Group Call,None
+1033,4002,KA9AMP 2,Group Call,None
+1034,4005,A1 USA NE Regional Connect,Group Call,None
+1035,4006,Hatcho repeater packet club,Group Call,None
+1036,4009,NOOGATA HAM Club,Group Call,None
+1037,4010,Hatcho repeater packet club,Group Call,None
+1038,4014,Railroaders,Group Call,None
+1039,4040,Czech/Slovak,Group Call,None
+1040,4050,"""I'll be at the Bar"" Wine Spirits Cocktails &amp; Brews",Group Call,None
+1041,4051,OKC Metro,Group Call,None
+1042,4060,NN9P PRAIRIELAND AMATEUR RADIO SOCIETY,Group Call,None
+1043,4077,CAROLINA CROSSROADS 4077,Group Call,None
+1044,4100,Crane Heads,Group Call,None
+1045,4101,Public Safety Amateur Radio Group,Group Call,None
+1046,4107,CavCom Amateur Radio Digital Network,Group Call,None
+1047,4111,411 Info,Group Call,None
+1048,4126,TG4126,Group Call,None
+1049,4140,AUX SAR,Group Call,None
+1050,4141,Izumo Shimane,Group Call,None
+1051,4142,JE4YQG Izumo,Group Call,None
+1052,4150,Lebanon DMR,Group Call,None
+1053,4163,Mon County club,Group Call,None
+1054,4164,MORGANTOWN MOUNTAINEERS,Group Call,None
+1055,4187,TGIF4187,Group Call,None
+1056,4200,Canabis - Marijuana,Group Call,None
+1057,4201,CDARIN,Group Call,None
+1058,4202,CDARIN TAC,Group Call,None
+1059,4211,Cambria TAC,Group Call,None
+1060,4242,Freedom radio network,Group Call,None
+1061,4250,Good Conversations &amp; Midwestern Goodbyes,Group Call,None
+1062,4261,MUD POND,Group Call,None
+1063,4291,Law Enforcement Officers World Wide,Group Call,None
+1064,4320,KE0APG AllStar to DMR Bridge,Group Call,None
+1065,4321,ARISS/AMSAT,Group Call,None
+1066,4339,HFDXARC,Group Call,None
+1067,4357,Helpdesk,Group Call,None
+1068,4380,Missing Veterans UK,Group Call,None
+1069,4400,Hondo Canyon Link System,Group Call,None
+1070,4401,Community Communications,Group Call,None
+1071,4412,CommsConnectUS,Group Call,None
+1072,4415,Oita Futago-san DMR User,Group Call,None
+1073,4419,West Texas Yacht Club,Group Call,None
+1074,4420,8075AMC,Group Call,None
+1075,4422,KQ4MUG BRIDGE,Group Call,None
+1076,4440,W0OFK AllStar to DMR Bridge,Group Call,None
+1077,4444,MY-PYLLOW-BR,Group Call,None
+1078,4445,S&E DISPATCH LLC REPEATER NETWORK,Group Call,None
+1079,4449,North American Railroad SIG,Group Call,None
+1080,4455,W0OFK UHF AllStar to DMR Bridge,Group Call,None
+1081,4476,Gaston Radio Club WG4RC,Group Call,None
+1082,4481,Gensler,Group Call,None
+1083,4486,PROTECÃO CIVIL VOLUNTÁRIA - APROCIV,Group Call,None
+1084,4487,Athletics,Group Call,None
+1085,4499,K0LNY,Group Call,None
+1086,4500,Friends of Bill Wilson,Group Call,None
+1087,4501,O cañeros en línea,Group Call,None
+1088,4545,Yokohama-Aoba,Group Call,None
+1089,4550,Scallywags,Group Call,None
+1090,4551,N2PTA,Group Call,None
+1091,4552,Goobers,Group Call,None
+1092,4584,Great Lakes Digital Common (GLDCOM),Group Call,None
+1093,4601,China 4601 digital link,Group Call,None
+1094,4602,中国二区,Group Call,None
+1095,4610,China 4610 TGIF,Group Call,None
+1096,4611,China 4611 TGIF,Group Call,None
+1097,4647,Hams Over IP (HOIP),Group Call,None
+1098,4649,TOKYO MOBILE INSTITUTE,Group Call,None
+1099,4692,Iowa Statewide,Group Call,None
+1100,4701,BANGLADESH,Group Call,None
+1101,4702,S21 Allstar/Echolink Bridge,Group Call,None
+1102,4703,Bangladesh (Echolink / Allstar) Bridge,Group Call,None
+1103,4705,ARSB,Group Call,None
+1104,4711,Dankai Net Group,Group Call,None
+1105,4714,Ham Radio Society of Catalonia,Group Call,None
+1106,4742,American Red Cross Disaster Services Communicators,Group Call,None
+1107,4747,MONO47 LINK,Group Call,None
+1108,4756,Stjohnvalley,Group Call,None
+1109,4800,HAMTalk Link System,Group Call,None
+1110,4810,MGM ARES,Group Call,None
+1111,4868,Fox Hunts,Group Call,None
+1112,4900,Japan 4900,Group Call,None
+1113,4907,The New York To Florida Connect,Group Call,None
+1114,4935,Malfunction Junction,Group Call,None
+1115,4962,Cajun Rag Chew,Group Call,None
+1116,5000,SLMRT TEST,Group Call,None
+1117,5031,El Salvador Zona 1,Group Call,None
+1118,5050,OTTAWA Ontario Canada  The Capital City,Group Call,None
+1119,5051,5201739,Group Call,None
+1120,5100,Northern Idaho,Group Call,None
+1121,5105,AMATEUR RIAU PROVINCE OF INDONESIA,Group Call,None
+1122,5123,EverDMR,Group Call,None
+1123,5150,The Talking Spot,Group Call,None
+1124,5151,Heathen/Pagan/Wiccan Network,Group Call,None
+1125,5153,DX3T JARC Talkgroup,Group Call,None
+1126,5155,KPR,Group Call,None
+1127,5168,3D Printing,Group Call,None
+1128,5201,RT-950 Pro,Group Call,None
+1129,5209,VRA - Thailand,Group Call,None
+1130,5255,YGK Tech Talk,Group Call,None
+1131,5280,Colorado Front Range,Group Call,None
+1132,5300,The American Patriot Radio Network,Group Call,None
+1133,5301,ZL1 New zealand,Group Call,None
+1134,5302,ZL2 New Zealand region 2,Group Call,None
+1135,5303,ZL3 New Zealand region 3,Group Call,None
+1136,5304,MIRATS: Michigan Radio Amateurs Technological Society,Group Call,None
+1137,5309,TECH HELP,Group Call,None
+1138,5323,TX Misfits,Group Call,None
+1139,5343,toutou wireless club,Group Call,None
+1140,5353,Radio Club Nikola Tesla Petrinja (Croatia),Group Call,None
+1141,5375,CODE TALK CW,Group Call,None
+1142,5466,Accents and Opinions,Group Call,None
+1143,5500,N6IVC,Group Call,None
+1144,5501,Greene County Arkansas Skywarn,Group Call,None
+1145,5519,Headwaters Ontario Canada,Group Call,None
+1146,5530,qap-ssa-145530,Group Call,None
+1147,5551,Fishing,Group Call,None
+1148,5555,GetOnAir Digital Voice,Group Call,None
+1149,5575,NRC - No Radio Checks (FL),Group Call,None
+1150,5581,Grizz’ HQ,Group Call,None
+1151,5599,South Georgia Hangout,Group Call,None
+1152,5656,BEN'S BAR,Group Call,None
+1153,5678,Hokusetsu Telecom Laboratory,Group Call,None
+1154,5757,Southeast Tennessee Area Chat TN,Group Call,None
+1155,5777,ITDRC,Group Call,None
+1156,5778,KO4RJX Network,Group Call,None
+1157,5872,Crook county TG,Group Call,None
+1158,5875,Sonde Tracking,Group Call,None
+1159,5916,kf7rng,Group Call,None
+1160,5963,TG5963,Group Call,None
+1161,5967,Cummins Diesel Guys,Group Call,None
+1162,5968,VFW Post 5968 OPARK FL,Group Call,None
+1163,5973,CARC,Group Call,None
+1164,6000,OFF THE GRID,Group Call,None
+1165,6041,Cross Mode DMR TO ANALOGUE,Group Call,None
+1166,6060,60 Radio Group,Group Call,None
+1167,6068,SteveO's Ham Spot,Group Call,None
+1168,6072,Gogebic County Severe WeatherNet,Group Call,None
+1169,6081,WX8NWS ALLSTAR BRIDGE,Group Call,None
+1170,6102,Talkgroup Radioamatori Italia,Group Call,None
+1171,6114,US MARINE CORPS GROUP,Group Call,None
+1172,6127,CENARL DX6CN,Group Call,None
+1173,6146,Kanto TGIF Link,Group Call,None
+1174,6161,Nisaba.tech,Group Call,None
+1175,6169,NW MO N1JXX DAVE,Group Call,None
+1176,6222,Larry's General Chat,Group Call,None
+1177,6241,kf0bxi,Group Call,None
+1178,6282,North American Talk Box,Group Call,None
+1179,6322,DMR BOSO Network JS1YPQ,Group Call,None
+1180,6340,ROMEO,Group Call,None
+1181,6351,DTX RIVER BOTTOM,Group Call,None
+1182,6363,Diginerds,Group Call,None
+1183,6369,G4SKM,Group Call,None
+1184,6374,Meshcore-UK,Group Call,None
+1185,6453,HAM RADIO GROUP,Group Call,None
+1186,6487,US Ragchew Unlimited,Group Call,None
+1187,6488,US RagChew Network,Group Call,None
+1188,6633,All Nodes Net,Group Call,None
+1189,6640,K6EGG,Group Call,None
+1190,6666,China Digital Link,Group Call,None
+1191,6684,6684 Mt. Mitchell Mesh,Group Call,None
+1192,6694,South 40 net,Group Call,None
+1193,6777,W4VDX,Group Call,None
+1194,6817,WWARG NETWORK RADIO HUB,Group Call,None
+1195,6832,KD8LBS,Group Call,None
+1196,6918,Thuis,Group Call,None
+1197,6919,Southern Ham Club,Group Call,None
+1198,6969,Illinois Hams,Group Call,None
+1199,7000,pd2ari,Group Call,None
+1200,7007,EmComms,Group Call,None
+1201,7015,SW PA Link,Group Call,None
+1202,7030,KE0PKU Papa Joe,Group Call,None
+1203,7060,El Salvador Main Room,Group Call,None
+1204,7061,El Salvador Región 1,Group Call,None
+1205,7062,El Salvador Region 2,Group Call,None
+1206,7063,El Salvador Region 3,Group Call,None
+1207,7064,El Salvador Eventos,Group Call,None
+1208,7065,El Salvador Emergencias,Group Call,None
+1209,7104,Dr SDR,Group Call,None
+1210,7117,Izumo Ham Radio Chat,Group Call,None
+1211,7137,The TARDIS Lounge,Group Call,None
+1212,7140,Panama Nacional,Group Call,None
+1213,7144,Chiriqui Link,Group Call,None
+1214,7149,LIRAZO,Group Call,None
+1215,7162,TRUJILLO ZONA OA2,Group Call,None
+1216,7200,7200 Says it all The 40 meter Misfits,Group Call,None
+1217,7205,Union County NJ Alumni,Group Call,None
+1218,7208,RC Pilots Lounge,Group Call,None
+1219,7220,Band Hoppers,Group Call,None
+1220,7222,Regiao dos Lagos RJ,Group Call,None
+1221,7224,CONFERENCIA NAUTICA ARGENTINA,Group Call,None
+1222,7225,GRUPO RADIOFICIONADOS BARILOCHE,Group Call,None
+1223,7226,Miami Latino,Group Call,None
+1224,7229,Argentina-Room,Group Call,None
+1225,7238,East Coast USA-Link,Group Call,None
+1226,7241,Norte Brazil,Group Call,None
+1227,7242,Nordeste Brazil,Group Call,None
+1228,7243,Centro oeste Brazil,Group Call,None
+1229,7244,Suldeste Brazil,Group Call,None
+1230,7245,Sul Brazil,Group Call,None
+1231,7246,Rota do vinho São Roque SP,Group Call,None
+1232,7247,Brazil-Link,Group Call,None
+1233,7249,Brazil - Network and Computer,Group Call,None
+1234,7253,CRC TAC,Group Call,None
+1235,7257,The CO-AX Connection,Group Call,None
+1236,7258,Talk-A-Ton,Group Call,None
+1237,7272,The 72 Chew (Daily 9AM-12PM/ET 40M on 7272),Group Call,None
+1238,7274,Corn Cob Net (Daily 6-8AM/ET 40M on 7274),Group Call,None
+1239,7285,CLUB 45-47,Group Call,None
+1240,7337,Fediverse,Group Call,None
+1241,7341,RED YV1,Group Call,None
+1242,7373,Parks On The Air (POTA),Group Call,None
+1243,7374,AZ POTA,Group Call,None
+1244,7388,GRCARC,Group Call,None
+1245,7399,Amateur Radio Missionary Service,Group Call,None
+1246,7400,red digital,Group Call,None
+1247,7401,Ecuador Zona 1,Group Call,None
+1248,7402,ECUADOR Zona 2,Group Call,None
+1249,7406,RADE-NET DIGITAL ECUADOR,Group Call,None
+1250,7407,RADE-HC,Group Call,None
+1251,7410,NAUFAR Repeater North Aurora Illinois,Group Call,None
+1252,7447,Estamos em Narnia,Group Call,None
+1253,7470,747 DVM,Group Call,None
+1254,7474,Hollywood954,Group Call,None
+1255,7481,Uruguay.Net,Group Call,None
+1256,7561,B&amp;O Lodge,Group Call,None
+1257,7573,WestLink,Group Call,None
+1258,7620,NC CrossLink,Group Call,None
+1259,7640,Bryon's Radio Villa,Group Call,None
+1260,7652,Pasour Mountain,Group Call,None
+1261,7682,GB-SOTA,Group Call,None
+1262,7700,Aviation Chat,Group Call,None
+1263,7722,CRC,Group Call,None
+1264,7760,PD2V Apeldoorn TechTalk,Group Call,None
+1265,7770,JesusSaves,Group Call,None
+1266,7777,SCRAPPER Network,Group Call,None
+1267,7779,Puducherry DMR Group,Group Call,None
+1268,7788,NA7LV,Group Call,None
+1269,7789,Foothills NC Rag Chew,Group Call,None
+1270,7794,TGIF 7794,Group Call,None
+1271,7800,Rusk Co ARC,Group Call,None
+1272,7878,78ARC,Group Call,None
+1273,7959,WA2EMS CENTRAL NJ,Group Call,None
+1274,8000,8000,Group Call,None
+1275,8008,Fren Posting,Group Call,None
+1276,8012,IU8COT LINK 433.375,Group Call,None
+1277,8014,RADIO ANARCHIST 1,Group Call,None
+1278,8036,salamanca,Group Call,None
+1279,8044,AMATUER RADIO ANARCHISTS 2,Group Call,None
+1280,8055,SHARC,Group Call,None
+1281,8075,8075AMC,Group Call,None
+1282,8080,Enlace Noreste,Group Call,None
+1283,8081,Happy Place,Group Call,None
+1284,8086,HAMSAFE,Group Call,None
+1285,8104,BSA Camp Durant - OA 8/104,Group Call,None
+1286,8115,VF DMR,Group Call,None
+1287,8125,NARS,Group Call,None
+1288,8133,South Devon,Group Call,None
+1289,8144,Toriten Love,Group Call,None
+1290,8181,Marion County (FL) EMCOMM,Group Call,None
+1291,8200,Mountain Lakes Regional Amateur Radio Society,Group Call,None
+1292,8207,YG-SUO ROOM,Group Call,None
+1293,8231,Digital Coffee Club,Group Call,None
+1294,8248,GX4MWS Macclesfield Radio Club,Group Call,None
+1295,8281,The Farm,Group Call,None
+1296,8420,Baked Hams,Group Call,None
+1297,8500,Osona,Group Call,None
+1298,8510,Oman,Group Call,None
+1299,8550,QTHLatinos.Ham Club,Group Call,None
+1300,8570,Vall del Ges,Group Call,None
+1301,8648,OMISS,Group Call,None
+1302,8649,Noto Hokuriku,Group Call,None
+1303,8663,Expats in Panama,Group Call,None
+1304,8761,The American Legion Amateur Radio Club,Group Call,None
+1305,8762,US Military Vets,Group Call,None
+1306,8788,GRUPPO ITALIA 7,Group Call,None
+1307,8810,Zürichsee,Group Call,None
+1308,8823,8823,Group Call,None
+1309,8873,JR1WFW DMR SFR link JE1YSZ Chiba Kazusa,Group Call,None
+1310,8888,Hwy 12 Station,Group Call,None
+1311,8899,Gruppo Escursionisti Radioamatori,Group Call,None
+1312,8912,TETRA Radio Users,Group Call,None
+1313,8934,SKCC GROUP,Group Call,None
+1314,9000,G.E.R SÃO ROQUE E REGIÃO,Group Call,None
+1315,9015,Wild Bill Family and Friends,Group Call,None
+1316,9050,East Coast Reflector 9050,Group Call,None
+1317,9111,VU-ODM,Group Call,None
+1318,9113,Frequency of Hope,Group Call,None
+1319,9155,The Dive 155,Group Call,None
+1320,9158,9158Room_WiRES Link,Group Call,None
+1321,9229,Makiling,Group Call,None
+1322,9247,Organization 13,Group Call,None
+1323,9343,Kawaguchi 9343ch,Group Call,None
+1324,9374,WALES DIGITAL RADIO GROUP,Group Call,None
+1325,9393,Boleskine House,Group Call,None
+1326,9394,SEANET Cantonese Speaking Hams Group,Group Call,None
+1327,9600,Kanazawa,Group Call,None
+1328,9625,Walton County EARS,Group Call,None
+1329,9629,Firewire,Group Call,None
+1330,9665,Shortwave Radio Listeners Appreciation Group,Group Call,None
+1331,9666,Indian Telugu Ham Radio,Group Call,None
+1332,9800,Cafe Gratis,Group Call,None
+1333,9876,LGBT Chat,Group Call,None
+1334,9911,EMCom,Group Call,None
+1335,9913,tri state radio group,Group Call,None
+1336,9915,McHenry Co Emergency Services Volunteers,Group Call,None
+1337,9919,XLX919 XNexus Thailand,Group Call,None
+1338,9957,noswr,Group Call,None
+1339,9959,Pike County,Group Call,None
+1340,9969,TG9969,Group Call,None
+1341,9993,US-Boudica,Group Call,None
+1342,9996,YSF IT-FOXONE 31973 DG-ID,Group Call,None
+1343,9998,Breaking News,Group Call,None
+1344,9999,M8KBZ,Group Call,None
+1345,10000,Setagaya,Group Call,None
+1346,10001,The MistFit Network ASL 506451 506452,Group Call,None
+1347,10002,Hams Tech Talk,Group Call,None
+1348,10006,Hakodate Japan,Group Call,None
+1349,10101,KW0Z RADIO SHOP TALK,Group Call,None
+1350,10102,POLLY,Group Call,None
+1351,10156,MILITARY ACTIVERETIREDand VETERANS,Group Call,None
+1352,10176,Dgital-America,Group Call,None
+1353,10179,Liverpool RAYNET Group,Group Call,None
+1354,10203,Eureka on TGIF,Group Call,None
+1355,10258,KF2GoofyGuy Talks A lot,Group Call,None
+1356,10367,Ten Forward,Group Call,None
+1357,10599,TAMA TG,Group Call,None
+1358,10665,Takarazuka DMR / RK Ham club,Group Call,None
+1359,10757,Ivan's Personal TG,Group Call,None
+1360,10860,Mobile Team of Saikai and Sasebo in Nagasaki,Group Call,None
+1361,10867,HCG,Group Call,None
+1362,11000,CCARC,Group Call,None
+1363,11100,Vallée d'Aoste Emergenza Prootezione Civile,Group Call,None
+1364,11111,Crypto Chat,Group Call,None
+1365,11159,Wheels N Keels,Group Call,None
+1366,11171,HF Dock,Group Call,None
+1367,11200,112 EMERGENCIA MAFRA-PT,Group Call,None
+1368,11344,CSRA Radio Group,Group Call,None
+1369,11389,Cowboy Shit,Group Call,None
+1370,11486,HonokuniToyohashi,Group Call,None
+1371,11600,EA7RKL,Group Call,None
+1372,11676,W3CEC - Chat,Group Call,None
+1373,11710,Emergency Radio Long Island,Group Call,None
+1374,11761,PY6MZA,Group Call,None
+1375,11855,Eagle Scouts,Group Call,None
+1376,11911,SATERN DMR,Group Call,None
+1377,11959,RENOPINOY,Group Call,None
+1378,12000,Air Traffic Controllers,Group Call,None
+1379,12111,Long Island NY,Group Call,None
+1380,12121,K6GD,Group Call,None
+1381,12141,Minutemen of the Air,Group Call,None
+1382,12150,W8LOW Hub,Group Call,None
+1383,12153,Indy TG,Group Call,None
+1384,12174,JVTMiami2,Group Call,None
+1385,12198,HamFurs,Group Call,None
+1386,12321,Frederick ARC,Group Call,None
+1387,12323,Appalachian Whitewater,Group Call,None
+1388,12345,GLAARG-VEC,Group Call,None
+1389,12360,Clay Center Ks backup talk Group,Group Call,None
+1390,12420,Sandhills Armature Radio Club (SARC),Group Call,None
+1391,12740,Bradford South District Scouts,Group Call,None
+1392,12922,8&amp;2 Group,Group Call,None
+1393,12950,FMUARC,Group Call,None
+1394,13000,JA3YTZ Group,Group Call,None
+1395,13399,N.P.M,Group Call,None
+1396,13500,Bate Papo Informal - BRASIL,Group Call,None
+1397,13579,Signal,Group Call,None
+1398,13600,APRS -Beacon,Group Call,None
+1399,13666,JoeNet,Group Call,None
+1400,13676,North Country Amateur Radio Club W2LCA,Group Call,None
+1401,13739,WV ELKINS DMR 24-7 Chatgroup,Group Call,None
+1402,13939,Hatsune Miku Voip circle2,Group Call,None
+1403,14000,Wadayama,Group Call,None
+1404,14001,Asagosi,Group Call,None
+1405,14054,W5JDW Link,Group Call,None
+1406,14094,LARA DMR Group,Group Call,None
+1407,14163,Wabash Co IL Digital,Group Call,None
+1408,14316,EA3SPAIN,Group Call,None
+1409,14494,DX3F,Group Call,None
+1410,14514,ACGN,Group Call,None
+1411,14521,South Wake ARC,Group Call,None
+1412,14533,WX4BWK,Group Call,None
+1413,14547,FLARC,Group Call,None
+1414,14561,MAPGA PACKET RADIO GROUP,Group Call,None
+1415,14562,LARSEN INC,Group Call,None
+1416,14571,TGIF JAPAN,Group Call,None
+1417,14652,Simplex Junkies,Group Call,None
+1418,14658,DRCIT,Group Call,None
+1419,14667,Gulf Coast ARC,Group Call,None
+1420,14670,OCARA Otoe County Hams,Group Call,None
+1421,14679,Folkston GA Repeater,Group Call,None
+1422,14685,Florence SC Amateur Radio Club W4ULH,Group Call,None
+1423,14688,East Pasco Amateur Radio Society,Group Call,None
+1424,14691,W4PAR Lexington NC,Group Call,None
+1425,14697,Siouxland,Group Call,None
+1426,14700,Callahan,Group Call,None
+1427,14705,NC-Broadway,Group Call,None
+1428,14715,RVARC,Group Call,None
+1429,14727,NC-JARS,Group Call,None
+1430,14730,OVMRC,Group Call,None
+1431,14733,Central Ontario Amateur Radio Club - Network,Group Call,None
+1432,14742,Wasteland,Group Call,None
+1433,14778,YAGOTO DMR,Group Call,None
+1434,14815,14BIS,Group Call,None
+1435,15000,Kanazawa VoIP,Group Call,None
+1436,15137,Pittsburgh Allegheny County Area,Group Call,None
+1437,15153,"<p class=""p1"" style=""margin-bottom:0px;font-size:23px;line-height:normal;""><br></p><p class=""p1"" style=""margin-bottom:0px;font-size:23px;line-height:normal;""><span><br></span></p><p class=""p2"" style=""margin-bottom:0px;font-size:23px;line-height:normal;min-height:29px;color:rgb(000);""><span class=""s1"" style=""font-family:UICTFontTextStyleBody;""></span></p>",Group Call,None
+1438,15973,Ham Operators Of North America,Group Call,None
+1439,16504,NW PA HAM HAMRADIO FACEBOOK USERS,Group Call,None
+1440,16585,ON4WZ-TechTalk,Group Call,None
+1441,17000,Texas Gulf Coast RACES Group,Group Call,None
+1442,17001,Texas State RACES - District 04-DFW,Group Call,None
+1443,17071,TruSoc HR Group,Group Call,None
+1444,17076,N4FOX,Group Call,None
+1445,17077,LaGrande_RadioClub,Group Call,None
+1446,17520,MMRA,Group Call,None
+1447,17760,QSO Done,Group Call,None
+1448,18207,BessoLink,Group Call,None
+1449,18371,Tities's Family,Group Call,None
+1450,18621,Luzerne County DMR,Group Call,None
+1451,18643,Nepa Connection,Group Call,None
+1452,19032,Lehigh Valley Hams,Group Call,None
+1453,19050,Lone Wolf System,Group Call,None
+1454,19084,CMC72,Group Call,None
+1455,19165,Port Coquitlam BC - E BIKE &amp; HAM RADIO,Group Call,None
+1456,19191,Manistee Allstar Bridge,Group Call,None
+1457,19193,Himeji Castle,Group Call,None
+1458,19283,VU3YFL,Group Call,None
+1459,19288,Shelby Amateur Radio Club,Group Call,None
+1460,19373,93s and 73s,Group Call,None
+1461,19397,GIBRALTAR-ZB2MR,Group Call,None
+1462,19400,Arkansas AUXCOMM Statewide,Group Call,None
+1463,19401,Cabway Radio Techs,Group Call,None
+1464,19402,Glenda Project,Group Call,None
+1465,19406,Cigar Bar,Group Call,None
+1466,19461,Eastern Kentucky,Group Call,None
+1467,19463,International YL net,Group Call,None
+1468,19540,W9DMC,Group Call,None
+1469,19570,Afton Tennessee,Group Call,None
+1470,19587,Magyarorszag,Group Call,None
+1471,19614,Budapest,Group Call,None
+1472,19681,KP4ARA,Group Call,None
+1473,19701,CHABAD WEST BOCA,Group Call,None
+1474,19810,Belize,Group Call,None
+1475,20000,NAKAYAMA,Group Call,None
+1476,20001,K1SCD - Ham Radio Saves Lives,Group Call,None
+1477,20002,Yorkshire Mesh Radio Club,Group Call,None
+1478,20151,A couple of dudes on the radio,Group Call,None
+1479,20157,DX1HAM,Group Call,None
+1480,20200,HELLAS CQ AETHER HELLAS BRIDGE C4FM YSF TGIF,Group Call,None
+1481,20201,HELLAS Zone Net,Group Call,None
+1482,20202,GREECE DV,Group Call,None
+1483,20203,Hellas-Node,Group Call,None
+1484,20210,Greek Europe,Group Call,None
+1485,20211,GR-TGIF-LAMIA,Group Call,None
+1486,20212,GR-C4FM-GROUP,Group Call,None
+1487,20215,Hellas-20215,Group Call,None
+1488,20217,Hellas-20217,Group Call,None
+1489,20218,Hellas-EchoLink-20218,Group Call,None
+1490,20219,Greek Globally Echolink Users,Group Call,None
+1491,20220,THESSALONIKI,Group Call,None
+1492,20221,SV2SNH,Group Call,None
+1493,20222,SV2SNH,Group Call,None
+1494,20223,SV2SNH,Group Call,None
+1495,20224,SV2SNH,Group Call,None
+1496,20225,SV2SNH,Group Call,None
+1497,20226,SV2SNH,Group Call,None
+1498,20227,SV2SNH,Group Call,None
+1499,20228,SV2SNH,Group Call,None
+1500,20229,SV2SNH,Group Call,None
+1501,20230,SV2SNH,Group Call,None
+1502,20240,HELLAS - THESSALIA,Group Call,None
+1503,20250,HELLAS-RHODES-ECHOLINK,Group Call,None
+1504,20251,basingstoke,Group Call,None
+1505,20260,NORTHWEST GREECE NETWORK,Group Call,None
+1506,20261,PREVEZA NETWORK,Group Call,None
+1507,20262,IOANNINA NETWORK,Group Call,None
+1508,20269,ARTA NETWORK,Group Call,None
+1509,20270,Good Vibes TG,Group Call,None
+1510,20273,TALK_TEST,Group Call,None
+1511,20278,My Private TGIF,Group Call,None
+1512,20281,KERKYRA DV,Group Call,None
+1513,20299,GREEK EMERGENCY NETWORK,Group Call,None
+1514,20313,KE8UOT ALLSTARLINK NODE 480540,Group Call,None
+1515,20319,ROOM TENPAKU,Group Call,None
+1516,20321,Pokémon,Group Call,None
+1517,20400,Nederland Centraal,Group Call,None
+1518,20401,Nederlands Tokkelgroepje,Group Call,None
+1519,20408,VERON Afd Centrum 08,Group Call,None
+1520,20424,Rijnmond,Group Call,None
+1521,20432,NL Noord-Brabant,Group Call,None
+1522,20538,Higashiosaka Digital,Group Call,None
+1523,20600,Belgian Multiprotocols,Group Call,None
+1524,20612,BELGIUM WAASLAND,Group Call,None
+1525,20620,BELGIUM RAGCHEW,Group Call,None
+1526,20621,Belgium Westhoek,Group Call,None
+1527,20665,violets bloom　1,Group Call,None
+1528,20666,LMP,Group Call,None
+1529,20699,FreeDMR Belgium,Group Call,None
+1530,20800,France,Group Call,None
+1531,20844,Nantes France,Group Call,None
+1532,20871,Saône et Loire,Group Call,None
+1533,20878,Rock Collecting,Group Call,None
+1534,20890,89 Network,Group Call,None
+1535,20899,RI49 France-Multiprotocole,Group Call,None
+1536,21000,Open Radio Network,Group Call,None
+1537,21212,EVAR (K7EVR) Digital Amateur Radio,Group Call,None
+1538,21332,2MC2,Group Call,None
+1539,21337,Dusty Radio,Group Call,None
+1540,21358,HAM-TETRA EA8,Group Call,None
+1541,21400,HAMRADIODX.es,Group Call,None
+1542,21401,EMERGENCIAS ANDALUCIA - QSO,Group Call,None
+1543,21406,Radioclub AREX,Group Call,None
+1544,21411,Extremadura,Group Call,None
+1545,21412,Vallatellon,Group Call,None
+1546,21413,Provincial cadiz,Group Call,None
+1547,21416,Aceh DMR,Group Call,None
+1548,21420,Grupo Radio Galena,Group Call,None
+1549,21421,Time for a cold one,Group Call,None
+1550,21428,NetStart,Group Call,None
+1551,21430,ea5ijt,Group Call,None
+1552,21433,Los Xostrones,Group Call,None
+1553,21440,CAMPA TORRES TEAM,Group Call,None
+1554,21441,TG SEVILLA,Group Call,None
+1555,21465,ADER,Group Call,None
+1556,21466,RF-NETWORK,Group Call,None
+1557,21467,Radio Vampiros,Group Call,None
+1558,21468,MultiSystem,Group Call,None
+1559,21469,Tupamaros,Group Call,None
+1560,21470,JOLCHHOBI NETWORK,Group Call,None
+1561,21472,La Campa,Group Call,None
+1562,21473,AMIGOS EN LA DISTANCIA,Group Call,None
+1563,21475,R3Net,Group Call,None
+1564,21482,HAM-TETRA-EA,Group Call,None
+1565,21483,RADIO MAKUTO ESPANA,Group Call,None
+1566,21490,UNIDAD CIVIL DE EMERGENCIAS,Group Call,None
+1567,21491,UCEVA (EMERGENCIAS),Group Call,None
+1568,21499,TOTEMER - RED ZULU,Group Call,None
+1569,21600,Balaton Boyz,Group Call,None
+1570,21650,Csendes sarok,Group Call,None
+1571,21756,TACLINK-OPS,Group Call,None
+1572,21877,E701BFF,Group Call,None
+1573,21888,E701BFF,Group Call,None
+1574,22036,Kraljevo DMR,Group Call,None
+1575,22039,South Louisiana Rag Chew,Group Call,None
+1576,22055,Lokal,Group Call,None
+1577,22066,Cluster Cmare,Group Call,None
+1578,22090,MESSINA,Group Call,None
+1579,22099,TG VACANZE,Group Call,None
+1580,22115,Vigili del Fuoco Volontari Italia,Group Call,None
+1581,22167,Cluster Castellamma di Stabia,Group Call,None
+1582,22200,HBLink Italy,Group Call,None
+1583,22201,YSF CMARE,Group Call,None
+1584,22202,IT-POC RADIO,Group Call,None
+1585,22206,A.O.T Ondatelematica,Group Call,None
+1586,22208,ITALY CENTRO,Group Call,None
+1587,22209,LOCALE,Group Call,None
+1588,22210,Talkgroup Napoli,Group Call,None
+1589,22211,P.C.R.E. Protezione Civile Radiocomunicazioni Emergenza,Group Call,None
+1590,22212,Adna,Group Call,None
+1591,22215,FreeDMR TG-22215,Group Call,None
+1592,22216,FD_ADN Systms TG22216,Group Call,None
+1593,22217,Ras Sardegna MP,Group Call,None
+1594,22218,Ras Sardegna mp,Group Call,None
+1595,22220,ItalyNet Conference,Group Call,None
+1596,22222,GardaLake,Group Call,None
+1597,22225,K2,Group Call,None
+1598,22226,K2xx,Group Call,None
+1599,22227,TGIF-K2,Group Call,None
+1600,22232,NETRADIO,Group Call,None
+1601,22233,ITALY HAM,Group Call,None
+1602,22235,Talkgroup ROSETO,Group Call,None
+1603,22241,FD_ADN System 22241,Group Call,None
+1604,22245,ITALIA_Sud,Group Call,None
+1605,22251,FreeDMR-22251,Group Call,None
+1606,22255,Gruppo Radio Grosseto - Italy,Group Call,None
+1607,22260,TEMATICO FREE,Group Call,None
+1608,22261,TG ABRUZZO,Group Call,None
+1609,22265,ITALY TERAMO TGIF,Group Call,None
+1610,22266,Abruzzo Radio,Group Call,None
+1611,22267,IU3GMR_TGIF,Group Call,None
+1612,22270,TRANI-BAT,Group Call,None
+1613,22271,PUGLIA,Group Call,None
+1614,22272,CANOSA-BAT,Group Call,None
+1615,22273,IT-C4FM_BAT,Group Call,None
+1616,22274,ANDRIA-BAT,Group Call,None
+1617,22275,BISCEGLIE-BAT,Group Call,None
+1618,22276,Trani Conference,Group Call,None
+1619,22277,ANDRIA (BT) Conference,Group Call,None
+1620,22278,MARGHERITA-BAT,Group Call,None
+1621,22279,SMAM,Group Call,None
+1622,22280,Talkgroup Caserta,Group Call,None
+1623,22281,DMR ITALIA,Group Call,None
+1624,22283,Talkgroup Campania,Group Call,None
+1625,22288,TG Avellino,Group Call,None
+1626,22291,FreeDMR-22291,Group Call,None
+1627,22298,INFO TRAFFICO ITALIA,Group Call,None
+1628,22299,LAZIO EMERGENZE,Group Call,None
+1629,22301,ツッチーの部屋,Group Call,None
+1630,22302,tg Sardegna,Group Call,None
+1631,22312,DVSwitch Members,Group Call,None
+1632,22320,Echolink Italynet,Group Call,None
+1633,22389,Grel,Group Call,None
+1634,22391,FreeDMR-Sicilia,Group Call,None
+1635,22406,AllStarnode,Group Call,None
+1636,22407,TG AOT PESCARA ITALY,Group Call,None
+1637,22440,IR0ZXD-R,Group Call,None
+1638,22474,Myrtle Street Repeater Association,Group Call,None
+1639,22481,AMRS GROUP,Group Call,None
+1640,22486,ITALY GPG,Group Call,None
+1641,22487,Matrix Reloaded,Group Call,None
+1642,22524,CFLAG Tac 1,Group Call,None
+1643,22556,Stafford Virginia,Group Call,None
+1644,22581,Hatton Park Radio Club,Group Call,None
+1645,22586,Mahoroba ARC,Group Call,None
+1646,22587,VOIP Kitakatsuragi Nara,Group Call,None
+1647,22600,2600net - irc.scuttled.net/#hamradio fb.2600.chat/#hamradio,Group Call,None
+1648,22603,AltComms,Group Call,None
+1649,22606,The GNU Water Hole,Group Call,None
+1650,22607,RO-POTA,Group Call,None
+1651,22609,HAM-YO,Group Call,None
+1652,22622,România,Group Call,None
+1653,22634,DXLink,Group Call,None
+1654,22666,GLOBAL NETWORK,Group Call,None
+1655,22747,kyoto-yamasina,Group Call,None
+1656,22762,CARMA,Group Call,None
+1657,22777,Talkgroup FRN,Group Call,None
+1658,22812,Geneva-CH,Group Call,None
+1659,22813,Alpes vaudoises,Group Call,None
+1660,22816,Prevenzione e soccorso in montagna,Group Call,None
+1661,22824,Echolink Swiss Italian,Group Call,None
+1662,22825,Multiprotocoll Swiss Italian,Group Call,None
+1663,22888,Our Coffee Shop - 2nd Cup,Group Call,None
+1664,23017,JA HAM CAFE TGIF,Group Call,None
+1665,23179,Glossop,Group Call,None
+1666,23200,Austria-All,Group Call,None
+1667,23221,SERN - Emcomm 1,Group Call,None
+1668,23222,SERN Emcomm 2,Group Call,None
+1669,23223,SERN Emcomm 3,Group Call,None
+1670,23229,Poc-link,Group Call,None
+1671,23400,New System Amateur Radio Operators Network,Group Call,None
+1672,23401,Duston-AR,Group Call,None
+1673,23414,NW Radio Group UK,Group Call,None
+1674,23416,400Club,Group Call,None
+1675,23423,BARS - Bolsover Amateur Radio Society,Group Call,None
+1676,23426,FreeSTAR International,Group Call,None
+1677,23441,Ears Radio,Group Call,None
+1678,23450,YorkshireNetUK,Group Call,None
+1679,23451,CQ North East,Group Call,None
+1680,23452,CQ North West,Group Call,None
+1681,23453,CQ Scotland,Group Call,None
+1682,23454,CQ Northern Ireland,Group Call,None
+1683,23455,CQ Wales,Group Call,None
+1684,23456,COAST 2 COAST (DMR Multi-Network),Group Call,None
+1685,23457,FB Multimode,Group Call,None
+1686,23458,Christ With Us,Group Call,None
+1687,23460,UK North East CQ,Group Call,None
+1688,23461,SARC,Group Call,None
+1689,23491,604 Users Cambridge,Group Call,None
+1690,23499,North Coast Watch N.I.,Group Call,None
+1691,23500,London TG,Group Call,None
+1692,23501,Soccer,Group Call,None
+1693,23503,Southern England YSF - 88688,Group Call,None
+1694,23510,South East Chat UK,Group Call,None
+1695,23519,Bluebell Hill Kent UK,Group Call,None
+1696,23520,North West (cumbriaCQ) UK GB,Group Call,None
+1697,23524,CFLAG DMR,Group Call,None
+1698,23525,Extended Freedom Network,Group Call,None
+1699,23526,HUBNet,Group Call,None
+1700,23530,Yorkshire- Link,Group Call,None
+1701,23531,RAYNET UK National,Group Call,None
+1702,23534,CumbriaCQ,Group Call,None
+1703,23535,G1SCQ Allstar Bridge,Group Call,None
+1704,23538,E.A.R.S Yorkshire,Group Call,None
+1705,23551,ALBA SCOTLAND Allstar Multimode,Group Call,None
+1706,23552,MS0NTR Club,Group Call,None
+1707,23557,Scotland East,Group Call,None
+1708,23558,Highlands &amp; Islands,Group Call,None
+1709,23559,Scot West,Group Call,None
+1710,23560,North East UK TGIF,Group Call,None
+1711,23561,North North East UK TGIF,Group Call,None
+1712,23566,South Wales Digital Group,Group Call,None
+1713,23567,Clubnet UK,Group Call,None
+1714,23573,Herts &amp; Essex Amateur Radio Society,Group Call,None
+1715,23579,Digital Dragon Radio,Group Call,None
+1716,23585,Salisbury Meshcore,Group Call,None
+1717,23590,East Midlands UK,Group Call,None
+1718,23591,Nottinghamshire Link,Group Call,None
+1719,23595,OZ-DMR Chat/News,Group Call,None
+1720,23599,Lincolnshire Live,Group Call,None
+1721,23669,74ARPSCADM,Group Call,None
+1722,23800,Spyder Ryders,Group Call,None
+1723,23834,Central Virginia Tech Talk,Group Call,None
+1724,23911,PUERTO RICO SKYWARN GROUP,Group Call,None
+1725,24000,Talk to Sweden,Group Call,None
+1726,24016,24016,Group Call,None
+1727,24071,Jonkoping HUB,Group Call,None
+1728,24072,SK7HR Local,Group Call,None
+1729,24112,Nordic Truckers,Group Call,None
+1730,24113,Nordic TechPreppers,Group Call,None
+1731,24211,LA DX Group,Group Call,None
+1732,24230,JH9ZAK Group,Group Call,None
+1733,24598,KJ4OHN Bridge,Group Call,None
+1734,24682,PIAGGIO SPA,Group Call,None
+1735,24769,Exploring Digital,Group Call,None
+1736,24901,SWVARA WV,Group Call,None
+1737,24910,The Meeting Place,Group Call,None
+1738,24911,Dares,Group Call,None
+1739,24934,Departure Room,Group Call,None
+1740,25000,QRZ 250 Aid,Group Call,None
+1741,25016,FALCON,Group Call,None
+1742,25069,Tver city,Group Call,None
+1743,25077,JAYS - DMR EXPERIMENTATION GROUP,Group Call,None
+1744,25118,Drive Time Uk  Worldwide,Group Call,None
+1745,25161,SavageOverlanders,Group Call,None
+1746,25225,Reduced Salt Ham Radio,Group Call,None
+1747,25253,niconico,Group Call,None
+1748,25378,ALERTradio ERC,Group Call,None
+1749,25473,CTXLRS,Group Call,None
+1750,25500,Ukrainian Frequency Friends,Group Call,None
+1751,25501,Kyiv city,Group Call,None
+1752,25504,Dnipro,Group Call,None
+1753,25508,Zaporizhzhia,Group Call,None
+1754,25510,Kyivska obl,Group Call,None
+1755,25511,OdesaRadioLink,Group Call,None
+1756,25515,Nikolaev,Group Call,None
+1757,25516,Odesa,Group Call,None
+1758,25517,Poltava,Group Call,None
+1759,25530,Husky_Obolon,Group Call,None
+1760,25544,Echolink UA,Group Call,None
+1761,25548,Old_Odessa,Group Call,None
+1762,25550,Одесский Радио Линк,Group Call,None
+1763,25555,ORLink,Group Call,None
+1764,25578,Tri Topora,Group Call,None
+1765,25583,Ukrainian Ham Network,Group Call,None
+1766,25627,Krasnodar,Group Call,None
+1767,25660,Prepper Comms Thru Ham,Group Call,None
+1768,25702,KOW Tristate Area,Group Call,None
+1769,25777,Three_Axes,Group Call,None
+1770,25850,Chesapeke Bay Radio Association,Group Call,None
+1771,25951,Bluestone Amateur Radio Club Hinton WV,Group Call,None
+1772,25981,Western Greenbrier County WV,Group Call,None
+1773,26000,Phone Phreaking,Group Call,None
+1774,26009,EmCommPoland,Group Call,None
+1775,26011,Gryf Szczecin,Group Call,None
+1776,26043,Poland Podlasie,Group Call,None
+1777,26055,PolStar Network,Group Call,None
+1778,26059,Poland Kurpie,Group Call,None
+1779,26066,Poland Wroclaw,Group Call,None
+1780,26067,Legnica,Group Call,None
+1781,26076,Poland Starachowice,Group Call,None
+1782,26077,Special Stations Group,Group Call,None
+1783,26078,Poland Kutno,Group Call,None
+1784,26095,Poland JURA,Group Call,None
+1785,26099,Poland Silesia,Group Call,None
+1786,26221,NDR BSG AFU Hamburg City,Group Call,None
+1787,26238,AB WEST 26238,Group Call,None
+1788,26250,DE-Saarland,Group Call,None
+1789,26252,DE-Rheinhessen,Group Call,None
+1790,26254,26254,Group Call,None
+1791,26256,DE-Kusel,Group Call,None
+1792,26258,DE-Merzweiler,Group Call,None
+1793,26260,DE-Ulm,Group Call,None
+1794,26269,DL-Hessen/RLP,Group Call,None
+1795,26270,Funkfreunde Rhein-Main,Group Call,None
+1796,26271,Baden (Baden-Baden),Group Call,None
+1797,26275,A24 &amp; Friends,Group Call,None
+1798,26277,Schwarzwald,Group Call,None
+1799,26278,Schwarzwald Test TG,Group Call,None
+1800,26363,Fernmeldezug SAL,Group Call,None
+1801,26370,Ulm,Group Call,None
+1802,26403,DE-SL-Saar,Group Call,None
+1803,26421,Hamburg C4FM,Group Call,None
+1804,26429,DL-Nordwest,Group Call,None
+1805,26444,Inselfreunde,Group Call,None
+1806,26480,Scan New England,Group Call,None
+1807,26486,Draussenfunker,Group Call,None
+1808,26512,Warsaw NXDN Group 26512 Poland (DMR Link),Group Call,None
+1809,26544,The Kyoto Rakutō Neighborhood Chat,Group Call,None
+1810,26633,Kaizo,Group Call,None
+1811,26655,Akuragawa,Group Call,None
+1812,26669,SABAE Radio Network,Group Call,None
+1813,26677,Riverstone Yokkaichi,Group Call,None
+1814,26699,Tarusaka,Group Call,None
+1815,26800,Galloway Township OEM,Group Call,None
+1816,26911,TGIF POLISH HAM RADIO GROUP,Group Call,None
+1817,26968,License Free Radio JAPAN CB 1CH,Group Call,None
+1818,27010,GRUPPO RADIO PAVESE,Group Call,None
+1819,27079,N8MBS,Group Call,None
+1820,27107,THE HAMSTERS,Group Call,None
+1821,27125,Betuwe Amateurs,Group Call,None
+1822,27131,Idaho,Group Call,None
+1823,27144,THE 27144 Group,Group Call,None
+1824,27239,Denton NC,Group Call,None
+1825,27295,Club KST,Group Call,None
+1826,27304,SORA PATNA,Group Call,None
+1827,27360,Troublemakers,Group Call,None
+1828,27372,The NXG Hub,Group Call,None
+1829,27373,Wallburg NC,Group Call,None
+1830,27382,Iu4dbu-iz2osd,Group Call,None
+1831,27384,HIRPINIA,Group Call,None
+1832,27439,Tennessee Amateur Radio Prepper Net,Group Call,None
+1833,27500,CCAR Link,Group Call,None
+1834,27501,NC4ES Chat 1,Group Call,None
+1835,27502,NC4ES Chat 2,Group Call,None
+1836,27520,NC Rippin Lips,Group Call,None
+1837,27524,SlackTown,Group Call,None
+1838,27534,N3LF-NZ3C Weekly Net,Group Call,None
+1839,27549,BR549 chat,Group Call,None
+1840,27550,East Tn DMR Newbies,Group Call,None
+1841,27555,Tiel Netherlands,Group Call,None
+1842,27596,CERT Youngsville NC,Group Call,None
+1843,27622,DigiCommCafe,Group Call,None
+1844,27715,CQ-Ohio,Group Call,None
+1845,27772,W8OAK Oakland County ARPSC,Group Call,None
+1846,27800,Kanata Hams,Group Call,None
+1847,27906,Yooper Amateur Radio Club KC8NWS,Group Call,None
+1848,27948,The Batcave,Group Call,None
+1849,28054,KC0KW - DO NOT USE,Group Call,None
+1850,28092,Lincoln County NC Area Communications,Group Call,None
+1851,28100,loUiSiAna Nationwide,Group Call,None
+1852,28101,Louisiana Nationwide Tac2,Group Call,None
+1853,28112,ATAKD,Group Call,None
+1854,28121,PRIVATE TG,Group Call,None
+1855,28122,EKSTERS,Group Call,None
+1856,28257,MB7IDW,Group Call,None
+1857,28299,America Ragchew,Group Call,None
+1858,28300,DL-TGIF-Ruhrpott,Group Call,None
+1859,28315,MOCO NC DMR,Group Call,None
+1860,28345,DX Amateur Radio Exams,Group Call,None
+1861,28377,New York Link,Group Call,None
+1862,28439,CanoeLumberRiver_com Columbus County NC,Group Call,None
+1863,28476,Railhams,Group Call,None
+1864,28499,Pernik(Bulgaria),Group Call,None
+1865,28600,Türkiye multi mode reflector,Group Call,None
+1866,28601,ADANA,Group Call,None
+1867,28603,AFYON,Group Call,None
+1868,28604,AGRI,Group Call,None
+1869,28606,DMR Ankara,Group Call,None
+1870,28607,ANTALYA,Group Call,None
+1871,28609,AYDIN,Group Call,None
+1872,28616,BURSA,Group Call,None
+1873,28626,ESKISEHIR,Group Call,None
+1874,28627,GAZIANTEP,Group Call,None
+1875,28631,HATAY,Group Call,None
+1876,28633,MERSIN,Group Call,None
+1877,28634,ISTANBUL,Group Call,None
+1878,28635,IZMIR,Group Call,None
+1879,28638,KAYSERI,Group Call,None
+1880,28642,KONYA,Group Call,None
+1881,28645,MANISA,Group Call,None
+1882,28646,KAHRAMANMARAS,Group Call,None
+1883,28647,MARDIN,Group Call,None
+1884,28652,ORDU,Group Call,None
+1885,28657,SINOP,Group Call,None
+1886,28659,TEKIRDAG,Group Call,None
+1887,28677,YALOVA,Group Call,None
+1888,28681,Tasylorsville,Group Call,None
+1889,28690,QRV73,Group Call,None
+1890,28691,Disaster Emergency (Afet Acil),Group Call,None
+1891,28698,GW-EA7KNK,Group Call,None
+1892,28699,SFR LİNK,Group Call,None
+1893,28700,Houston-County-TN,Group Call,None
+1894,28753,K5NWZ AllStar Bridge,Group Call,None
+1895,28781,Repeater Owners And RF Enthusiasts,Group Call,None
+1896,28952,3 Counties Radio,Group Call,None
+1897,29014,Make someone happy,Group Call,None
+1898,29020,Kershaw County ARC,Group Call,None
+1899,29078,Kershaw ARES,Group Call,None
+1900,29129,Travelers_Rest,Group Call,None
+1901,29166,YRD,Group Call,None
+1902,29170,Midlands Skywarn,Group Call,None
+1903,29185,Stump Knocker,Group Call,None
+1904,29186,Eden Army,Group Call,None
+1905,29203,Columbia Amateur Radio Club,Group Call,None
+1906,29252,Oklahoma Hamsomniac Reflector,Group Call,None
+1907,29332,Alaska Morning Net,Group Call,None
+1908,29401,Charleston SC,Group Call,None
+1909,29536,W4PDE,Group Call,None
+1910,29642,Scorpion,Group Call,None
+1911,29660,KB3AWQ Multiband System - Pennsylvania,Group Call,None
+1912,29662,Cary CERT,Group Call,None
+1913,29930,New Mexico Multiprotocol,Group Call,None
+1914,29969,GRC-Net,Group Call,None
+1915,30000,Military Pilots Lounge,Group Call,None
+1916,30013,Enelaire,Group Call,None
+1917,30070,IRLP_0070,Group Call,None
+1918,30087,IRLP_0087 - Allstar_42121,Group Call,None
+1919,30092,IRLP_0092 and Echolink MICH-EXP 593804,Group Call,None
+1920,30093,Hams On The Move,Group Call,None
+1921,30104,Arendator,Group Call,None
+1922,30140,CTG TalkGroup,Group Call,None
+1923,30159,RARC East TN,Group Call,None
+1924,30165,TG CAMPOS RJ,Group Call,None
+1925,30180,Villa Rica Radio Club (VRRC) GA,Group Call,None
+1926,30198,Bahia Digital,Group Call,None
+1927,30200,TGIF Emergency Services Group TAC 0,Group Call,None
+1928,30201,TGIF Emergency Services TAC 1,Group Call,None
+1929,30203,The Canada Hub,Group Call,None
+1930,30214,VA7FK,Group Call,None
+1931,30221,Discussions Québec,Group Call,None
+1932,30231,TORONTO CANADA,Group Call,None
+1933,30232,Golden Horseshoe Ontario Canada,Group Call,None
+1934,30233,VE3RIG,Group Call,None
+1935,30235,Canadian Caribbean Amateur Radio Club,Group Call,None
+1936,30236,Texas Chat,Group Call,None
+1937,30240,Cluck Cluck Chicken Truck,Group Call,None
+1938,30245,Mauricie-Quebec,Group Call,None
+1939,30249,BISON,Group Call,None
+1940,30253,Central Georgia TGIF,Group Call,None
+1941,30262,Mabuhay-Canada-Link,Group Call,None
+1942,30269,Digital Lids Network,Group Call,None
+1943,30273,Van Isle Connect,Group Call,None
+1944,30277,R.A.T.S. Digital Network Group,Group Call,None
+1945,30278,Filipinas Digital Network Group,Group Call,None
+1946,30401,Appalachian Repeater Association Link,Group Call,None
+1947,30403,West Virginia Statewide,Group Call,None
+1948,30404,WV-LINK NETWORK,Group Call,None
+1949,30451,Palmetto TGIF,Group Call,None
+1950,30639,NorCal,Group Call,None
+1951,30736,Catoosa Tac1,Group Call,None
+1952,30813,Grovetown Ga,Group Call,None
+1953,30824,Thomson-McDuffie County GA USA,Group Call,None
+1954,30847,Chandler Hams,Group Call,None
+1955,31001,NC4ES Cluster,Group Call,None
+1956,31002,Chatham County NC AUXCOMM,Group Call,None
+1957,31003,Central NC AUXCOMM,Group Call,None
+1958,31004,US Severe WX,Group Call,None
+1959,31010,Alabama Link,Group Call,None
+1960,31011,ARMS,Group Call,None
+1961,31012,KQ4ESQ Repeater Link,Group Call,None
+1962,31013,ALERT-K4NWS,Group Call,None
+1963,31018,KC2ABV REPEATER SYSTEM AllSTAR 419811,Group Call,None
+1964,31031,IRC hf-uhf,Group Call,None
+1965,31033,AGUADILLA,Group Call,None
+1966,31034,AGUADA,Group Call,None
+1967,31049,Bayou State Remote Exam,Group Call,None
+1968,31050,FISHOOK/COWPADDY,Group Call,None
+1969,31051,Arkansas WX,Group Call,None
+1970,31052,FCARC2,Group Call,None
+1971,31055,Arkansas StateWide,Group Call,None
+1972,31060,Resonant Frequency Podcast,Group Call,None
+1973,31066,SoCal,Group Call,None
+1974,31069,BADCAL,Group Call,None
+1975,31089,Hytera USA,Group Call,None
+1976,31100,Midwest 100,Group Call,None
+1977,31101,AMERINET,Group Call,None
+1978,31111,Hotspot Helpline,Group Call,None
+1979,31113,Somos Latinos USA,Group Call,None
+1980,31114,okayamaFREE,Group Call,None
+1981,31121,First Coast DMR,Group Call,None
+1982,31122,Clay County DMR,Group Call,None
+1983,31123,Treasure Coast Florida,Group Call,None
+1984,31126,Nassau FL TGIG,Group Call,None
+1985,31128,Winter Garden Florida,Group Call,None
+1986,31129,Orlando Hamcation,Group Call,None
+1987,31132,South Georgia,Group Call,None
+1988,31133,First Coast Scouts,Group Call,None
+1989,31134,North Georgia,Group Call,None
+1990,31137,XLX-137,Group Call,None
+1991,31139,GA CatWalk (Catoosa/Walker),Group Call,None
+1992,31144,NEDR - Rhode Island Statewide,Group Call,None
+1993,31146,LPCARC - Indiana,Group Call,None
+1994,31163,Gaming Central,Group Call,None
+1995,31164,KI9NG Allstar Link,Group Call,None
+1996,31169,Bad-Cap-Group,Group Call,None
+1997,31170,Round Lake Area,Group Call,None
+1998,31171,Illinois Link,Group Call,None
+1999,31172,NISW,Group Call,None
+2000,31173,Northern Illinois Ecomm,Group Call,None
+2001,31177,WESDIG Western US Digital Group W7DGT,Group Call,None
+2002,31180,ON PATROL LIVE- Friday/Sat Nights - XLX389,Group Call,None
+2003,31181,Seymour / Jackson County Indiana,Group Call,None
+2004,31182,Indianapolis Indiana,Group Call,None
+2005,31183,Severe Weather- Radar Watching,Group Call,None
+2006,31184,Columbus Indiana Area,Group Call,None
+2007,31185,Columbus 2,Group Call,None
+2008,31186,KV9Q Indiana Admin,Group Call,None
+2009,31187,KE9MS,Group Call,None
+2010,31188,KV9Q-,Group Call,None
+2011,31189,THE CELLAR- XLX389,Group Call,None
+2012,31193,NW-Iowa_3,Group Call,None
+2013,31200,PCRRMN,Group Call,None
+2014,31201,BYRG Chat,Group Call,None
+2015,31204,Sunflower State TGIF,Group Call,None
+2016,31205,Kansas TGIF,Group Call,None
+2017,31207,Sunflower Net,Group Call,None
+2018,31213,A13 Group,Group Call,None
+2019,31217,Central Illinois Skywarn,Group Call,None
+2020,31219,Friends of K2EJ,Group Call,None
+2021,31221,SELCOM,Group Call,None
+2022,31222,LA AUXCOMM,Group Call,None
+2023,31225,Southeast Louisiana,Group Call,None
+2024,31226,World Wide Chat (MULTI-MODES),Group Call,None
+2025,31227,Acadiana Louisiana,Group Call,None
+2026,31229,ArkLaTex,Group Call,None
+2027,31230,UFB New England,Group Call,None
+2028,31234,3 Rivers Repeater System,Group Call,None
+2029,31238,Foxhole Radio Network ASL 547942,Group Call,None
+2030,31257,NEARC,Group Call,None
+2031,31258,SSN Tracking Party,Group Call,None
+2032,31261,Oakland County MI Winlink,Group Call,None
+2033,31264,DUDE-Link,Group Call,None
+2034,31266,Michigan Nets,Group Call,None
+2035,31267,West Michigan,Group Call,None
+2036,31268,MichiganOne DMR Tech Net,Group Call,None
+2037,31272,Minnesota Metro,Group Call,None
+2038,31273,Northstar Hub,Group Call,None
+2039,31274,Minnesota Chat,Group Call,None
+2040,31275,SE Minnesota,Group Call,None
+2041,31276,TesterBesterTester,Group Call,None
+2042,31279,MN Severe WX,Group Call,None
+2043,31281,NEM One,Group Call,None
+2044,31284,Brooklyn Boys NYC,Group Call,None
+2045,31285,NorthEast Mississippi,Group Call,None
+2046,31286,premiere communications group,Group Call,None
+2047,31287,South Mississippi,Group Call,None
+2048,31288,NorthWest Mississippi,Group Call,None
+2049,31291,Queen City Net,Group Call,None
+2050,31299,NE MS TAC,Group Call,None
+2051,31301,Montana,Group Call,None
+2052,31309,Montana ARES,Group Call,None
+2053,31311,Nebraska_Hub,Group Call,None
+2054,31313,US RAGCHEW,Group Call,None
+2055,31316,Ludowici folks,Group Call,None
+2056,31318,Cross Band Campers Amateur Radio Group,Group Call,None
+2057,31320,IRN - International Radio Network,Group Call,None
+2058,31326,Alpha Radio Club,Group Call,None
+2059,31331,Northern NH AllStar Link,Group Call,None
+2060,31337,Hax0rNet,Group Call,None
+2061,31340,CNJHAM,Group Call,None
+2062,31344,kb2rhn,Group Call,None
+2063,31358,443.600 Repeater link,Group Call,None
+2064,31360,NY-NJ-PA TriState,Group Call,None
+2065,31368,TAC LAKE AMERICA,Group Call,None
+2066,31369,Harnett County NC AUXCOMM,Group Call,None
+2067,31370,NC TAC,Group Call,None
+2068,31371,TriangleNC,Group Call,None
+2069,31372,Eastern NC Disaster,Group Call,None
+2070,31373,Central NC Disaster,Group Call,None
+2071,31374,Carolina Link,Group Call,None
+2072,31375,High Rock Lake NC,Group Call,None
+2073,31376,Chatham AuxComm,Group Call,None
+2074,31377,Foothills Wave Whisperers,Group Call,None
+2075,31378,US-Gate City,Group Call,None
+2076,31379,Piedmont Triad Network NC,Group Call,None
+2077,31380,Misfits ARC of NC,Group Call,None
+2078,31390,TORCON WX,Group Call,None
+2079,31391,OHIO Morrow/Delaware/Marion/Knox,Group Call,None
+2080,31394,Southwest Ohio,Group Call,None
+2081,31398,BBARC,Group Call,None
+2082,31402,Oklahoma DMR,Group Call,None
+2083,31403,OklahomaLink,Group Call,None
+2084,31405,Canadian Valley Radio Club NF5Q - Oklahoma,Group Call,None
+2085,31406,SAVHAMS,Group Call,None
+2086,31411,Voice Assistant,Group Call,None
+2087,31415,WB6EQK,Group Call,None
+2088,31416,The Nerd and Geek Talkgroup,Group Call,None
+2089,31420,PA PUBLIC SAFETY AMATEUR RADIO CLUB,Group Call,None
+2090,31421,Pennsylvania Connect,Group Call,None
+2091,31422,Pennsylvania ACS,Group Call,None
+2092,31423,Pennsylvania Tactical,Group Call,None
+2093,31429,TACDA Members,Group Call,None
+2094,31443,NORTHEAST SKYWARN,Group Call,None
+2095,31444,RHODE ISLAND DIGITAL LINK,Group Call,None
+2096,31451,SC Chat,Group Call,None
+2097,31452,Beaufort SC Wx Alerts,Group Call,None
+2098,31453,Firefighting Ham,Group Call,None
+2099,31454,KQ4SFF Bluffton SC Area Chat,Group Call,None
+2100,31455,N1RCW Local TG,Group Call,None
+2101,31456,Charlotte County FL ARES,Group Call,None
+2102,31458,SC Midlands,Group Call,None
+2103,31459,SC Pee Dee,Group Call,None
+2104,31465,Findlay Arts,Group Call,None
+2105,31466,Sd Digital,Group Call,None
+2106,31467,Qnuckle Heads,Group Call,None
+2107,31470,West TN Mutual Aid (WTMA),Group Call,None
+2108,31471,TN10 West TN Talk,Group Call,None
+2109,31473,TN TAC System,Group Call,None
+2110,31477,Tennessee Outlaws,Group Call,None
+2111,31479,Fayetteville Arkansas,Group Call,None
+2112,31481,North Texas,Group Call,None
+2113,31482,West Tx,Group Call,None
+2114,31483,South Tx,Group Call,None
+2115,31484,Southeast Tx,Group Call,None
+2116,31485,Central Tx,Group Call,None
+2117,31486,Austin Texas,Group Call,None
+2118,31489,DMR Track,Group Call,None
+2119,31500,Central New York and the 315 area code,Group Call,None
+2120,31501,FloridaKey,Group Call,None
+2121,31505,Ronald Ergen,Group Call,None
+2122,31513,SWVA DMR,Group Call,None
+2123,31515,Tidewater Virginia,Group Call,None
+2124,31516,Hampton Roads,Group Call,None
+2125,31525,Golden Isles of Brunswick GA,Group Call,None
+2126,31535,TechTalk,Group Call,None
+2127,31536,Space Junkies Network,Group Call,None
+2128,31540,North Alabama,Group Call,None
+2129,31555,WI-DMR,Group Call,None
+2130,31560,Southeast Wyoming,Group Call,None
+2131,31570,Bald Rock Amateur Radio Club,Group Call,None
+2132,31578,LERTCOM,Group Call,None
+2133,31580,The NERDS-New Mexicans Engaged in Radio Discussions,Group Call,None
+2134,31581,KD2UQK Long Island NY - TGIF DMR,Group Call,None
+2135,31600,Indiana outdoors,Group Call,None
+2136,31620,KOD,Group Call,None
+2137,31624,KOD 2,Group Call,None
+2138,31625,The Hangout Spot,Group Call,None
+2139,31649,Lake Superior,Group Call,None
+2140,31650,SDFARC,Group Call,None
+2141,31654,4SQRP,Group Call,None
+2142,31655,Ham Radio Venture Overland,Group Call,None
+2143,31656,America Link,Group Call,None
+2144,31661,OMIK,Group Call,None
+2145,31662,JVTMiami1,Group Call,None
+2146,31664,KE8CB TG,Group Call,None
+2147,31665,TGIF The Mothership,Group Call,None
+2148,31667,Amateur Radio Collective of Western Carolina,Group Call,None
+2149,31669,KE0KEY Global DX System,Group Call,None
+2150,31670,DIGITAL LINK,Group Call,None
+2151,31675,REF020A Bridge,Group Call,None
+2152,31678,Catawba Valley DMR,Group Call,None
+2153,31679,Blind Hams Network,Group Call,None
+2154,31683,PRESCOTT,Group Call,None
+2155,31686,Skywarn Youth,Group Call,None
+2156,31688,NEHUB,Group Call,None
+2157,31689,FDCCU TG,Group Call,None
+2158,31691,TriStateDMR,Group Call,None
+2159,31699,Atlantic Coast Digital,Group Call,None
+2160,31701,Starfleet Amateur Radio Group - SFARG - 31701,Group Call,None
+2161,31725,NY NJ weather,Group Call,None
+2162,31726,Ocean county,Group Call,None
+2163,31727,Garden State Emergency News,Group Call,None
+2164,31744,W4IY,Group Call,None
+2165,31745,Woodbridge Wireless Group,Group Call,None
+2166,31753,WarriorNotes Radio Fellowship,Group Call,None
+2167,31760,XPR Pinoy Network,Group Call,None
+2168,31765,Sheridan Co. Amateur Radio Club,Group Call,None
+2169,31770,RFinder Users Group,Group Call,None
+2170,31775,FILAM Hams,Group Call,None
+2171,31777,MadChan,Group Call,None
+2172,31801,The Gathering Spot,Group Call,None
+2173,31802,Chat Lounge,Group Call,None
+2174,31803,The Secret Talk Group,Group Call,None
+2175,31805,California Central Coast,Group Call,None
+2176,31817,W.O.T.A.R.,Group Call,None
+2177,31821,Jefferson State,Group Call,None
+2178,31828,North Carolina Mesh-Chat,Group Call,None
+2179,31829,WNC Fire Pit,Group Call,None
+2180,31860,Sweet Owen,Group Call,None
+2181,31888,FL-FART (Florida Amateur Radio Team),Group Call,None
+2182,31910,DC - MD - VA,Group Call,None
+2183,31911,Southeast Emergency Network,Group Call,None
+2184,31912,Boriken Memorial Pantheon,Group Call,None
+2185,31914,Friends Talk Group,Group Call,None
+2186,31918,NM Multi-Mode,Group Call,None
+2187,31921,Dog out Walkin',Group Call,None
+2188,31954,Michigan Colorado Connection,Group Call,None
+2189,31979,S&amp;E DISPATCH LLC REPEATER NETWORK,Group Call,None
+2190,31983,DVMIS Multimode ILS,Group Call,None
+2191,31999,My Knee Hurts,Group Call,None
+2192,32025,Columbia County FL,Group Call,None
+2193,32036,Clover Knot Heads,Group Call,None
+2194,32068,SPANISH DMR,Group Call,None
+2195,32080,LACQ CLUB,Group Call,None
+2196,32100,IU3GMR_BL,Group Call,None
+2197,32103,CW Ops,Group Call,None
+2198,32105,All Things Tech,Group Call,None
+2199,32112,NOODCOMMUNICATIE,Group Call,None
+2200,32124,Volusia County ARES,Group Call,None
+2201,32150,285 Tech Connect Radio Club - NA0TC,Group Call,None
+2202,32160,N8ZVZ Repeater,Group Call,None
+2203,32168,KE5JS Group,Group Call,None
+2204,32171,drycreek,Group Call,None
+2205,32266,BridgeCom Plus,Group Call,None
+2206,32278,Friends Chat,Group Call,None
+2207,32323,Paddy's Pub,Group Call,None
+2208,32384,AG5AA,Group Call,None
+2209,32433,Emcom training net,Group Call,None
+2210,32435,KF4ZZ Engineering,Group Call,None
+2211,32520,California High Desert,Group Call,None
+2212,32592,32592,Group Call,None
+2213,32682,KE5MS Group,Group Call,None
+2214,32769,WB2QBP,Group Call,None
+2215,32771,Sanford FL DMR,Group Call,None
+2216,32780,CCNY Alumni Hams Corner,Group Call,None
+2217,32824,K1MCO TG 32824 Central Florida,Group Call,None
+2218,32999,Tennessee Ham Chat,Group Call,None
+2219,33001,BORICUAS TGIF,Group Call,None
+2220,33012,PR-CAGUAS,Group Call,None
+2221,33013,Latinos Unidos,Group Call,None
+2222,33014,BORICUAPA,Group Call,None
+2223,33015,PR Boriken Digital Network,Group Call,None
+2224,33030,BORIQUENSES,Group Call,None
+2225,33041,GRUPO HISPANOS,Group Call,None
+2226,33057,SanSebastianDigital,Group Call,None
+2227,33058,Western PR,Group Call,None
+2228,33104,Mobile Truckers,Group Call,None
+2229,33182,West Coast Radiosmiths,Group Call,None
+2230,33213,WP4SSB TGIF Digital Network,Group Call,None
+2231,33217,Christain Co  IL Skywarn,Group Call,None
+2232,33307,Paranormal Hub,Group Call,None
+2233,33333,Jacksonville FL Hub,Group Call,None
+2234,33400,NOROESTE DE MEXICO,Group Call,None
+2235,33407,SE-FL WPB Metro,Group Call,None
+2236,33409,Bridge XE1RAG - DMR - YSF - TGIF,Group Call,None
+2237,33415,RCS Bridge DMR - Tgif,Group Call,None
+2238,33426,Red Digital del Noroeste A.C.,Group Call,None
+2239,33431,YUCATAN Bridge to allstarlink Node 67450,Group Call,None
+2240,33432,Allstarlink Node 67148,Group Call,None
+2241,33445,NC Statewide,Group Call,None
+2242,33455,TG XE1TTS,Group Call,None
+2243,33485,Sonora Contest Group,Group Call,None
+2244,33499,MEXICO TGIF GATEWAY,Group Call,None
+2245,33567,Johnson Adventures,Group Call,None
+2246,33581,Net Chat,Group Call,None
+2247,33588,2bLogic,Group Call,None
+2248,33611,HOLDEN1,Group Call,None
+2249,33674,GABLIC,Group Call,None
+2250,33725,Caguax Radio Club,Group Call,None
+2251,33884,FRIENDS,Group Call,None
+2252,33904,Esperance,Group Call,None
+2253,33908,Ramble Inn,Group Call,None
+2254,34112,DEPREM ANONS,Group Call,None
+2255,34300,Thin (whatever) Line,Group Call,None
+2256,34377,Hazmat Response Members,Group Call,None
+2257,34433,Dunnellon TGIF (FL),Group Call,None
+2258,34470,Emergency Room Nursing,Group Call,None
+2259,34482,Motor Coach Operators,Group Call,None
+2260,34614,Weeki Wachee DMR,Group Call,None
+2261,34637,Land O Lakes DMR,Group Call,None
+2262,34675,rascons,Group Call,None
+2263,34911,TURKUAZ ARAMA KURTARMA,Group Call,None
+2264,34953,JMS FL South RAG CHEW,Group Call,None
+2265,34986,JMS FL South 2 Rag Chew,Group Call,None
+2266,35000,MULTIMODE BRIDGE LINK,Group Call,None
+2267,35178,Auditors South Carolina,Group Call,None
+2268,35210,ldparc,Group Call,None
+2269,35244,The Blindsphere,Group Call,None
+2270,35733,Defcon - IP,Group Call,None
+2271,35888,TGIFラウンドテーブル,Group Call,None
+2272,35992,Oracle,Group Call,None
+2273,36036,GREEN EGGS &amp; HAMS,Group Call,None
+2274,36064,CENTRAL ALABAMA ALLSTAR HUB,Group Call,None
+2275,36066,Autauga  County ARES,Group Call,None
+2276,36067,Autauga County ARES Leadership,Group Call,None
+2277,36091,Elmore County AECs,Group Call,None
+2278,36092,Elmore County ARES,Group Call,None
+2279,36093,US-WHITELIGHTNIN,Group Call,None
+2280,36156,Straits of Mackinac,Group Call,None
+2281,36222,Northampton Scout Amateur Radio Group,Group Call,None
+2282,36250,Northampton Radio Club,Group Call,None
+2283,36255,NDARG-UK-TEST,Group Call,None
+2284,36272,Fort Myers Amateur Radio Club,Group Call,None
+2285,36320,DnD DMR,Group Call,None
+2286,36360,TALARC,Group Call,None
+2287,36801,East Alabama Digital Group,Group Call,None
+2288,36891,Net Digital Cubana,Group Call,None
+2289,36921,Glendon Scouts Amateur Radio Group,Group Call,None
+2290,36940,Doghouse Radio Network (Multi-Mode),Group Call,None
+2291,37000,MTEARS,Group Call,None
+2292,37003,Coconut net,Group Call,None
+2293,37030,Skynet,Group Call,None
+2294,37035,CC Radio Club,Group Call,None
+2295,37040,Dominican Net,Group Call,None
+2296,37050,REPDOM,Group Call,None
+2297,37054,RadHisTec,Group Call,None
+2298,37070,REDOEN,Group Call,None
+2299,37086,N9BI,Group Call,None
+2300,37188,Whole in the wall,Group Call,None
+2301,37218,Haiti EmComm WX ARES,Group Call,None
+2302,37373,bryansuk,Group Call,None
+2303,37390,St Tybie Amateur Radio Society,Group Call,None
+2304,37501,Belarus 37501,Group Call,None
+2305,37627,Usual Suspects,Group Call,None
+2306,37910,Mudpit,Group Call,None
+2307,38232,Night Ops,Group Call,None
+2308,38242,Paris TN,Group Call,None
+2309,38632,CARA 91 RPTR Hernando MS,Group Call,None
+2310,38654,DeSoto County,Group Call,None
+2311,38655,UMARC,Group Call,None
+2312,39000,Jeff &amp; Tom,Group Call,None
+2313,39055,Multi Hop Network,Group Call,None
+2314,39319,Impact4Him,Group Call,None
+2315,39360,PNW WA Local 3,Group Call,None
+2316,39460,Let's enjoy VoIP !,Group Call,None
+2317,39660,YOKOHAMA TZ361,Group Call,None
+2318,40060,SOBER - HAMS - IN - RECOVERY - WORLD - WIDE,Group Call,None
+2319,40095,4-Doors,Group Call,None
+2320,40199,bate papo DMR (brasil),Group Call,None
+2321,40251,Jeep Nation,Group Call,None
+2322,40400,CAXIAS DO SUL-RS-BR,Group Call,None
+2323,40401,VU-Hams India,Group Call,None
+2324,40402,AGARTALA,Group Call,None
+2325,40404,PCCT,Group Call,None
+2326,40420,YSF US-Bus420,Group Call,None
+2327,40427,Bhilai,Group Call,None
+2328,40438,Gujarat,Group Call,None
+2329,40444,MB7ISQ UK GATEWAY,Group Call,None
+2330,40470,Visakhapatnam,Group Call,None
+2331,40488,MUMBAI,Group Call,None
+2332,40489,VE3WVJ TGIF Talkgroup - 40489,Group Call,None
+2333,40512,highyway amateur radio club,Group Call,None
+2334,40609,india,Group Call,None
+2335,40731,Kecskemét,Group Call,None
+2336,40911,Galveston/Clear Lake Area Chat,Group Call,None
+2337,40912,HONOR FLIGHT NETWORK,Group Call,None
+2338,41000,W2LV - ALLSTAR 680775,Group Call,None
+2339,41066,Charmouth CQ,Group Call,None
+2340,41143,THE SWAMP 2,Group Call,None
+2341,41270,DXHub2,Group Call,None
+2342,41324,DMX Lighting Group,Group Call,None
+2343,41412,Crystal Coast,Group Call,None
+2344,41432,Model Trains,Group Call,None
+2345,41463,TriState,Group Call,None
+2346,41539,KC9MLN Talk,Group Call,None
+2347,41601,ArabQrz,Group Call,None
+2348,41607,DX-LINK SYSTEM,Group Call,None
+2349,41944,MCARG / Monterey County Amateur Group,Group Call,None
+2350,41982,PineyFlats,Group Call,None
+2351,41992,Southern Michigan - Skywarn,Group Call,None
+2352,41997,Northern MI Skywarn,Group Call,None
+2353,42001,SAUDI ARABIA,Group Call,None
+2354,42044,local,Group Call,None
+2355,42055,Local in the western region Analog,Group Call,None
+2356,42069,LID Net,Group Call,None
+2357,42077,DAISEN,Group Call,None
+2358,42230,Sin City Repeater Group,Group Call,None
+2359,42301,Insomniac hams,Group Call,None
+2360,42303,NW KY/SW IN,Group Call,None
+2361,42424,openRig,Group Call,None
+2362,42445,Princeton Ham Radio Club,Group Call,None
+2363,42450,MidSouth Multi Network,Group Call,None
+2364,42451,MSMN 2.0,Group Call,None
+2365,42550,Israel-42550,Group Call,None
+2366,42600,AMERICA RU PREPARED,Group Call,None
+2367,42696,US-ExNet,Group Call,None
+2368,42811,The Smiths,Group Call,None
+2369,43114,US Kentucky,Group Call,None
+2370,43210,Java Developers,Group Call,None
+2371,43277,HEARS Network,Group Call,None
+2372,43389,SouthEast Link,Group Call,None
+2373,43434,Venture Unknown,Group Call,None
+2374,43444,KC8I TGIF,Group Call,None
+2375,43479,NOVA SANTA RITA - RS E REGIAO,Group Call,None
+2376,43844,Indiana-W9ILS ILS - DMR Link To YSF 43844,Group Call,None
+2377,43865,VR2TG1,Group Call,None
+2378,43879,Hiroshima City Aki Ward DMR,Group Call,None
+2379,43883,JH9ZAP,Group Call,None
+2380,43912,JH9ZAK Toyama Gateway for JR9VQ,Group Call,None
+2381,43916,ALLJA9-CQ-ROOM-DMR,Group Call,None
+2382,43978,JR9WD Group,Group Call,None
+2383,44000,Hitachi ASL3 XLX-T DMR-Bridge,Group Call,None
+2384,44001,YBR,Group Call,None
+2385,44002,愉快な仲間達,Group Call,None
+2386,44011,NIHC,Group Call,None
+2387,44023,kitaQ-kanmon Amateur radio Study Group,Group Call,None
+2388,44044,BABA KARTAL,Group Call,None
+2389,44050,Yokohama Bayfront,Group Call,None
+2390,44053,Kimagure HimajinCH53,Group Call,None
+2391,44060,DMR SFR in Niigata city JAPAN,Group Call,None
+2392,44064,OwariAsahi-HamClub DMRSFR,Group Call,None
+2393,44101,Hitachi no kuni,Group Call,None
+2394,44111,JL3ZRO DMR Degipeter,Group Call,None
+2395,44120,JP-JAPAN,Group Call,None
+2396,44125,Tateyama Japan,Group Call,None
+2397,44134,N8JLK AllStar Node 48269,Group Call,None
+2398,44155,Shonan YSF,Group Call,None
+2399,44200,8075AMC,Group Call,None
+2400,44201,Nagakute city DMR SFR,Group Call,None
+2401,44247,KW4BET 810 Network,Group Call,None
+2402,44301,JL3YTN,Group Call,None
+2403,44302,JG3QIK,Group Call,None
+2404,44329,N0FUQ Net,Group Call,None
+2405,44353,The Province of Izumi,Group Call,None
+2406,44358,Village of Pottery,Group Call,None
+2407,44379,ALRC-Yokohama,Group Call,None
+2408,44403,HK Manna,Group Call,None
+2409,44406,Hiroshima Momiji Club,Group Call,None
+2410,44410,Hiroshima_DMR_StudyGroup,Group Call,None
+2411,44444,Let me in,Group Call,None
+2412,44501,Shodoshima DCSG,Group Call,None
+2413,44502,Awaji-IS,Group Call,None
+2414,44503,Kochi_VoIP_club,Group Call,None
+2415,44504,TG_44504,Group Call,None
+2416,44505,Shodoshima Club,Group Call,None
+2417,44506,Ino-town Kochi-Pref,Group Call,None
+2418,44507,NankokuCity_Digital_Club,Group Call,None
+2419,44510,Eaglet Ham Club,Group Call,None
+2420,44544,Waffle Group,Group Call,None
+2421,44549,Windy City,Group Call,None
+2422,44661,Fukuoka2478,Group Call,None
+2423,44688,Civil Defence MH,Group Call,None
+2424,44698,XLX698 Reflector Arc,Group Call,None
+2425,44701,Minami Tsugaru AOMORI,Group Call,None
+2426,44737,SDCG,Group Call,None
+2427,44758,JAPAN 758,Group Call,None
+2428,44767,SDCG-2,Group Call,None
+2429,44775,Madison DX Club,Group Call,None
+2430,44777,JL3ZHR DMR Digipeater,Group Call,None
+2431,44800,Sapporo DMR Digipeater,Group Call,None
+2432,44807,浜名湖　DC,Group Call,None
+2433,44810,Sapporo VHF SFR,Group Call,None
+2434,44833,Aichi Degital communication Ham Club,Group Call,None
+2435,44834,Aichi Degital communication Ham Club,Group Call,None
+2436,44904,Kure Amateur Radio Association,Group Call,None
+2437,45001,TGIF Korea,Group Call,None
+2438,45002,TGIF Gimhae,Group Call,None
+2439,45009,Gangnam Ham Club,Group Call,None
+2440,45228,Radio Tribung Pinoy ve4rtp,Group Call,None
+2441,45229,Illinois Concealed Carry,Group Call,None
+2442,45310,W4CHR - Chester SC A.R.E.S.,Group Call,None
+2443,45357,SO-IL Tactical Coms,Group Call,None
+2444,45401,HongKong,Group Call,None
+2445,45411,Cantonese Talking,Group Call,None
+2446,45433,33TGIF,Group Call,None
+2447,45454,HF Blackbirds ROC,Group Call,None
+2448,45525,K9GOX DMR,Group Call,None
+2449,45578,Bit by Bit Hams,Group Call,None
+2450,45601,Ohio Buckeye State SVARC,Group Call,None
+2451,45662,The South 40 Net Club,Group Call,None
+2452,45750,Southeast Ohio DMR Bridge,Group Call,None
+2453,45768,1900 Net,Group Call,None
+2454,45999,VU2ZOE,Group Call,None
+2455,46000,中国组,Group Call,None
+2456,46001,China link TGIF,Group Call,None
+2457,46002,China 46002 TGIF Net,Group Call,None
+2458,46003,China no3,Group Call,None
+2459,46004,China 46004 TGIF,Group Call,None
+2460,46005,China 46005 TGIF,Group Call,None
+2461,46006,China 46006 TGIF,Group Call,None
+2462,46007,China 46007 TGIF,Group Call,None
+2463,46008,China 46008 TGIF,Group Call,None
+2464,46009,China 46009 TGIF,Group Call,None
+2465,46010,changping,Group Call,None
+2466,46011,China 46011 TGIF,Group Call,None
+2467,46012,China TG46012,Group Call,None
+2468,46019,TANJEE‑46019,Group Call,None
+2469,46020,46020,Group Call,None
+2470,46022,46022,Group Call,None
+2471,46033,46033,Group Call,None
+2472,46044,46044,Group Call,None
+2473,46055,46055,Group Call,None
+2474,46056,KC5CPO - 46056,Group Call,None
+2475,46066,46066,Group Call,None
+2476,46075,Lugoff ASL Link,Group Call,None
+2477,46077,46077,Group Call,None
+2478,46088,46088,Group Call,None
+2479,46091,BM46001,Group Call,None
+2480,46099,needs name,Group Call,None
+2481,46100,China 46100 TGIF,Group Call,None
+2482,46101,China 46101 TGIF,Group Call,None
+2483,46111,46111,Group Call,None
+2484,46188,Cantonese 46088,Group Call,None
+2485,46208,DMR DIGIPEATER NAGOAYA,Group Call,None
+2486,46255,All Things GMRS,Group Call,None
+2487,46431,460431,Group Call,None
+2488,46519,46519,Group Call,None
+2489,46540,Northern Indiana Hams United,Group Call,None
+2490,46550,Ham Frends Chat,Group Call,None
+2491,46555,Afrikaans,Group Call,None
+2492,46611,Taiwan TGIF Net,Group Call,None
+2493,46666,46666,Group Call,None
+2494,46677,Taiwan Leyun Digital Communication Group,Group Call,None
+2495,46776,Baise City Guangxi,Group Call,None
+2496,46884,Internet of Things Talk Group (IoTTG),Group Call,None
+2497,46888,46888,Group Call,None
+2498,46910,NC AUXCOMM,Group Call,None
+2499,47010,Bangladesh DX Club- BDXC,Group Call,None
+2500,47011,ARSB,Group Call,None
+2501,47017,W9IKU Allstar Link,Group Call,None
+2502,47060,Pen Bay ARC,Group Call,None
+2503,47070,S21ALT-TGIF,Group Call,None
+2504,47071,N2lma,Group Call,None
+2505,47078,S21DBA-TGIF,Group Call,None
+2506,47265,Jennings County Amateur Radio Association,Group Call,None
+2507,47435,Talk-Tech-Trivia,Group Call,None
+2508,47460,Owen County Indiana Chat,Group Call,None
+2509,47500,WARS,Group Call,None
+2510,47502,The Good Time Gang,Group Call,None
+2511,47503,Dmr fir Dummies,Group Call,None
+2512,47505,Emerald Repeater Group,Group Call,None
+2513,47560,TG Bahia - BR,Group Call,None
+2514,47591,Indiana/N9TQR,Group Call,None
+2515,47669,85 Ragchew Net 2,Group Call,None
+2516,47715,BUBBA'S RAGCHEW,Group Call,None
+2517,48035,WA8BRO-CT-DN,Group Call,None
+2518,48074,74_ARPSC,Group Call,None
+2519,48088,WA8BRO-WAR,Group Call,None
+2520,48111,Grupong Magellan,Group Call,None
+2521,48183,Downriver Michigan,Group Call,None
+2522,48301,WA8BRO-BH-ND,Group Call,None
+2523,48306,WA8BRO-OT-DN,Group Call,None
+2524,48429,The Zoo 2 aka 48429 Club,Group Call,None
+2525,48467,WA8BRO-PAR,Group Call,None
+2526,48468,WA8BRO-PH-RPT,Group Call,None
+2527,48603,Saginaw MI,Group Call,None
+2528,48623,TG 141018,Group Call,None
+2529,48624,TG 141019,Group Call,None
+2530,48651,Roscommon Repeater Systems - Michigan,Group Call,None
+2531,48666,Greencastle IN,Group Call,None
+2532,48914,YEG_Edmonton,Group Call,None
+2533,48915,Idaho USA,Group Call,None
+2534,48916,Alberta,Group Call,None
+2535,49274,Military Radio Manpack,Group Call,None
+2536,49311,Meshcore-NJ/PA,Group Call,None
+2537,49333,Hungary,Group Call,None
+2538,49334,Debrecen,Group Call,None
+2539,49445,KB1NYT 220,Group Call,None
+2540,49500,ELLIS COUNTY RADIO GROUP,Group Call,None
+2541,49562,Boredom Breaker Net,Group Call,None
+2542,49601,Wexaukee ARC,Group Call,None
+2543,49684,Traverse City Michigan Northern Michigan,Group Call,None
+2544,49705,Local Call Channel,Group Call,None
+2545,49855,Michigan D8 Auxcomm,Group Call,None
+2546,50012,Lacre Sao Jose dos Campos,Group Call,None
+2547,50045,Planet5x Network &amp; HBLink,Group Call,None
+2548,50051,The Digital Ham,Group Call,None
+2549,50117,mza,Group Call,None
+2550,50134,I.B.E.W. Local134 retired,Group Call,None
+2551,50207,TAC-CR MY,Group Call,None
+2552,50210,Malaysia-NET,Group Call,None
+2553,50241,nharc,Group Call,None
+2554,50255,RoIPMARS Network,Group Call,None
+2555,50281,Wells Beach Digital Wave,Group Call,None
+2556,50288,Malaysia Canton Chat,Group Call,None
+2557,50299,Johor HAM ERT,Group Call,None
+2558,50352,Linux User Net,Group Call,None
+2559,50372,F O A D,Group Call,None
+2560,50500,The Brown Lounge,Group Call,None
+2561,50510,VK-HUB RepeaterLink,Group Call,None
+2562,50520,Blue Mts Amateur Radio Enthusiasts (BMARE),Group Call,None
+2563,50524,VK-OzHUB,Group Call,None
+2564,50550,Carteret County Amateur Radio Service (CCARS),Group Call,None
+2565,50556,ANZEL Network,Group Call,None
+2566,50624,N9ICV AllStar Bridge,Group Call,None
+2567,50724,AMIGOS DO SUL DE MINAS,Group Call,None
+2568,50853,KE8LCM AllStar Bridge NODE 508530,Group Call,None
+2569,50878,Amateur Radio Astronomy Net,Group Call,None
+2570,50910,RJW Chat,Group Call,None
+2571,50911,BATE PAPO BAHIA,Group Call,None
+2572,51001,Call Area 1,Group Call,None
+2573,51002,Call Area 2,Group Call,None
+2574,51003,Call Area Three,Group Call,None
+2575,51004,Semarang,Group Call,None
+2576,51006,Call Area Six,Group Call,None
+2577,51007,KALIMANTAN SELATAN,Group Call,None
+2578,51009,JJ2YUC Group,Group Call,None
+2579,51010,CQ-INDONESIA,Group Call,None
+2580,51023,BRIGADE,Group Call,None
+2581,51031,SIDOARJO,Group Call,None
+2582,51073,DMR Bandung City Amateur Radio,Group Call,None
+2583,51077,CHN-DMR-RAGCHEW,Group Call,None
+2584,51094,W6VVR,Group Call,None
+2585,51222,Hams Helping Hams,Group Call,None
+2586,51257,mrp group,Group Call,None
+2587,51301,Clermont County Ohio,Group Call,None
+2588,51354,KEDIRI RAYA,Group Call,None
+2589,51359,QueenslandNet,Group Call,None
+2590,51405,Skywarn Okc,Group Call,None
+2591,51444,N5OAK FM to DMR Bridge,Group Call,None
+2592,51500,MOARC (DX8WMG),Group Call,None
+2593,51501,DX1PUP,Group Call,None
+2594,51502,Cavite Amateur Communication Enthusiasts,Group Call,None
+2595,51503,DX3OC ORACLE,Group Call,None
+2596,51504,Bicol Homebrewer Amateur Radio,Group Call,None
+2597,51505,DX1FLR,Group Call,None
+2598,51506,DX1FLR,Group Call,None
+2599,51507,CARER Inc,Group Call,None
+2600,51508,ARMAS (Amateur Radio Modulators Association),Group Call,None
+2601,51509,KAPIHAN Network Organization Philippines,Group Call,None
+2602,51510,DX1E Elite Hamster Club Inc,Group Call,None
+2603,51511,DX1MK Makiling Amateur Radio Society,Group Call,None
+2604,51512,DZ1RB - REC Batangas Section,Group Call,None
+2605,51513,4G1MYH,Group Call,None
+2606,51514,DZ1RH - REC Mindoro Section,Group Call,None
+2607,51515,KAPIHAN Network Organization Philippines,Group Call,None
+2608,51516,DZ1REC - Radio Engineering Circle,Group Call,None
+2609,51517,DZ1PUP - PUPREC NCR Sections,Group Call,None
+2610,51518,DZ1REC Radio Engineering Circle,Group Call,None
+2611,51520,Philippines District 2,Group Call,None
+2612,51521,DX2BSP Padli Amianan Radio Enthusiasts Inc,Group Call,None
+2613,51522,Ham Radio Cebu,Group Call,None
+2614,51524,COMPASS-DX1CI,Group Call,None
+2615,51525,DX2KPH KAPIHAN Ilocos PH,Group Call,None
+2616,51526,Freedom Filipino Network,Group Call,None
+2617,51527,DZ2REC - REC Pangasinan Section,Group Call,None
+2618,51529,TGIF ORMIN,Group Call,None
+2619,51530,Ham Radio Society of the Philippines,Group Call,None
+2620,51533,DX3T,Group Call,None
+2621,51535,District 3 Philippines,Group Call,None
+2622,51537,STARS,Group Call,None
+2623,51540,W8LOW Chat,Group Call,None
+2624,51546,DX3EVM SCAN International,Group Call,None
+2625,51547,KAPIHAN Network KN6SF,Group Call,None
+2626,51549,Groundzero 81808,Group Call,None
+2627,51550,Saipan Amateur Radio Club,Group Call,None
+2628,51555,MinDiNet,Group Call,None
+2629,51568,PAREDN,Group Call,None
+2630,51569,BAMRC,Group Call,None
+2631,51574,DX9RAG,Group Call,None
+2632,51586,ICARE-Iloilo,Group Call,None
+2633,51588,DX5MGM MAGMA INC.,Group Call,None
+2634,51590,DX9BC BRAVE INC.,Group Call,None
+2635,51595,DX8O OSCAR,Group Call,None
+2636,51598,Freedom,Group Call,None
+2637,51599,MARS,Group Call,None
+2638,51888,DX6EVM TGIF  HUB,Group Call,None
+2639,51900,SW Ontario Amateurs,Group Call,None
+2640,51986,Blind Canadians Lounge,Group Call,None
+2641,52000,jamilson ferreira de araujo,Group Call,None
+2642,52007,E20AE Club Station,Group Call,None
+2643,52008,W3NTT/R Multi-Link System,Group Call,None
+2644,52011,MDR,Group Call,None
+2645,52032,TG52032toAllstar Node 620460 HS3AS Thailand,Group Call,None
+2646,52034,TGIF to ASL-658830/576566 (Taplang59),Group Call,None
+2647,52039,Sisaket HAM Radio,Group Call,None
+2648,52041,Khon Kaen,Group Call,None
+2649,52042,Dmr Tgif Roiet Thailand,Group Call,None
+2650,52044,E25RZY  ASL V3 591640 E25RZY-L,Group Call,None
+2651,52061,TGIF to ASL-65325 (HS6AU),Group Call,None
+2652,52062,TGIF to ASL Phichit of Thailand,Group Call,None
+2653,52069,Test,Group Call,None
+2654,52083,Link to ASL,Group Call,None
+2655,52091,XLXSYS,Group Call,None
+2656,52152,KN4RW TG,Group Call,None
+2657,52272,POCLink Radio Gateway,Group Call,None
+2658,52375,RadioX Network,Group Call,None
+2659,52460,Sala ACB,Group Call,None
+2660,52520,4G1FTU - RADIOLink Network,Group Call,None
+2661,52525,DX7SI-SPARE,Group Call,None
+2662,52585,M0VVAs group reflector,Group Call,None
+2663,52639,Kane County IL OEM (KC9OEM),Group Call,None
+2664,52647,XLX647,Group Call,None
+2665,52748,KARHU (Finland),Group Call,None
+2666,52802,Iowa/Illinois Mississippi river,Group Call,None
+2667,52909,E20AE Clubstation,Group Call,None
+2668,52910,"<div style=""text-align:justify;""><br></div>",Group Call,None
+2669,52918,XLX918,Group Call,None
+2670,52937,Layer 8 Radio,Group Call,None
+2671,53000,Tiger,Group Call,None
+2672,53001,Atlantic Amateur Radio Society - Ch 3,Group Call,None
+2673,53029,Mabuhay Communication Australia,Group Call,None
+2674,53112,westmoreland county Pennsylvania  TAC,Group Call,None
+2675,53113,Manchester Radio Group,Group Call,None
+2676,53327,<br>,Group Call,None
+2677,53331,INA Digipeater #1,Group Call,None
+2678,53332,INA Digipeater #2,Group Call,None
+2679,53473,DX1PRS Pyramid Radio Society Inc,Group Call,None
+2680,53488,DX1PRS Pyramid Radio Society Inc,Group Call,None
+2681,53662,MBARC,Group Call,None
+2682,53715,KD4UFD Shack East TN Skywarn D5,Group Call,None
+2683,53911,AARS - East Coast 911,Group Call,None
+2684,53927,BCRA Fall River MA USA,Group Call,None
+2685,54241,AE8Q Link,Group Call,None
+2686,54304,YACHT,Group Call,None
+2687,54321,LGBT Chat,Group Call,None
+2688,54338,The Hams Hangout,Group Call,None
+2689,54670,Bundaberg Network,Group Call,None
+2690,54689,Linux,Group Call,None
+2691,54853,Polk  County WI,Group Call,None
+2692,54999,Adverse Weather UK,Group Call,None
+2693,55000,West Coast Mesh,Group Call,None
+2694,55059,South 40 Test TalkGroup,Group Call,None
+2695,55111,Rokkosan hut,Group Call,None
+2696,55448,Brasileiros no Mundo,Group Call,None
+2697,55539,2E0EUM RadioX,Group Call,None
+2698,55555,HF Portable Operation,Group Call,None
+2699,55564,TEST RADIO DMR,Group Call,None
+2700,55577,NTNLR,Group Call,None
+2701,55862,N2CFX AllStar Bridge,Group Call,None
+2702,56148,SetoCity_iimonsetomon,Group Call,None
+2703,56273,Pacific Digital Link,Group Call,None
+2704,56309,Quad Cities IA/IL,Group Call,None
+2705,56703,*KC4QLP*,Group Call,None
+2706,56894,WNY Amateur Radio,Group Call,None
+2707,57191,The bear's Den,Group Call,None
+2708,57512,One World Conf,Group Call,None
+2709,57527,Everything Net DMR Hub,Group Call,None
+2710,57537,Personal,Group Call,None
+2711,57618,Tri City Room,Group Call,None
+2712,57663,SBTC DR DMR Group,Group Call,None
+2713,57852,hampj,Group Call,None
+2714,57960,TGif TO ASL579601 Thailand,Group Call,None
+2715,58058,S80 Digital,Group Call,None
+2716,58059,WARS WORKSOP DMR GROUP,Group Call,None
+2717,58060,Three Counties Radio Experimenters,Group Call,None
+2718,58081,G4SBL,Group Call,None
+2719,58409,Family Chat,Group Call,None
+2720,58442,Keep Your Powder Dry,Group Call,None
+2721,58553,Radio Work,Group Call,None
+2722,58554,DZ1REC - Radio Engineering Circle,Group Call,None
+2723,58888,Chinese Ham Group,Group Call,None
+2724,58906,Khaophanom Krabi Siam,Group Call,None
+2725,59087,The 24-7 BBQ,Group Call,None
+2726,59649,TEXAS-MRN-59649,Group Call,None
+2727,59650,Texas-DFW Linked Systems,Group Call,None
+2728,59659,4G1FTU - RADIOLink Network,Group Call,None
+2729,59698,4G1FTU - RADIOLink Network,Group Call,None
+2730,59730,JE7ZDC_room,Group Call,None
+2731,59795,TEXAS-MRN-59795,Group Call,None
+2732,59805,4G8FM - DMR TGIF TG 59805,Group Call,None
+2733,59807,4G8FM - DMR TGIF TG 59807,Group Call,None
+2734,59973,W2LCW Long Island CW Club,Group Call,None
+2735,60000,Hamfesters Amateur Radio Club,Group Call,None
+2736,60077,Chicago Link,Group Call,None
+2737,60092,Big Es Friday Night Net,Group Call,None
+2738,60123,Pasco County ARES,Group Call,None
+2739,60223,MB6VY DV,Group Call,None
+2740,60301,Kinki Friends,Group Call,None
+2741,60339,KQ4JPB,Group Call,None
+2742,60401,KI9NG Allstar Link,Group Call,None
+2743,60447,Allstar YSF Connection,Group Call,None
+2744,60529,DZ1RB - REC Batangas Section,Group Call,None
+2745,60606,price,Group Call,None
+2746,60624,Bills group,Group Call,None
+2747,60755,TEXAS PATRIOTS,Group Call,None
+2748,60911,Atlantic County Auxcomm,Group Call,None
+2749,61583,THUNGKULA-PHONSAI-ROIET-THAILAND,Group Call,None
+2750,61616,AutoCad Users Group,Group Call,None
+2751,61716,Allstar Bridge 61716,Group Call,None
+2752,61805,HS7IMT Samchuk Suphanburi,Group Call,None
+2753,61967,Southern Indiana ContactX,Group Call,None
+2754,62148,<br>,Group Call,None
+2755,62225,AFMARS,Group Call,None
+2756,62237,NC CERT NET,Group Call,None
+2757,62238,KC3YGF Middle River MD USA,Group Call,None
+2758,62348,Phoenix HAM n GMRS,Group Call,None
+2759,62442,Magic PTT,Group Call,None
+2760,62627,MB6CS,Group Call,None
+2761,62804,ZL2DAT TG,Group Call,None
+2762,62897,Ohio Valley Open Chat,Group Call,None
+2763,63054,KC1LKO Group,Group Call,None
+2764,63123,LLM-STLMO,Group Call,None
+2765,63163,63Chat,Group Call,None
+2766,63313,TGIF Bridge,Group Call,None
+2767,63452,NorthernCommand,Group Call,None
+2768,63462,AllStar 63462,Group Call,None
+2769,63636,Smoky's Lounge,Group Call,None
+2770,63916,West Valley Amateur Radio CLub,Group Call,None
+2771,64086,Worldwide Handshakers,Group Call,None
+2772,64222,Northern Illinois Bottlecap Balloon Brigade,Group Call,None
+2773,64282,OGCTC,Group Call,None
+2774,64390,VE6ALY Allstar Bridge 643900,Group Call,None
+2775,64398,Szigetszentmiklos,Group Call,None
+2776,64620,The Magnolia Link,Group Call,None
+2777,64677,Allstarlink &amp; Dmr Tgif,Group Call,None
+2778,64738,Nashville,Group Call,None
+2779,65065,Lion City Airwave,Group Call,None
+2780,65102,UHDARC,Group Call,None
+2781,65222,W0SV,Group Call,None
+2782,65392,Tennessee Technological Network,Group Call,None
+2783,65500,Homebrew Tech Talk,Group Call,None
+2784,65522,ZS1I DMR Repeater,Group Call,None
+2785,65535,Windy City Amateur Radio Society,Group Call,None
+2786,65742,Hillbilly Junction,Group Call,None
+2787,65911,WC3PS-WEARS,Group Call,None
+2788,65982,Open Source Amateur Radio Club,Group Call,None
+2789,66111,ja0aqx,Group Call,None
+2790,66502,The Hardees Care Cell,Group Call,None
+2791,66566,WestBerks,Group Call,None
+2792,66666,Outdoor America,Group Call,None
+2793,66677,YSF VE2CKN,Group Call,None
+2794,66699,Milton Keynes,Group Call,None
+2795,66944,Storm Chasing &amp; Tracking,Group Call,None
+2796,67016,Mobile-Comms,Group Call,None
+2797,67196,Spookys Shack,Group Call,None
+2798,67229,TGIF to ASL-67229,Group Call,None
+2799,67265,DireHavok's Lounge,Group Call,None
+2800,67341,N3EMC 927 REPEATER,Group Call,None
+2801,67432,Clay Center Ks DMR,Group Call,None
+2802,67498,Netoholics Network,Group Call,None
+2803,67501,ARAS,Group Call,None
+2804,67756,Toronto Harley Roadtrips,Group Call,None
+2805,68040,Amiga Boing Ball Net,Group Call,None
+2806,68070,Cold Beer Radio,Group Call,None
+2807,68470,Traveling Connection,Group Call,None
+2808,68834,68834,Group Call,None
+2809,69240,KD3AAC - DMR Talk Group,Group Call,None
+2810,69420,KD9TAF TGIF 2 AllStar,Group Call,None
+2811,69554,Old Retired Hams,Group Call,None
+2812,69696,Canadian Radio Chat,Group Call,None
+2813,69710,Harley Riders NorCal,Group Call,None
+2814,70000,Digital friend,Group Call,None
+2815,70001,Delbaranya,Group Call,None
+2816,70007,Illinois Young Hams,Group Call,None
+2817,70075,Meraux-Abroad,Group Call,None
+2818,70120,Mid-South Express,Group Call,None
+2819,70281,wplainsnc,Group Call,None
+2820,70364,In &amp; Out,Group Call,None
+2821,70568,Powered Paragliding,Group Call,None
+2822,70600,Contacto General,Group Call,None
+2823,70777,Who Cares ARG,Group Call,None
+2824,70914,Cambodia Japanese ARC,Group Call,None
+2825,71250,PURA VIDA T GIF,Group Call,None
+2826,71352,KC0IMF Late night Ragchew,Group Call,None
+2827,71401,UNION PANAMEÑA DE RADIOAFICIONADOS,Group Call,None
+2828,71474,NORTH-MICHIGAN,Group Call,None
+2829,71600,Western NY,Group Call,None
+2830,71601,Western NY,Group Call,None
+2831,71622,Tertulia Trujillana,Group Call,None
+2832,71633,Reptiles,Group Call,None
+2833,72000,7.200,Group Call,None
+2834,72022,Itaperuna RJ - GG98BT,Group Call,None
+2835,72133,Japan All Tohoku TGIF,Group Call,None
+2836,72143,Paddle Wheel Lounge,Group Call,None
+2837,72200,RED-Argentina,Group Call,None
+2838,72210,Red Multiprotocolo Delta Victor,Group Call,None
+2839,72213,Radioaficionados Champaqui,Group Call,None
+2840,72215,Radioaficionados Yacanto,Group Call,None
+2841,72218,Cordoba digital,Group Call,None
+2842,72262,Caballeros de la Noche,Group Call,None
+2843,72277,Space Coast Amateur Radio Society,Group Call,None
+2844,72347,TurbineTalks,Group Call,None
+2845,72400,QAP/PY4KB-72400-MG,Group Call,None
+2846,72401,FreeDV-Brazil-X,Group Call,None
+2847,72402,Ponto de Encontro,Group Call,None
+2848,72403,QAP-QRV,Group Call,None
+2849,72404,Nova Friburgo - RJ,Group Call,None
+2850,72406,HAMRADIODX.BR,Group Call,None
+2851,72407,QSO BR,Group Call,None
+2852,72408,JF-MG TGIF,Group Call,None
+2853,72411,SÃO PAULO,Group Call,None
+2854,72412,Vale do Paraíba,Group Call,None
+2855,72413,GRAAL,Group Call,None
+2856,72414,Araraquara e Regiao,Group Call,None
+2857,72415,TGIF CARIRI,Group Call,None
+2858,72416,Rondônia,Group Call,None
+2859,72417,Ambrasil,Group Call,None
+2860,72419,AMIGOS DA CIDADE DE RIO CLARO - SP,Group Call,None
+2861,72420,🇧🇷 T-GIF BRASIL CONECTA — Comunicação sem fronteiras!,Group Call,None
+2862,72421,Rio de Janeiro,Group Call,None
+2863,72422,Regiao dos Lagos,Group Call,None
+2864,72423,Noroeste Fluminense,Group Call,None
+2865,72424,CHAT BR,Group Call,None
+2866,72431,Amigos Rei Roberto,Group Call,None
+2867,72433,CONFERENCIA BRASIL,Group Call,None
+2868,72434,GUARUJA-SP-QSO,Group Call,None
+2869,72440,TGIF Brasil,Group Call,None
+2870,72441,CURITIBA PR,Group Call,None
+2871,72442,MINAS GERAIS TGIF,Group Call,None
+2872,72443,Rio de Janeiro,Group Call,None
+2873,72444,ARSATC,Group Call,None
+2874,72445,Grupo_oeste_paranaese,Group Call,None
+2875,72446,TECH BR,Group Call,None
+2876,72447,Itajai-SC,Group Call,None
+2877,72448,SC Brazil,Group Call,None
+2878,72449,Grupo Prata Curitibano,Group Call,None
+2879,72450,regiao metropolitana ctba,Group Call,None
+2880,72451,Praia Grande/SP/BR,Group Call,None
+2881,72452,RS Brazil,Group Call,None
+2882,72453,72416,Group Call,None
+2883,72455,DV Santa Maria,Group Call,None
+2884,72456,vale dos sinos,Group Call,None
+2885,72459,QAP 4VPA,Group Call,None
+2886,72461,DF no Ar (PU2ABB),Group Call,None
+2887,72463,Tocantins no Ar,Group Call,None
+2888,72464,HAM RADIO BRAZIL,Group Call,None
+2889,72466,Vca Brasil,Group Call,None
+2890,72471,Bala Perdida RJ,Group Call,None
+2891,72472,MINAS GERAIS-BRASIL,Group Call,None
+2892,72473,REDE KAB BR,Group Call,None
+2893,72477,TARGINO,Group Call,None
+2894,72479,MTech,Group Call,None
+2895,72481,GRDV-PE,Group Call,None
+2896,72485,CWB/SJK,Group Call,None
+2897,72487,Niteroi City,Group Call,None
+2898,72488,ARAF,Group Call,None
+2899,72492,MANAUS AM,Group Call,None
+2900,72495,SuperLink Brasil - Multiprotocolo,Group Call,None
+2901,72496,TG BKP RPT JANAUBA/MG,Group Call,None
+2902,72497,Escoteiros BR,Group Call,None
+2903,72499,TGIF SAO PAULO ABC PAULISTA,Group Call,None
+2904,72782,THE PASTA NET,Group Call,None
+2905,72821,SWUSAAZ,Group Call,None
+2906,72822,ScubaTalk,Group Call,None
+2907,72828,K3DOV - UPSTATE ARC,Group Call,None
+2908,72862,SAUNA (Finland),Group Call,None
+2909,73000,RadioActive,Group Call,None
+2910,73030,GTARC,Group Call,None
+2911,73210,Last of the Summer Wine Radio Club,Group Call,None
+2912,73237,HUBNet REM52Hz,Group Call,None
+2913,73241,RAU COLOMBIA,Group Call,None
+2914,73250,Colombia Tech Talk,Group Call,None
+2915,73276,Tigre,Group Call,None
+2916,73277,Corozal RC/Radio Digital Colombia,Group Call,None
+2917,73411,Red De Servicio Digital YV5RVR,Group Call,None
+2918,73419,NET YV1ARV,Group Call,None
+2919,73420,MDA Grupo,Group Call,None
+2920,73425,ASOCIACION CIVIL BANDA CIUDADANA PUERTO LA CRUZ YV6BC,Group Call,None
+2921,73433,73433 PLAN EMERGENCIA,Group Call,None
+2922,73440,Net Dig Venezuela - TG 73440 ADN Syst,Group Call,None
+2923,73441,RCV REPORTE DIGITAL AA,Group Call,None
+2924,73442,YY4CAM TGIF TECH,Group Call,None
+2925,73444,XLX087 - Southeastern US,Group Call,None
+2926,73458,YV5ARV SSLC TG73458,Group Call,None
+2927,73460,VE-GRDXR-YV,Group Call,None
+2928,73461,GRUPO DX RORAIMA,Group Call,None
+2929,73462,ASOCIACION DE RADIOAFICIONADOS DE VENEZUELA,Group Call,None
+2930,73464,Instituto Autónomo de Protección Civil y Administración de Desastres Municipio Miranda,Group Call,None
+2931,73465,Grupo de Radio Ayuda Miranda  *GRAMI*,Group Call,None
+2932,73480,RADIO CLUB VENEZOLANO TEMBLADOR YV8RCV,Group Call,None
+2933,73481,ARV SECCIONAL WARAO DEL DELTA (YV8WDD),Group Call,None
+2934,73482,ASOCIACION CIVIL BANDA CIUDADANA YV8QX,Group Call,None
+2935,73638,Seven3,Group Call,None
+2936,73737,Ham Harder,Group Call,None
+2937,73801,Northwest Oklahoma,Group Call,None
+2938,73836,South East Valley Emergency Net,Group Call,None
+2939,74008,QAP Amigos Itabira MG,Group Call,None
+2940,74025,la radio al servizio della Nazione,Group Call,None
+2941,74183,XLX741 Reflector Group,Group Call,None
+2942,74340,Red Maracay,Group Call,None
+2943,74401,Paraguay,Group Call,None
+2944,74813,conferencia RAME,Group Call,None
+2945,74890,URUGUAY-NET,Group Call,None
+2946,74895,Uruguay.Net,Group Call,None
+2947,75065,The Roundtable,Group Call,None
+2948,75088,Rowlett Texas,Group Call,None
+2949,75119,The Double Nickel Gang,Group Call,None
+2950,75126,Kaufman County A.R.E.S,Group Call,None
+2951,75142,Kaufman County Amateur Radio Association,Group Call,None
+2952,75272,One World Conference,Group Call,None
+2953,75309,Arkansas Radio Heads,Group Call,None
+2954,75703,Tyler DMR Group,Group Call,None
+2955,76020,Tri-County Amateur Radio Club,Group Call,None
+2956,76100,QO-100,Group Call,None
+2957,76123,C4FM-BAT,Group Call,None
+2958,76125,TRANI Conference,Group Call,None
+2959,76177,RADCOMs Alliance,Group Call,None
+2960,76226,GB50PUNK,Group Call,None
+2961,76239,Guns and Gadgets,Group Call,None
+2962,76251,WOEDMR,Group Call,None
+2963,77002,HOUSTON TEXAS AREA,Group Call,None
+2964,77086,TeamKimbler,Group Call,None
+2965,77245,Bushcraft and survival,Group Call,None
+2966,77454,OSS Secret Squirrels NC,Group Call,None
+2967,77511,South Coast Reflector,Group Call,None
+2968,77649,Radio Shack Days,Group Call,None
+2969,77747,GnK Brothers,Group Call,None
+2970,77758,Brothers KnG,Group Call,None
+2971,77777,China 77777 TGIF,Group Call,None
+2972,78130,CQ4TX,Group Call,None
+2973,78250,Moo Cow Repeater Group,Group Call,None
+2974,78594,TRAC,Group Call,None
+2975,78664,SUOMI (Finland),Group Call,None
+2976,78713,AGAVE link to ASL 576030,Group Call,None
+2977,78760,ATF Alpha tango foxtrot,Group Call,None
+2978,78780,78ARC,Group Call,None
+2979,78850,Iw6ntw,Group Call,None
+2980,79507,West Central Indiana Amateur Radio,Group Call,None
+2981,79602,Big Country Hams,Group Call,None
+2982,80008,BlackPantherMotorbike,Group Call,None
+2983,80082,NorthEast Overlanding,Group Call,None
+2984,80085,NEW HAMLAND,Group Call,None
+2985,80091,Deutschland,Group Call,None
+2986,80104,DougCoCert,Group Call,None
+2987,80268,Private TGIF Talkgroup,Group Call,None
+2988,80303,Navigation and Rucking,Group Call,None
+2989,80673,Band73,Group Call,None
+2990,80795,CO CL Central,Group Call,None
+2991,80865,Sparkgap-1,Group Call,None
+2992,80918,MM ComTech,Group Call,None
+2993,81013,Trucker Talk,Group Call,None
+2994,81073,BAND73-SkyWarn,Group Call,None
+2995,81081,RADIOPARTHENOPE,Group Call,None
+2996,81337,Remote Tech Workers,Group Call,None
+2997,81673,Spikes Round Table,Group Call,None
+2998,81808,GROUNDZERO 81808 WORLDWIDE,Group Call,None
+2999,82001,Prep Coms Actual,Group Call,None
+3000,82073,BAND73:Technical,Group Call,None
+3001,82121,TG PU1RAT,Group Call,None
+3002,82332,SupaDupa,Group Call,None
+3003,82415,The Pit,Group Call,None
+3004,83201,D: VA3UEC-1,Group Call,None
+3005,83460,Grumpy Old Hams,Group Call,None
+3006,83477,TEHRS,Group Call,None
+3007,83624,N7MKY-TGIF,Group Call,None
+3008,83625,N7LGN-TGIF,Group Call,None
+3009,83832,DSARC,Group Call,None
+3010,83843,Latah County EmComm,Group Call,None
+3011,84026,TCAG,Group Call,None
+3012,84030,Texas Radio Group,Group Call,None
+3013,84032,AHRN,Group Call,None
+3014,84034,AC CFL,Group Call,None
+3015,84465,HectorPersonal,Group Call,None
+3016,84849,651CommGroup,Group Call,None
+3017,84962,Cajun Rag Chew,Group Call,None
+3018,85000,Ham Link ARC,Group Call,None
+3019,85001,Ham Link ARC - II,Group Call,None
+3020,85008,US-Arizona,Group Call,None
+3021,86442,Bullhead City,Group Call,None
+3022,86501,KO4WIL DV BRIDGE,Group Call,None
+3023,86753,KE7WIL ASL Bridge,Group Call,None
+3024,86915,Houses on The Air,Group Call,None
+3025,87155,Local-55-Place-871,Group Call,None
+3026,87923,U.S. Womens Christian Fellowship,Group Call,None
+3027,88073,BAND73-Net,Group Call,None
+3028,88135,Eastern New Mexico,Group Call,None
+3029,88168,Radio talks,Group Call,None
+3030,88183,iwakuni tropo scatter communication  group,Group Call,None
+3031,88730,FKARC,Group Call,None
+3032,88788,Midsouth reflector system,Group Call,None
+3033,88850,3EF,Group Call,None
+3034,88888,PowderMill,Group Call,None
+3035,88990,Italiani nel mondo,Group Call,None
+3036,89117,ELECTRONIC TEST EQUIPMENT,Group Call,None
+3037,89134,cumbriaCQ UK GB Northwest England,Group Call,None
+3038,89435,Texas i35hams,Group Call,None
+3039,89898,439700,Group Call,None
+3040,90167,TETRA,Group Call,None
+3041,90202,Kilowatt ARC,Group Call,None
+3042,90220,KC2KOO Hub Bridge,Group Call,None
+3043,90620,N6VL Sandbox,Group Call,None
+3044,90710,Radioscouting deutschsprachig,Group Call,None
+3045,90909,Kilo11,Group Call,None
+3046,91000,GuJIndia_VU3JPD,Group Call,None
+3047,91100,Texas First Responders,Group Call,None
+3048,91101,Firefighter Chat,Group Call,None
+3049,91102,NRV Public Safety Net,Group Call,None
+3050,91103,TG 91103,Group Call,None
+3051,91134,İSTAMBUL ACİL DEPREM,Group Call,None
+3052,91172,BATE PAPO FEIRA DE SANTANA,Group Call,None
+3053,91381,Kansas City Talk Group,Group Call,None
+3054,91610,SAC VALLEY MESH,Group Call,None
+3055,91789,America's Star (Active &amp; Retired),Group Call,None
+3056,91910,RV America Net,Group Call,None
+3057,91997,Computer Geeks of America,Group Call,None
+3058,92952,Venom,Group Call,None
+3059,93536,Antelope Valley CA UHF DMR Society,Group Call,None
+3060,93844,Recumbent Bikes/Trikes,Group Call,None
+3061,94000,AARadioGroup,Group Call,None
+3062,94335,WheelieHams,Group Call,None
+3063,94347,XLink,Group Call,None
+3064,94550,ORANGE,Group Call,None
+3065,94879,G8PY nodes,Group Call,None
+3066,94949,The Whiskey9 Hangout,Group Call,None
+3067,95110,Silicon Valley Multimode via VEX,Group Call,None
+3068,95641,85 Ragchew Net,Group Call,None
+3069,96200,WNC-General,Group Call,None
+3070,97302,Oregon AuxComm,Group Call,None
+3071,97351,WCDRT Tac-1,Group Call,None
+3072,97352,WCDRT TAC-2,Group Call,None
+3073,97353,WCDRT TAC-3,Group Call,None
+3074,97354,WCDRT Tac-4,Group Call,None
+3075,97355,West Coast Disaster Response,Group Call,None
+3076,97356,WCDRT Tac-5,Group Call,None
+3077,97357,ACADIANA Missing Person Taskforce,Group Call,None
+3078,97629,OM AMICI,Group Call,None
+3079,97962,Midwest Ragchew,Group Call,None
+3080,98111,Big Matt,Group Call,None
+3081,98500,The Random Wire,Group Call,None
+3082,98635,High Prairie Washington,Group Call,None
+3083,98638,InfoSec,Group Call,None
+3084,98683,PNW Camping,Group Call,None
+3085,98794,Ham Radio Rookies,Group Call,None
+3086,98989,Chicago,Group Call,None
+3087,99073,82 Crew,Group Call,None
+3088,99423,423 crew,Group Call,None
+3089,99534,Maricela,Group Call,None
+3090,99539,VaDigital,Group Call,None
+3091,99797,CTRI,Group Call,None
+3092,99817,Antenne Thueringen,Group Call,None
+3093,99846,Eastern-MI-Link YSF Network,Group Call,None
+3094,99912,WCARES TX,Group Call,None
+3095,99913,WCARESTX-ATAK,Group Call,None
+3096,99961,Abruzzo Talk AllStar,Group Call,None
+3097,99966,MI7DJT Group Chat,Group Call,None
+3098,99972,York Radio Club IL,Group Call,None
+3099,99999,Arizona Cactus,Group Call,None
+3100,214206,214206,Group Call,None
+3101,222054,Romagna Network,Group Call,None
+3102,222252,PC TLC,Group Call,None
+3103,231401,OM0ODM local,Group Call,None
+3104,234009,GB7GW - Link,Group Call,None
+3105,235119,Local Talk,Group Call,None
+3106,235216,GB7HN,Group Call,None
+3107,235287,GB7NR Nottingham,Group Call,None
+3108,240028,SK5BN,Group Call,None
+3109,240717,SK7RFL Local,Group Call,None
+3110,240721,SK7RFL SvxLink,Group Call,None
+3111,286010,TRAC ADANA EMCOMM,Group Call,None
+3112,286011,TRAC ADANA BRANCH GROUP,Group Call,None
+3113,286012,TRAC ADANA BRANCH GROUP FOR TRAINING,Group Call,None
+3114,302180,420 Network,Group Call,None
+3115,310311,EMA IP Network,Group Call,None
+3116,310441,WNY-DIGITAL,Group Call,None
+3117,310508,FCARC,Group Call,None
+3118,310522,Conway Fox B,Group Call,None
+3119,310530,Tallapoosa County Alabama,Group Call,None
+3120,311105,Black Swamp Radio Soceity,Group Call,None
+3121,311293,Darksiders,Group Call,None
+3122,311434,Pine Valley link,Group Call,None
+3123,311630,AA9JR Repeater Link,Group Call,None
+3124,311649,N9BIG Repeater Local,Group Call,None
+3125,311653,NWOARC,Group Call,None
+3126,311784,Logan County Amateur Radio Club,Group Call,None
+3127,311884,W5JDW AuxComm,Group Call,None
+3128,311954,Escondido DMR Repeater,Group Call,None
+3129,311995,SWLA-LINK,Group Call,None
+3130,312186,SCARC,Group Call,None
+3131,312264,KV4S,Group Call,None
+3132,312266,kb8vll Group,Group Call,None
+3133,312543,PART,Group Call,None
+3134,312576,Cracker Radio Club,Group Call,None
+3135,312801,Lucedale MS,Group Call,None
+3136,313468,KB3HJC YSF/ALLSTAR HUB,Group Call,None
+3137,313492,The Western Pennsylvania DMR Hub,Group Call,None
+3138,313868,US-ChattBridge,Group Call,None
+3139,313938,N8OJ Repeater,Group Call,None
+3140,314059,W4WEB Repeater Port Saint Joe FL,Group Call,None
+3141,314255,MUDDUCKS,Group Call,None
+3142,314386,KO4SJB,Group Call,None
+3143,314390,OCTANE NETWORK,Group Call,None
+3144,314616,Orange Beach DMR,Group Call,None
+3145,314946,Flagler 46,Group Call,None
+3146,330028,PR-NP4GT,Group Call,None
+3147,330050,KP4NET,Group Call,None
+3148,330068,BACALAO,Group Call,None
+3149,330116,PR Jueyero Isla,Group Call,None
+3150,515011,DX1MK,Group Call,None
+3151,655007,655007,Group Call,None
+3152,724018,RPT JANAUBA/MG,Group Call,None
+3153,724262,PW8DMR Rolim de Moura,Group Call,None
+3154,1117309,The Bad Cap Radio Group,Group Call,None
+3155,2081486,Live André france,Group Call,None
+3156,2142346,Arsa,Group Call,None
+3157,2344067,2344067 Isle of Wight UK,Group Call,None
+3158,2347179,2347179,Group Call,None
+3159,2347190,2E0KJR,Group Call,None
+3160,2347437,G7HKP,Group Call,None
+3161,2349353,Radio Amateur Volunteer Emergency Network (RAVEN),Group Call,None
+3162,2349484,Shakey's TG,Group Call,None
+3163,2356263,M1ELS TalkGroup,Group Call,None
+3164,2405174,SM5GXQ Local,Group Call,None
+3165,2407151,SK7JL_Local,Group Call,None
+3166,2680054,CT1EMU-Jose Leitao-PT,Group Call,None
+3167,2680457,CT2GQJ TalkGroup,Group Call,None
+3168,2683262,CT1CVT,Group Call,None
+3169,2863140,TURKTALK,Group Call,None
+3170,3025086,Tech Forum,Group Call,None
+3171,3025136,3025136,Group Call,None
+3172,3027106,Rookie Western Canadian Hams,Group Call,None
+3173,3100793,AG3U,Group Call,None
+3174,3101577,Jays Chat Zone,Group Call,None
+3175,3103321,Patoka Lake Ind DMR,Group Call,None
+3176,3103733,Wnc Amateur Radio,Group Call,None
+3177,3104383,3104383,Group Call,None
+3178,3107484,KJ6FXA-619,Group Call,None
+3179,3108759,WN6OTL CO,Group Call,None
+3180,3111068,N0VEP,Group Call,None
+3181,3112444,Kg4cwc,Group Call,None
+3182,3117501,Late Night Talk Group,Group Call,None
+3183,3118890,Ogilville Indiana,Group Call,None
+3184,3118983,W9DWH,Group Call,None
+3185,3120664,Flying Hams,Group Call,None
+3186,3122222,3122222,Group Call,None
+3187,3122311,Magnum,Group Call,None
+3188,3127022,Hennepin County AUXCOMM,Group Call,None
+3189,3129174,KB0DXS,Group Call,None
+3190,3130413,KD5PQJ DMR Data,Group Call,None
+3191,3136154,Cobra007,Group Call,None
+3192,3140034,AA5PD,Group Call,None
+3193,3142084,Northeast Pa USA,Group Call,None
+3194,3143399,Crusader Castle - Tactical Comms,Group Call,None
+3195,3143634,Private chat,Group Call,None
+3196,3145153,Kk4fu,Group Call,None
+3197,3147012,Chattanooga Room,Group Call,None
+3198,3147566,N4ANZ Ragchew Talkgroup,Group Call,None
+3199,3148997,AG5AA,Group Call,None
+3200,3149967,North River Crossing,Group Call,None
+3201,3153345,Bigfoot Hub,Group Call,None
+3202,3154294,Robs talkgroup,Group Call,None
+3203,3154981,AB1Q,Group Call,None
+3204,3155068,XLX Fun,Group Call,None
+3205,3155215,KD9ANT Talk group,Group Call,None
+3206,3156193,The Hamster Cage,Group Call,None
+3207,3156216,The Hamster Cage,Group Call,None
+3208,3156364,KB3JF,Group Call,None
+3209,3157511,KM4KUG,Group Call,None
+3210,3157563,KK4RJY,Group Call,None
+3211,3159383,WA3RF-1,Group Call,None
+3212,3159587,K4LCD,Group Call,None
+3213,3159588,K4LCD,Group Call,None
+3214,3160778,USTripleNickel,Group Call,None
+3215,3163428,Guitar Nerds International (GNI),Group Call,None
+3216,3165800,SkunkHam,Group Call,None
+3217,3167046,Mchealey K7MHM,Group Call,None
+3218,3168656,KJ7PHE TGIF,Group Call,None
+3219,3170462,KJ7PPF,Group Call,None
+3220,3172288,WA3RF-2,Group Call,None
+3221,3172931,The Traveling Ham,Group Call,None
+3222,3173185,The KC3CDU TalkGroup,Group Call,None
+3223,3173395,KC9FQ,Group Call,None
+3224,3173950,N4WRL,Group Call,None
+3225,3175559,Salty Hams Link,Group Call,None
+3226,3176063,3176063,Group Call,None
+3227,3177236,KB3KAV,Group Call,None
+3228,3177889,KY4RG,Group Call,None
+3229,3179375,MadMax,Group Call,None
+3230,3179513,K4EEB,Group Call,None
+3231,3180201,Montgomery Tx,Group Call,None
+3232,3181403,KS0CW Bridge,Group Call,None
+3233,3181966,N8OHA,Group Call,None
+3234,3182708,Central Illinois ragchews,Group Call,None
+3235,3184077,Spanish Chat,Group Call,None
+3236,3184383,Central Illinois RagChew,Group Call,None
+3237,3188172,SMARC Washington,Group Call,None
+3238,3190431,W4KEJ,Group Call,None
+3239,3191021,LMR talkaround,Group Call,None
+3240,3194067,CENTRAL ALABAMA ALLSTAR HUB,Group Call,None
+3241,3194823,KE8VSW talk group,Group Call,None
+3242,3196188,Okmulgee County SkyWarn,Group Call,None
+3243,3196816,KG5BGO,Group Call,None
+3244,3197474,W4TAB Labs,Group Call,None
+3245,3197538,Amateur Digital,Group Call,None
+3246,3198574,Revelle,Group Call,None
+3247,3201975,SE-CO-DMR,Group Call,None
+3248,3203626,Clover Chatter Spot,Group Call,None
+3249,3204137,Ky4vf,Group Call,None
+3250,3205767,IACONO6,Group Call,None
+3251,3206802,KD4UFD Systems,Group Call,None
+3252,3208589,Rich SW Fl,Group Call,None
+3253,3208773,New England Digital Radio - Wolfden,Group Call,None
+3254,3209551,Chi-town Hammers,Group Call,None
+3255,3209855,Ferrell Farms,Group Call,None
+3256,3214902,3214902,Group Call,None
+3257,3217940,MaGoo's Talkgroup,Group Call,None
+3258,3219966,WS3BOB,Group Call,None
+3259,3340454,XE1RAG-R,Group Call,None
+3260,3341172,AllStarLink RPT,Group Call,None
+3261,3660010,Amateur Radio Hub,Group Call,None
+3262,4040787,Dr Karthik Chowdary Venegalla,Group Call,None
+3263,4201002,JEDDAH-DMR,Group Call,None
+3264,4400385,Fukuoka VoIP Club,Group Call,None
+3265,4402016,Japan Mexico TGIF Group,Group Call,None
+3266,4402022,Nagoya Digtal Radio Club,Group Call,None
+3267,4404065,Oda-City 698 VoIP Group,Group Call,None
+3268,4602764,TG460023,Group Call,None
+3269,5020537,9W2DX,Group Call,None
+3270,5050329,VK3DNH,Group Call,None
+3271,5050902,VK2WJ Chat,Group Call,None
+3272,5050965,VK5RM,Group Call,None
+3273,5051486,VK5VZ Marty Mobile,Group Call,None
+3274,5053056,VK3EME,Group Call,None
+3275,5054070,5054070,Group Call,None
+3276,5054216,VK4VF,Group Call,None
+3277,5150095,Radio Amateur Emergency Network (RAVEN),Group Call,None
+3278,5151427,4G1FTU - DMR TalkGroup 5151427,Group Call,None
+3279,5151501,TG 5151501,Group Call,None
+3280,5201646,E25RZY,Group Call,None
+3281,7160024,Bill OA4DVG,Group Call,None
+3282,7160033,OA4DVH Talkgroup,Group Call,None
+3283,7300220,CE3IBW,Group Call,None
+3284,7300656,radioafición y café,Group Call,None
+3285,7302062,CE2DJA Fernando (62),Group Call,None
+3286,7320507,Sucre Colombia,Group Call,None

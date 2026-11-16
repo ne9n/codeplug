@@ -1,0 +1,73 @@
+No.,Radio ID,Name,Call Type,Call Alert
+1,1,Intercontinental,Group Call,None
+2,2,Europe Continental,Group Call,None
+3,3,N. America (N. America UK S. Pacific S. Africa),Group Call,None
+4,5,Australia/New Zealand Only (S. Pacific),Group Call,None
+5,6,Africa Only,Group Call,None
+6,7,S. America Only,Group Call,None
+7,8,Regional Repeater (Europe),Group Call,None
+8,9,Europe Local Repeater,Group Call,None
+9,10,German,Group Call,None
+10,11,French,Group Call,None
+11,13,English,Group Call,None
+12,14,Spanish,Group Call,None
+13,15,Portuguese,Group Call,None
+14,20,German (DL OE HB9) (Europe),Group Call,None
+15,21,French (Europe),Group Call,None
+16,22,Dutch (Europe),Group Call,None
+17,23,European English,Group Call,None
+18,99,Simplex (N. America),Group Call,None
+19,208,France (Europe),Group Call,None
+20,214,Spain (Europe),Group Call,None
+21,222,Italy (Europe),Group Call,None
+22,226,Romania (Europe),Group Call,None
+23,228,Switzerland (Europe),Group Call,None
+24,232,Austria (Europe),Group Call,None
+25,235,United Kingdom (Europe),Group Call,None
+26,240,Sweden (Europe),Group Call,None
+27,244,Finland (Europe),Group Call,None
+28,262,Germany (Europe),Group Call,None
+29,302,Canada (N. America),Group Call,None
+30,310,TAC-310 (DCI / N. America),Group Call,None
+31,334,Mexico (N. America),Group Call,None
+32,454,Hong Kong (Asia),Group Call,None
+33,724,Brazil (S. America),Group Call,None
+34,2442,OH2 Provincial (Europe),Group Call,None
+35,2443,OH3 Provincial (Europe),Group Call,None
+36,3022,Quebec Provincial (N. America),Group Call,None
+37,3023,Ontario Provincial (N. America),Group Call,None
+38,3027,British Columbia Provincial (BC-TRBO / N. America),Group Call,None
+39,3100,DCI Bridge (N. America),Group Call,None
+40,3109,CT Statewide (N. America),Group Call,None
+41,3113,GA Statewide (GA-DMR / N. America),Group Call,None
+42,3115,HI Statewide (SF-TRBO / N. America),Group Call,None
+43,3119,IA Statewide (DCI / N. America),Group Call,None
+44,3125,MA Statewide (MIT / N. America),Group Call,None
+45,3126,MI Statewide (DCI / N. America),Group Call,None
+46,3130,KS Statewide (KØUSY Group / N. America),Group Call,None
+47,3133,NH Statewide (N. America),Group Call,None
+48,3139,OH Statewide (CODIG / N. America),Group Call,None
+49,3140,OK Statewide (N. America),Group Call,None
+50,3141,OR Statewide (DCI / N. America),Group Call,None
+51,3148,TX Statewide (NorCal / N. America),Group Call,None
+52,3149,UT Statewide (N. America),Group Call,None
+53,3153,WA Statewide (DCI / N. America),Group Call,None
+54,3160,DCI 1 (N. America),Group Call,None
+55,3161,DMR-MARC World (DCI / N. America),Group Call,None
+56,3162,DCI 2 (N. America),Group Call,None
+57,3163,DMR-MARC N. Am. (DCI / N. America),Group Call,None
+58,3166,Test1 (DCI / N. America),Group Call,None
+59,3167,Net1 (DCI / N. America),Group Call,None
+60,3168,I-5 (DCI / N. America),Group Call,None
+61,3169,Midwest USA (N. America),Group Call,None
+62,3171,N. Colorado (N. America),Group Call,None
+63,3172,Northeast USA (N. America),Group Call,None
+64,3173,Mid-Atlantic USA (N. America),Group Call,None
+65,3174,Southeast USA (N. America),Group Call,None
+66,3175,TX/OK Regional USA (N. America),Group Call,None
+67,3176,Southwest USA (N. America),Group Call,None
+68,3177,Mountain Reg. USA (N. America),Group Call,None
+69,3181,New England & New Brunswick (N. America),Group Call,None
+70,5054,Queensland (S. Pacific),Group Call,None
+71,5056,Western Australia (S. Pacific),Group Call,None
+72,9999,Audio Test (NorCal),Group Call,None

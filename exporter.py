@@ -4,7 +4,7 @@ RadioFoundry code plug exporter
 Generates code plug files in RadioFoundry-compatible formats.
 """
 import json
-from typing import List, Dict
+from typing import List, Dict, Optional
 from models import Repeater, Contact, RXGroupList, Zone, RadioSettings
 from datetime import datetime
 
@@ -12,9 +12,11 @@ from datetime import datetime
 class RadioFoundryExporter:
     """Export repeater data to RadioFoundry code plug formats"""
     
-    def __init__(self, repeaters: List[Repeater], settings: RadioSettings = None):
+    def __init__(self, repeaters: List[Repeater], settings: RadioSettings = None,
+                 contact_names: Optional[Dict[int, str]] = None):
         self.repeaters = repeaters
         self.settings = settings or RadioSettings()
+        self.contact_names = contact_names or {}
         self.contacts: Dict[int, Contact] = {}
         self.rx_lists: Dict[int, RXGroupList] = {}
         self.zones: Dict[str, Zone] = {}
@@ -33,7 +35,7 @@ class RadioFoundryExporter:
         for tg_id in sorted(all_talkgroups):
             self.contacts[tg_id] = Contact(
                 id=tg_id,
-                name=f"TG {tg_id}",
+                name=self.contact_names.get(tg_id, f"TG {tg_id}"),
                 contact_type='Group'
             )
     
@@ -84,7 +86,7 @@ class RadioFoundryExporter:
             
             # DMR-specific
             if repeater.mode == "DMR":
-                channel["color_code"] = repeater.dmr_color_code or 1
+                channel["color_code"] = repeater.dmr_color_code if repeater.dmr_color_code is not None else 1
                 channel["timeslot"] = repeater.dmr_timeslot or 1
                 if repeater.dmr_talk_groups:
                     channel["contact"] = repeater.dmr_talk_groups[0]
@@ -193,7 +195,8 @@ class RadioFoundryExporter:
 
 
 def export_codeplug(repeaters: List[Repeater], output_path: str, format_type: str = "json",
-                    settings: RadioSettings = None):
+                    settings: RadioSettings = None,
+                    contact_names: Optional[Dict[int, str]] = None):
     """
     Export repeaters to code plug file.
     
@@ -203,7 +206,7 @@ def export_codeplug(repeaters: List[Repeater], output_path: str, format_type: st
         format_type: 'json', 'csv', or 'qdmr'
         settings: Optional RadioSettings
     """
-    exporter = RadioFoundryExporter(repeaters, settings)
+    exporter = RadioFoundryExporter(repeaters, settings, contact_names)
     
     if format_type.lower() == "json":
         content = exporter.to_json()

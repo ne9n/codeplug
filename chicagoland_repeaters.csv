@@ -1,0 +1,59 @@
+#,C-Bridge Name,ID,City,State/Prov,Country,Tx Freq,Color,Offset,Timeslot,Trustee,Network,Notes
+1,Schaumburg IL (VHF),311745,Schaumburg,Illinois,United States,146.70000,1,-.600,TS1 TS2,WB9PHK,ChicagoLand,On air
+2,Schaumburg IL (UHF),311712,Schaumburg,Illinois,United States,443.06875,0,+5,TS1 TS2,WB9PHK,ChicagoLand - Master,On air
+2b,Dundee IL,2,East Dundee,Illinois,United States,443.06875,0,+5,TS1 TS2,WB9PHK,ChicagoLand - RX site,On air
+2c,Barrington IL,3,Barrington,Illinois,United States,443.06875,0,+5,TS1 TS2,WB9PHK,ChicagoLand - RX site,On air
+2d,LaGrange IL,5,LaGrange,Illinois,United States,443.06875,0,+5,TS1 TS2,WB9PHK,ChicagoLand - RX site,On air
+2e,West Chicago IL,6,West Chicago,Illinois,United States,443.06875,0,+5,TS1 TS2,WB9PHK,ChicagoLand - RX site-2,On air
+3,Schaumburg IL (900),311764,Schaumburg,Illinois,United States,927.66250,0,-25.65,TS1 TS2,WB9PHK,ChicagoLand,On air
+,Batavia IL (VHF),315208,Batavia,Illinois,United States,147.06000,1,0.6,TS1 TS2,W9ZGP,ChicagoLand,On air
+5,Batavia IL,311713,Batavia,Illinois,United States,443.08125,1,+5,TS1 TS2,WB9PHK,ChicagoLand,On air
+6,Mobile Repeater,311717,Schaumburg,Illinois,United States,443.08125,1,+5,TS1 TS2,WB9PHK,ChicagoLand-Mobile Rptr,Off air
+7,Aurora IL,311719,Aurora,Illinois,United States,443.42500,1,+5,TS1 TS2,W9LSL,ChicagoLand,On air
+8,Belvidere IL,311735,Belvidere,Illinois,United States,442.75000,10,+5,TS1 TS2,K9VO,ChicagoLand,On air
+9,Winnebago IL,311739,Winnebago,Illinois,United States,440.05625,3,+5,TS1 TS2,W9TMW,ChicagoLand,On air
+10,Chicago IL (Loop),311731,Chicago,Illinois,United States,442.97500,4,+5,TS1 TS2,WD9BBE,ChicagoLand - Master,On air
+11,Algonquin IL,311723,Algonquin,Illinois,United States,443.95625,15,+5,TS1 TS2,WD9BBE,ChicagoLand,On air
+12,Lisle IL,314375,Lisle,Illinois,United States,442.12500,8,5,TS1 TS2,N9ATO,ChicagoLand,On air
+13,Wauconda IL,311762,Wauconda,Illinois,United States,441.75625,1,+5,TS1 TS2,N9CWM,ChicagoLand,On air
+14,Plato Center IL,311728,Plato Center,Illinois,United States,444.97500,1,+5,TS1 TS2,WR9ABQ,ChicagoLand,On air
+15,Lockport IL,311737,Lockport,Illinois,United States,443.22500,2,+5,TS1 TS2,N2BJ,ChicagoLand,On air
+16,New Lenox IL,311738,New Lenox,Illinois,United States,444.40000,2,+5,TS1 TS2,N2BJ,ChicagoLand,On air
+17,McCook IL,311746,McCook,Illinois,United States,440.75625,1,+5,TS1 TS2,N9CWM,ChicagoLand,On air
+18,,,,,,,,,,,,
+19,,,,,,,,,,,,
+20,,,,,,,,,,,,
+21,Elburn IL,311759,Elburn,Illinois,United States,443.64375,6,+5,TS1 TS2,W9XA,ChicagoLand,On air
+22,Plano IL,311760,Plano,Illinois,United States,443.65625,6,+5,TS1 TS2,W9XA,ChicagoLand,On air
+23,Greenville IL,311760,Greenville,Illinois,United States,443.43125,7,+5,TS1 TS2,K7QLL,ChicagoLand,On air
+24,Janesville,313888,Janesville,Wisconsin,United States,440.78125,8,5,TS1 TS2,KD9VBX,ChicagoLand,On air
+25,Fond du Lac WI,315543,Fond du Lac,Wisconsin,United States,442.51875,6,+5,TS1 TS2,KB9LQC,ChicagoLand,On air
+26,,,,,,,,,,,,
+27,Milwaukee WI,315511,Milwaukee,Wisconsin,United States,442.20625,9,+5,TS1 TS2,KB9ZB,ChicagoLand - Master,On air
+28,,,,,,,,,,,,
+29,Walworth WI,315504,Walworth,Wisconsin,United States,441.94375,9,+5,TS1 TS2,N9OIG,ChicagoLand - Master,On air
+30,Racine WI (900),315523,Racine,Wisconsin,United States,927.98750,9,-25,TS1 TS2,W2WAY,ChicagoLand,On air
+31,Racine WI (UHF),315520,Racine,Wisconsin,United States,440.00625,9,+5,TS1 TS2,KR9RK,ChicagoLand - Master,On air
+31b,Kenosha WI,2,Kenosha,Wisconsin,United States,440.00625,9,+5,TS1 TS2,KR9RK,ChicagoLand - RX site,On air
+31c,Downtown Racine WI,3,Downtown Racine,Wisconsin,United States,440.00625,9,+5,TS1 TS2,KR9RK,ChicagoLand - RX site,On air
+31d,Sturtevant WI,4,Sturtevant,Wisconsin,United States,440.00625,9,+5,TS1 TS2,KR9RK,ChicagoLand - RX site,On air
+31e,Union Grove WI,5,Union Grove,Wisconsin,United States,440.00625,9,+5,TS1 TS2,KR9RK,ChicagoLand - RX site,On air
+32,,,,,,,,,,,,
+33,Pewaukee,312455,Pewaukee,Wisconsin,United States,442.38125,9,5,TS1 TS2,,ChicagoLand,On air
+34,Madison WI,315532,Madison,Wisconsin,United States,442.57500,9,+5,TS1 TS2,W9RCG,ChicagoLand - Master,Off air
+35,,,,,,,,,,,,
+36,,,,,,,,,,,,
+37,Menomonee Falls WI,315537,Menomonee Falls,Wisconsin,United States,442.01875,9,+5,TS1 TS2,W9RCG,ChicagoLand-Master,Off air
+38,Oshkosh WI,315534,Oshkosh,Wisconsin,United States,442.21875,6,+5,TS1 TS2,W9RCG,ChicagoLand,On air
+39,Punta Gorda FL,111217,Punta Gorda,Florida,United States,442.92500,1,+5,TS1 TS2,KA1DJ,ChicagoLand,On air
+40,,,,,,,,,,,,
+41,,,,,,,,,,,,
+42,,,,,,,,,,,,
+43,,,,,,,,,,,,
+44,,,,,,,,,,,,
+45,Sioux Falls SD,313299,Sioux Falls,South Dakota,United States,443.06875,0,+5,TS1 TS2,WB9PHK,ChicagoLand,Off air
+46,Hurst TX,314830,Hurst,Texas,United States,443.26250,1,+5,TS1 TS2,W5DMR,ChicagoLand,On air
+47,Bessemer MI,312644,Bessemer,Michigan,United States,443.12500,8,+5,TS1 TS2,W9RCG,ChicagoLand,On air
+48,Bastrop TX,311457,Bastrop,Texas,United States,440.67500,1,+5,TS1 TS2,W5HK,ChicagoLand,On air
+49,,,,,,,,,,,,
+50,RDAC Reserved,,,,,,,,,,,

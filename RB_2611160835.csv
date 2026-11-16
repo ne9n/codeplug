@@ -1,0 +1,93 @@
+Output Freq,Input Freq,Offset,Uplink Tone,Downlink Tone,Call,"Location",County,State,Modes,Digital Access
+145.470000,144.87000,-,127.3,127.3,WE9COM,"Waukesha",Waukesha,Wisconsin,FM ,
+444.150000,449.15000,+,127.3,127.3,KD9AMZ,"Waukesha",Waukesha,Wisconsin,FM ,
+444.200000,449.20000,+,127.3,127.3,WQ9A,"Waukesha",Waukesha,Wisconsin,FM Fusion ,
+441.600000,446.60000,+,127.3,127.3,KD9HCW,"New Berlin",Waukesha,Wisconsin,FM ,
+442.381250,447.38125,+,,,KB9ZB,"Pewaukee - Water Tower",Waukesha,Wisconsin,DMR ,9
+146.910000,146.31000,-,127.3,127.3,WI9MRC,"New Berlin - Prospect Hill",Waukesha,Wisconsin,FM ,
+442.675000,447.67500,+,127.3,,WA9AOL,"New Berlin",Waukesha,Wisconsin,FM ,
+443.300000,448.30000,+,127.3,,WB9TRO,"New Berlin",Waukesha,Wisconsin,FM ,
+441.437500,446.43750,+,,,N9PAY,"New Berlin",Waukesha,Wisconsin,DMR ,1
+146.820000,146.22000,-,127.3,127.3,W9TJK,"Delafield",Waukesha,Wisconsin,FM ,
+444.125000,449.12500,+,127.3,127.3,W9TJK,"Delafield",Waukesha,Wisconsin,FM ,
+444.625000,449.62500,+,127.3,127.3,W9JPE,"Merton",Waukesha,Wisconsin,FM ,
+443.418750,448.41875,+,,,W9EMP,"Hales Corners",Milwaukee,Wisconsin,DMR ,10
+440.200000,445.20000,+,127.3,127.3,W9WRC,"New Berlin",Waukesha,Wisconsin,FM ,
+444.425000,449.42500,+,127.3,,N9MKX,"West Allis",Milwaukee,Wisconsin,FM ,
+442.018750,447.01875,+,,,W9RCG,"Menomonee Falls",Waukesha,Wisconsin,DMR ,9
+147.135000,147.73500,+,127.3,127.3,N9FSE,"Milwaukee - State Fair Park",Milwaukee,Wisconsin,FM ,
+440.768750,445.76875,+,,,N9OIG,"Waterford",Racine,Wisconsin,DMR ,4
+442.875000,447.87500,+,127.3,,W9CQ,"Germantown",Washington,Wisconsin,FM ,
+147.285000,147.88500,+,127.3,127.3,W9CQ,"Germantown",Washington,Wisconsin,FM ,
+443.025000,448.02500,+,127.3,,W9HHX,"Milwaukee",Milwaukee,Wisconsin,FM AllStar ,
+145.270000,144.67000,-,127.3,127.3,W9HHX,"Milwaukee",Milwaukee,Wisconsin,FM AllStar ,
+145.130000,144.53000,-,127.3,127.3,N9LKH,"Milwaukee",Milwaukee,Wisconsin,FM AllStar IRLP ,
+145.390000,144.79000,-,127.3,127.3,W9RH,"Milwaukee",Milwaukee,Wisconsin,FM AllStar Fusion WIRES-X ,
+443.325000,448.32500,+,127.3,127.3,N9PAY,"Milwaukee",Milwaukee,Wisconsin,FM EchoLink P-25 ,293
+147.045000,147.64500,+,127.3,127.3,WB0AFB,"Milwaukee",Milwaukee,Wisconsin,FM ,
+444.450000,449.45000,+,114.8,,W9EFJ,"Milwaukee",Milwaukee,Wisconsin,FM ,
+444.850000,449.85000,+,127.3,,WB9TRO,"Milwaukee",Milwaukee,Wisconsin,FM ,
+443.550000,448.55000,+,127.3,,N9LKH,"Milwaukee",Milwaukee,Wisconsin,FM ,
+442.050000,447.05000,+,127.3,,K9MAR,"Milwaukee",Milwaukee,Wisconsin,AllStar DMR EchoLink ,1
+147.105000,147.70500,+,127.3,,K9IFF,"Milwaukee",Milwaukee,Wisconsin,FM ,
+442.425000,447.42500,+,127.3,,N9UUR,"Milwaukee",Milwaukee,Wisconsin,FM Fusion ,
+443.950000,448.95000,+,127.3,127.3,AA9JR,"Milwaukee",Milwaukee,Wisconsin,FM ,
+444.531250,449.53125,+,,,N9PAY,"Milwaukee",Milwaukee,Wisconsin,DMR ,1
+147.165000,147.76500,+,127.3,127.3,W9WK,"Milwaukee",Milwaukee,Wisconsin,FM AllStar EchoLink ,
+443.800000,448.80000,+,123.0,123.0,N9GMT,"Milwaukee",Milwaukee,Wisconsin,FM AllStar ,
+442.206250,447.20625,+,,,KB9ZB,"Milwaukee - 10/36 Tower",Milwaukee,Wisconsin,DMR ,9
+442.850000,447.85000,+,88.5,88.5,WB9COW,"Burlington",Racine,Wisconsin,FM AllStar EchoLink ,
+442.775000,447.77500,+,127.3,127.3,N9FRG,"Mequon",Ozaukee,Wisconsin,FM Fusion WIRES-X ,
+442.650000,447.65000,+,127.3,,WB9BVB,"Slinger",Washington,Wisconsin,FM ,
+147.210000,147.81000,+,127.3,127.3,KC9PVD,"Slinger",Washington,Wisconsin,FM ,
+442.193750,447.19375,+,,,N9OIG,"Union Grove",Racine,Wisconsin,DMR ,9
+146.970000,146.37000,-,127.3,,W9CQO,"Cedarburg",Ozaukee,Wisconsin,FM ,
+442.100000,447.10000,+,127.3,127.3,K9QLP,"Cedarburg",Ozaukee,Wisconsin,FM Fusion ,
+444.975000,449.97500,+,127.3,127.3,W9DHI,"Cedarburg",Ozaukee,Wisconsin,FM Fusion WIRES-X ,
+145.350000,144.75000,-,123.0,,WB9KPG,"Rubicon",Dodge,Wisconsin,FM ,
+146.730000,146.13000,-,127.3,127.3,WB9BVB,"St Lawrence",Washington,Wisconsin,FM ,
+146.865000,146.26500,-,127.3,,W9ELK,"Elkhorn",Walworth,Wisconsin,FM ,
+145.190000,144.59000,-,123.0,123.0,K9LUK,"Watertown",Jefferson,Wisconsin,FM ,
+442.400000,447.40000,+,123.0,123.0,N9BBG,"Lake Geneva",Walworth,Wisconsin,FM ,
+442.937500,447.93750,+,,,N9OIG,"Sturtevant",Racine,Wisconsin,DMR ,4
+145.490000,144.89000,-,123.0,,W9MQB,"Jefferson",Jefferson,Wisconsin,FM ,
+441.525000,446.52500,+,123.0,123.0,N9GMT,"Lake Geneva",Walworth,Wisconsin,FM AllStar ,
+442.350000,447.35000,+,123.0,,N9GMT,"Allenton",Washington,Wisconsin,FM AllStar ,
+440.456250,445.45625,+,,,W9RCG,"Allenton",Washington,Wisconsin,DMR ,9
+147.270000,147.87000,+,127.3,127.3,KR9RK,"Racine",Racine,Wisconsin,FM AllStar ,
+440.006250,445.00625,+,,,KR9RK,"Racine",Racine,Wisconsin,DMR ,9
+443.375000,448.37500,+,123.0,123.0,KA9KJE,"Geneva",Walworth,Wisconsin,FM ,
+442.000000,447.00000,+,79.7,79.7,KR9RK,"Racine",Racine,Wisconsin,FM AllStar ,
+440.843750,445.84375,+,127.3,,KB9LPP,"Twin Lakes",Kenosha,Wisconsin,FM DMR Fusion ,9
+443.525000,448.52500,+,114.8,,WI9OZ,"Port Washington",Ozaukee,Wisconsin,FM ,
+443.750000,448.75000,+,127.3,,W9CQO,"Port Washington",Ozaukee,Wisconsin,FM Fusion WIRES-X ,
+147.330000,147.93000,+,127.3,,WI9OZ,"Port Washington",Ozaukee,Wisconsin,FM ,
+442.600000,447.60000,+,123.0,,KA9VZD,"Trevor",Kenosha,Wisconsin,FM AllStar ,
+443.700000,448.70000,+,123.0,123.0,N9ZXP,"Darien",Walworth,Wisconsin,FM Fusion ,
+443.675000,448.67500,+,123.0,123.0,KD9UWG,"Port Washington - Sauk Creek Nature Preserve",Ozaukee,Wisconsin,FM ,
+146.640000,146.04000,-,123.0,,W9TCH,"Juneau",Dodge,Wisconsin,FM AllStar EchoLink ,
+441.943750,446.94375,+,,,N9OIG,"Walworth",Walworth,Wisconsin,DMR ,9
+444.825000,449.82500,+,74.4,74.4,N9MJP,"Antioch",Lake,Illinois,FM P-25 ,293
+145.290000,144.69000,-,107.2,107.2,KA9VZD,"Antioch",Lake,Illinois,FM IRLP ,
+147.360000,147.96000,+,123.0,123.0,WE9COM,"Cambridge",Dane,Wisconsin,FM ,
+443.000000,448.00000,+,123.0,123.0,N9GMT,"Cambridge",Dane,Wisconsin,FM AllStar ,
+442.325000,447.32500,+,107.2,107.2,K9LPK,"Lake Villa",Lake,Illinois,FM P-25 ,293
+147.030000,147.63000,+,107.2,107.2,N9QDS,"Lake Villa",Lake,Illinois,FM Fusion ,
+442.975000,447.97500,+,123.0,123.0,W9TCH,"Knowles",Dodge,Wisconsin,FM Fusion WIRES-X ,
+147.240000,147.84000,+,107.2,107.2,K9RUF,"Ingleside",Lake,Illinois,FM Fusion ,
+444.400000,449.40000,+,114.8,114.8,N9QDS,"Lake Villa",Lake,Illinois,FM ,
+441.475000,446.47500,+,114.8,114.8,WB9RKD,"Lake Villa",Lake,Illinois,DMR ,7
+441.725000,446.72500,+,114.8,114.8,KC9PGJ,"Grayslake",Lake,Illinois,FM AllStar ,
+147.180000,147.78000,+,146.2,,KC9RUE,"Beaver Dam",Dodge,Wisconsin,FM Fusion ,
+146.715000,146.11500,-,123.0,,WB9SHS,"Clinton",Rock,Wisconsin,FM ,
+443.175000,448.17500,+,123.0,,WB9SHS,"Clinton",Rock,Wisconsin,FM Fusion ,
+444.000000,449.00000,+,123.0,,KA9VDU,"Beaver Dam",Dodge,Wisconsin,FM ,
+443.775000,448.77500,+,88.5,88.5,KC9PDU,"Round Lake Beach",Lake,Illinois,FM P-25 ,057
+145.450000,144.85000,-,123.0,,WB9SHS,"Janesville",Rock,Wisconsin,FM ,
+147.075000,147.67500,+,123.0,,K9FRY,"Janesville",Rock,Wisconsin,FM ,
+443.225000,448.22500,+,123.0,,KC9KUM,"Janesville",Rock,Wisconsin,FM ,
+440.950000,445.95000,+,123.0,123.0,WI9HF,"Janesville",Rock,Wisconsin,FM EchoLink ,
+440.781250,445.78125,+,,,KE9DYN,"Janesville",Rock,Wisconsin,DMR ,8
+145.410000,144.81000,-,114.8,114.8,N9WMN,"McHenry",McHenry,Illinois,FM P-25 ,293
+146.835000,146.23500,-,91.5,91.5,K9ESV,"Woodstock - McHenry County Gov Center",McHenry,Illinois,FM ,
+443.150000,448.15000,+,114.8,114.8,N9OZB,"Gurnee",Lake,Illinois,FM P-25 ,293

@@ -1,0 +1,1846 @@
+No.,Radio ID,Name,Call Type,Call Alert
+1,1,Local,Group Call,None
+2,2,Cluster,Group Call,None
+3,8,Regional,Group Call,None
+4,9,Local,Group Call,None
+5,91,World-wide,Group Call,None
+6,92,Europe,Group Call,None
+7,93,North America,Group Call,None
+8,94,Asia Middle East,Group Call,None
+9,95,Australia New Zealand,Group Call,None
+10,98,Radio Test,Group Call,None
+11,202,Διεθνές Ελλάδα,Group Call,None
+12,204,Nederland,Group Call,None
+13,206,Belgium,Group Call,None
+14,208,France,Group Call,None
+15,213,Andorra,Group Call,None
+16,214,Spain,Group Call,None
+17,216,Hungary,Group Call,None
+18,218,Bosnia and Herzegovina,Group Call,None
+19,219,Croatia,Group Call,None
+20,220,Serbia,Group Call,None
+21,222,Italia,Group Call,None
+22,226,Romania,Group Call,None
+23,228,Switzerland,Group Call,None
+24,230,Czech Republic,Group Call,None
+25,231,Slovak,Group Call,None
+26,232,Austria,Group Call,None
+27,235,UK Call - QSY to 2351 or 2352,Group Call,None
+28,238,Denmark,Group Call,None
+29,240,Sweden,Group Call,None
+30,242,Norway,Group Call,None
+31,244,Finland,Group Call,None
+32,246,Lithuania,Group Call,None
+33,247,Latvia,Group Call,None
+34,248,Estonia,Group Call,None
+35,255,Ukraine,Group Call,None
+36,257,Belarus,Group Call,None
+37,259,Moldova,Group Call,None
+38,260,Poland,Group Call,None
+39,262,Deutschland,Group Call,None
+40,263,MultiMode DL,Group Call,None
+41,264,DL TETRA,Group Call,None
+42,265,265,Group Call,None
+43,268,Portugal,Group Call,None
+44,270,Luxembourg,Group Call,None
+45,272,Ireland,Group Call,None
+46,274,Iceland,Group Call,None
+47,276,Albania,Group Call,None
+48,278,Malta,Group Call,None
+49,280,Cyprus,Group Call,None
+50,282,Georgia,Group Call,None
+51,283,Armenia,Group Call,None
+52,284,Bulgaria,Group Call,None
+53,286,Türkiye,Group Call,None
+54,288,Faroe Islands,Group Call,None
+55,290,Greenland,Group Call,None
+56,292,San Marino,Group Call,None
+57,293,Slovenia,Group Call,None
+58,294,North Macedonia,Group Call,None
+59,295,Liechtenstein,Group Call,None
+60,297,Montenegro,Group Call,None
+61,302,Canada Wide,Group Call,None
+62,310,Tac 310 NOT A CALL CHANNEL,Group Call,None
+63,311,TAC 311 USA NO NETS!!!,Group Call,None
+64,312,TAC 312 USA NO NETS!!!,Group Call,None
+65,313,TAC 313 USA NO NETS!!!,Group Call,None
+66,314,TAC 314 USA NO NETS!!!,Group Call,None
+67,315,TAC 315 USA NO NETS!!!,Group Call,None
+68,316,TAC 316 USA NO NETS!!!,Group Call,None
+69,317,TAC 317 USA NO NETS!!!,Group Call,None
+70,318,TAC 318 USA NO NETS!!!,Group Call,None
+71,319,TAC 319 USA NO NETS!!!,Group Call,None
+72,330,Puerto Rico,Group Call,None
+73,334,XE,Group Call,None
+74,338,Jamaica,Group Call,None
+75,352,Grenada,Group Call,None
+76,358,Saint Lucia,Group Call,None
+77,362,Curaçao,Group Call,None
+78,363,Aruba,Group Call,None
+79,364,Bahamas,Group Call,None
+80,366,Dominica,Group Call,None
+81,368,Cuba,Group Call,None
+82,370,Dominican Republic,Group Call,None
+83,372,Haiti,Group Call,None
+84,374,Trinidad / Tobago,Group Call,None
+85,376,Turks and Caicos Islands,Group Call,None
+86,400,Azerbaijan,Group Call,None
+87,401,Kazakhstan,Group Call,None
+88,402,Bhutan,Group Call,None
+89,404,India,Group Call,None
+90,410,Pakistan,Group Call,None
+91,413,Sri Lanka,Group Call,None
+92,415,Lebanon,Group Call,None
+93,419,Kuwait,Group Call,None
+94,420,Saudi Arabia,Group Call,None
+95,422,Oman,Group Call,None
+96,425,Israel,Group Call,None
+97,426,Bahrein,Group Call,None
+98,427,Qatar,Group Call,None
+99,430,United Arab Emirates,Group Call,None
+100,434,Uzbekistan,Group Call,None
+101,440,Japan,Group Call,None
+102,450,South Korea,Group Call,None
+103,452,Vietnam,Group Call,None
+104,454,Hong Kong,Group Call,None
+105,456,Cambodia,Group Call,None
+106,460,China,Group Call,None
+107,466,Taiwan,Group Call,None
+108,470,Bangladesh,Group Call,None
+109,502,Malaysia National,Group Call,None
+110,505,Australia,Group Call,None
+111,510,Indonesia,Group Call,None
+112,515,Philippines,Group Call,None
+113,520,Thailand,Group Call,None
+114,525,Singapore,Group Call,None
+115,530,ZL National,Group Call,None
+116,602,Egypt,Group Call,None
+117,603,Algeria,Group Call,None
+118,604,Morocco,Group Call,None
+119,608,Senegal,Group Call,None
+120,620,Ghana,Group Call,None
+121,621,Nigeria,Group Call,None
+122,625,Cape Verde,Group Call,None
+123,639,Kenya,Group Call,None
+124,646,Madagascar,Group Call,None
+125,647,Reunion,Group Call,None
+126,655,South Africa,Group Call,None
+127,704,Guatemala,Group Call,None
+128,706,El Salvador,Group Call,None
+129,708,Honduras,Group Call,None
+130,710,Nicaragua,Group Call,None
+131,712,Costa Rica,Group Call,None
+132,714,Panama,Group Call,None
+133,716,Perú,Group Call,None
+134,722,Argentina,Group Call,None
+135,724,Brazil Nacional,Group Call,None
+136,730,Chile Ámbito Nacional (Sólo DMR).,Group Call,None
+137,732,República de Colombia,Group Call,None
+138,734,Venezuela,Group Call,None
+139,736,Bolivia,Group Call,None
+140,738,Guyana,Group Call,None
+141,740,Ecuador,Group Call,None
+142,744,Paraguay,Group Call,None
+143,748,Uruguay,Group Call,None
+144,901,WW Tac 1,Group Call,None
+145,902,WW Tac 2,Group Call,None
+146,903,WW Tac 3,Group Call,None
+147,907,JOTA,Group Call,None
+148,910,German,Group Call,None
+149,913,English,Group Call,None
+150,914,Spanish,Group Call,None
+151,915,Portuguese,Group Call,None
+152,916,Italian,Group Call,None
+153,918,YOTA,Group Call,None
+154,920,DL OE HB9,Group Call,None
+155,922,Dutch,Group Call,None
+156,923,European English,Group Call,None
+157,924,Swedish,Group Call,None
+158,927,Nordic,Group Call,None
+159,930,PanHellenic Chat,Group Call,None
+160,937,Francophonie,Group Call,None
+161,940,Arabic,Group Call,None
+162,955,WWYL,Group Call,None
+163,969,DMR-Caribbean,Group Call,None
+164,971,Basque,Group Call,None
+165,973,SOTA,Group Call,None
+166,2021,Περιοχή 1 Εθνική,Group Call,None
+167,2022,Περιοχή 2 Εθνική,Group Call,None
+168,2023,Περιοχή 3 Εθνική,Group Call,None
+169,2024,Περιοχή 4 Εθνική,Group Call,None
+170,2025,Περιοχή 5 Εθνική,Group Call,None
+171,2026,Περιοχή 6 Εθνική,Group Call,None
+172,2027,Περιοχή 7 Εθνική,Group Call,None
+173,2028,Περιοχή 8 Εθνική,Group Call,None
+174,2029,Περιοχή 9 Εθνική,Group Call,None
+175,2041,Noord Nederland,Group Call,None
+176,2042,Midden Nederland,Group Call,None
+177,2043,Zuid Nederland,Group Call,None
+178,2044,Oost Nederland,Group Call,None
+179,2045,Nederland Techtalk,Group Call,None
+180,2061,Belgium North,Group Call,None
+181,2062,Belgium South,Group Call,None
+182,2063,Belgium East,Group Call,None
+183,2064,Belgium OnDemand 4,Group Call,None
+184,2065,Belgium OnDemand 5,Group Call,None
+185,2066,Belgium OnDemand 6,Group Call,None
+186,2067,Belgium OnDemand 7,Group Call,None
+187,2068,Belgium OnDemand 8,Group Call,None
+188,2069,Belgium OnDemand 9,Group Call,None
+189,2080,Urgences FR,Group Call,None
+190,2081,Région Ile de France,Group Call,None
+191,2082,Région Nord-ouest,Group Call,None
+192,2083,Région Nord-est,Group Call,None
+193,2084,Région Sud-est,Group Call,None
+194,2085,Région Sud-ouest,Group Call,None
+195,2087,Technique,Group Call,None
+196,2089,France Dom-Tom,Group Call,None
+197,2140,Spain Link,Group Call,None
+198,2141,Regional EA1,Group Call,None
+199,2142,Regional EA2,Group Call,None
+200,2143,Regional EA3,Group Call,None
+201,2144,Regional EA4,Group Call,None
+202,2145,Regional EA5,Group Call,None
+203,2146,Regional EA6,Group Call,None
+204,2147,Regional EA7,Group Call,None
+205,2148,Regional EA8,Group Call,None
+206,2149,Regional EA9,Group Call,None
+207,2161,Hungary East,Group Call,None
+208,2162,Hungary West,Group Call,None
+209,2163,Hungary North,Group Call,None
+210,2164,Hungary South,Group Call,None
+211,2165,Hungary Test,Group Call,None
+212,2169,Local repeater,Group Call,None
+213,2260,MULTIPROTO YO,Group Call,None
+214,2261,Cafe Gratis YO,Group Call,None
+215,2262,District YO2,Group Call,None
+216,2263,District YO3,Group Call,None
+217,2264,District YO4,Group Call,None
+218,2265,District YO5,Group Call,None
+219,2266,District YO6,Group Call,None
+220,2267,District YO7,Group Call,None
+221,2268,District YO8,Group Call,None
+222,2269,District YO9,Group Call,None
+223,2280,Schweiz Deutsch,Group Call,None
+224,2281,Suisse Romande,Group Call,None
+225,2282,Valais / Wallis,Group Call,None
+226,2283,Bern / Solothurn,Group Call,None
+227,2284,Basel,Group Call,None
+228,2285,Aargau / Zentralschweiz,Group Call,None
+229,2286,Ticino,Group Call,None
+230,2287,Graubünden,Group Call,None
+231,2288,Zürich,Group Call,None
+232,2289,Ostschweiz,Group Call,None
+233,2300,Czech Crossconect,Group Call,None
+234,2301,Bohemia,Group Call,None
+235,2302,Moravia,Group Call,None
+236,2311,Slovakia,Group Call,None
+237,2320,OE wide TAC,Group Call,None
+238,2321,Wien,Group Call,None
+239,2322,Salzburg,Group Call,None
+240,2323,Niederoesterreich,Group Call,None
+241,2324,Burgenland,Group Call,None
+242,2325,Oberoesterreich,Group Call,None
+243,2326,Steiermark,Group Call,None
+244,2327,Tirol,Group Call,None
+245,2328,Kaernten,Group Call,None
+246,2329,Vorarlberg,Group Call,None
+247,2350,United Kingdom,Group Call,None
+248,2351,Chat 1,Group Call,None
+249,2352,Chat 2,Group Call,None
+250,2353,Chat 3,Group Call,None
+251,2354,Ireland,Group Call,None
+252,2355,Scotland,Group Call,None
+253,2356,Wales,Group Call,None
+254,2357,Isle of Man,Group Call,None
+255,2358,London,Group Call,None
+256,2359,Kernow,Group Call,None
+257,2381,Denmark Nordjylland,Group Call,None
+258,2382,Denmark Midtjylland,Group Call,None
+259,2383,Denmark Syddanmark,Group Call,None
+260,2384,Denmark Copenhagen,Group Call,None
+261,2385,Denmark Sjaelland,Group Call,None
+262,2386,QSY1 Chat,Group Call,None
+263,2387,QSY2 Chat,Group Call,None
+264,2400,Regional SM0,Group Call,None
+265,2401,Regional SM1,Group Call,None
+266,2402,Regional SM2,Group Call,None
+267,2403,Regional SM3,Group Call,None
+268,2404,Regional SM4,Group Call,None
+269,2405,Regional SM5,Group Call,None
+270,2406,Regional SM6,Group Call,None
+271,2407,Regional SM7,Group Call,None
+272,2409,Sweden Emergency,Group Call,None
+273,2410,DCS010D,Group Call,None
+274,2411,SM Tactical,Group Call,None
+275,2412,SM Tac 2,Group Call,None
+276,2415,DCS010V,Group Call,None
+277,2421,Sør- og Østlandet,Group Call,None
+278,2424,Vestlandet,Group Call,None
+279,2426,Midtnorge,Group Call,None
+280,2429,Nordnorge,Group Call,None
+281,2440,AX OH0,Group Call,None
+282,2441,FI OH1,Group Call,None
+283,2442,FI OH2,Group Call,None
+284,2443,FI OH3,Group Call,None
+285,2444,FI OH4,Group Call,None
+286,2445,FI OH5,Group Call,None
+287,2446,FI OH6,Group Call,None
+288,2447,FI OH7,Group Call,None
+289,2448,FI OH8,Group Call,None
+290,2449,FI OH9,Group Call,None
+291,2501,Russia Global,Group Call,None
+292,2502,XRF250A Bridge,Group Call,None
+293,2503,DSTAR-SU / 24009 (WIRES-X),Group Call,None
+294,2504,*RUSSIA* (EchoLink),Group Call,None
+295,2505,Bridge to Radiocult (FRN),Group Call,None
+296,2506,XRF250C Bridge,Group Call,None
+297,2555,Ukraine bridge DMR D-STAR YSF,Group Call,None
+298,2559,Emergency Ukraine,Group Call,None
+299,2599,Moldova Bridge,Group Call,None
+300,2600,Polonia TG,Group Call,None
+301,2601,Regional SP1,Group Call,None
+302,2602,Regional SP2,Group Call,None
+303,2603,Regional SP3,Group Call,None
+304,2604,Regional SP4,Group Call,None
+305,2605,Regional SP5,Group Call,None
+306,2606,Regional SP6,Group Call,None
+307,2607,Regional SP7,Group Call,None
+308,2608,Regional SP8,Group Call,None
+309,2609,Regional SP9,Group Call,None
+310,2620,Sachsen-Anhalt/Mecklenburg-Vorpo,Group Call,None
+311,2621,Berlin/Brandenburg,Group Call,None
+312,2622,Hamburg/Schleswig-Holstein,Group Call,None
+313,2623,Niedersachsen/Bremen,Group Call,None
+314,2624,Nordrhein-Westfalen,Group Call,None
+315,2625,Rheinland-Pfalz/Saarland,Group Call,None
+316,2626,Hessen,Group Call,None
+317,2627,Baden-Württemberg,Group Call,None
+318,2628,Bayern,Group Call,None
+319,2629,Sachsen/Thüringen,Group Call,None
+320,2680,Portugal Link,Group Call,None
+321,2681,North,Group Call,None
+322,2682,Center,Group Call,None
+323,2683,Capital,Group Call,None
+324,2684,Alentejo,Group Call,None
+325,2685,Algarve,Group Call,None
+326,2686,Azores Is.,Group Call,None
+327,2687,Madeira Is.,Group Call,None
+328,2701,XLX270 A,Group Call,None
+329,2703,European Preparedness and Emcomm Talk,Group Call,None
+330,2705,LX ADRAD,Group Call,None
+331,2706,LX RLX,Group Call,None
+332,2707,LX Laru,Group Call,None
+333,2722,IE Calling,Group Call,None
+334,2723,IE Chat,Group Call,None
+335,2724,Bridge to YSF-IE,Group Call,None
+336,2729,AREN Logistics,Group Call,None
+337,2780,Malta EchoLink,Group Call,None
+338,2802,Nicosia,Group Call,None
+339,2803,Famagusta,Group Call,None
+340,2804,Larnaca,Group Call,None
+341,2805,Limassol,Group Call,None
+342,2806,Paphos,Group Call,None
+343,2807,Kyrenia,Group Call,None
+344,2840,TEST,Group Call,None
+345,2842,Sofia,Group Call,None
+346,2843,Plovdiv,Group Call,None
+347,2860,Türkiye 0.Region,Group Call,None
+348,2861,Türkiye 1.Region,Group Call,None
+349,2940,EmComm,Group Call,None
+350,2941,Skopje,Group Call,None
+351,2942,Tetovo,Group Call,None
+352,2943,Gostivar,Group Call,None
+353,2944,Kicevo,Group Call,None
+354,2945,Struga,Group Call,None
+355,2946,Ohrid,Group Call,None
+356,2947,Kumanovo,Group Call,None
+357,2948,Prilep,Group Call,None
+358,2949,Strumica,Group Call,None
+359,3020,Newfoundland & Labrador,Group Call,None
+360,3021,Nova Scotia,Group Call,None
+361,3022,Quebec,Group Call,None
+362,3023,Ontario,Group Call,None
+363,3024,Manitoba,Group Call,None
+364,3025,Saskatchewan,Group Call,None
+365,3026,Alberta,Group Call,None
+366,3027,British Columbia,Group Call,None
+367,3028,Nunavut Yukon & NWT,Group Call,None
+368,3029,New Brunswick,Group Call,None
+369,3100,USA Bridge,Group Call,None
+370,3101,Alabama - 10 Minute Limit,Group Call,None
+371,3102,Alaska - 10 Minute Limit,Group Call,None
+372,3104,Arizona - 10 Minute Limit,Group Call,None
+373,3105,Arkansas - 10 Minute Limit,Group Call,None
+374,3106,California - 10 Minute Limit,Group Call,None
+375,3108,Colorado - 10 Minute Limit,Group Call,None
+376,3109,Connecticut - 10 Minute Limit,Group Call,None
+377,3110,Delaware - 10 Minute Limit,Group Call,None
+378,3111,D.C. - 10 Minute Limit,Group Call,None
+379,3112,Florida - 10 Minute Limit,Group Call,None
+380,3113,Georgia - 10 Minute Limit,Group Call,None
+381,3115,Hawaii - 10 Minute Limit,Group Call,None
+382,3116,Idaho - 10 Minute Limit,Group Call,None
+383,3117,Illinois - 10 Minute Limit,Group Call,None
+384,3118,Indiana - 10 Minute Limit,Group Call,None
+385,3119,Iowa - 10 Minute Limit,Group Call,None
+386,3120,Kansas - 10 Minute Limit,Group Call,None
+387,3121,Kentucky - 10 Minute Limit,Group Call,None
+388,3122,Louisiana - 10 Minute Limit,Group Call,None
+389,3123,Maine - 10 Minute Limit,Group Call,None
+390,3124,Maryland - 10 Minute Limit,Group Call,None
+391,3125,Massachusetts - 10 Minute Limit,Group Call,None
+392,3126,Michigan - 10 Minute Limit,Group Call,None
+393,3127,Minnesota - 10 Minute Limit,Group Call,None
+394,3128,Mississippi - 10 Minute Limit,Group Call,None
+395,3129,Missouri - 10 Minute Limit,Group Call,None
+396,3130,Montana - 10 Minute Limit,Group Call,None
+397,3131,Nebraska - 10 Minute Limit,Group Call,None
+398,3132,Nevada - 10 Minute Limit,Group Call,None
+399,3133,New Hampshire - 10 Minute Limit,Group Call,None
+400,3134,New Jersey - 10 Minute Limit,Group Call,None
+401,3135,New Mexico - 10 Minute Limit,Group Call,None
+402,3136,New York - 10 Minute Limit,Group Call,None
+403,3137,North Carolina - 10 Minute Limit,Group Call,None
+404,3138,North Dakota - 10 Minute Limit,Group Call,None
+405,3139,Ohio - 10 Minute Limit,Group Call,None
+406,3140,Oklahoma - 10 Minute Limit,Group Call,None
+407,3141,Oregon - 10 Minute Limit,Group Call,None
+408,3142,Pennsylvania - 10 Minute Limit,Group Call,None
+409,3144,Rhode Island - 10 Minute Limit,Group Call,None
+410,3145,South Carolina - 10 Minute Limit,Group Call,None
+411,3146,South Dakota - 10 Minute Limit,Group Call,None
+412,3147,Tennessee - 10 Minute Limit,Group Call,None
+413,3148,Texas - 10 Minute Limit,Group Call,None
+414,3149,Utah - 10 Minute Limit,Group Call,None
+415,3150,Vermont - 10 Minute Limit,Group Call,None
+416,3151,Virginia - 10 Minute Limit,Group Call,None
+417,3153,Washington - 10 Minute Limit,Group Call,None
+418,3154,West Virginia - 10 Minute Limit,Group Call,None
+419,3155,Wisconsin - 10 Minute Limit,Group Call,None
+420,3156,Wyoming - 10 Minute Limit,Group Call,None
+421,3160,CAP - Civil Air Patrol,Group Call,None
+422,3166,DVSwitch,Group Call,None
+423,3167,Allstar,Group Call,None
+424,3169,Midwest,Group Call,None
+425,3171,NoCo,Group Call,None
+426,3172,Northeast,Group Call,None
+427,3173,Mid-Atlantic,Group Call,None
+428,3174,Southeast,Group Call,None
+429,3175,Southern Plains,Group Call,None
+430,3176,Southwest,Group Call,None
+431,3177,Mountain,Group Call,None
+432,3181,POTA,Group Call,None
+433,3196,Amateur Television Network (ATN),Group Call,None
+434,3199,US Hurricane Net,Group Call,None
+435,3300,PRadise Repeaters,Group Call,None
+436,3304,Distrito Arecibo,Group Call,None
+437,3305,Distrito Bayamon,Group Call,None
+438,3306,Distrito Carolina,Group Call,None
+439,3307,Distrito Guayama,Group Call,None
+440,3308,Distrito Humacao,Group Call,None
+441,3309,Distrito Mayaguez,Group Call,None
+442,3341,XE 1,Group Call,None
+443,3342,XE 2,Group Call,None
+444,3343,XE 3,Group Call,None
+445,3581,Castries,Group Call,None
+446,3582,VieuX Fort,Group Call,None
+447,3622,PJ2 Tech,Group Call,None
+448,3722,Department Ouest,Group Call,None
+449,3728,Department Sud-Est,Group Call,None
+450,3740,REACT,Group Call,None
+451,3741,Woodbrook,Group Call,None
+452,3742,Port of Spain,Group Call,None
+453,3743,San Fernando,Group Call,None
+454,3744,Tobago,Group Call,None
+455,4000,Disconnect,Group Call,None
+456,4269,BARS,Group Call,None
+457,5021,West Malaysia,Group Call,None
+458,5022,East Malaysia,Group Call,None
+459,5050,XLX500 G,Group Call,None
+460,5051,Australian capital territory,Group Call,None
+461,5052,Australia New South Wales,Group Call,None
+462,5053,Australia Victoria,Group Call,None
+463,5054,Australia Queensland,Group Call,None
+464,5055,South Australia,Group Call,None
+465,5056,Western Australia,Group Call,None
+466,5057,Tasmania,Group Call,None
+467,5058,Australia Northern territory,Group Call,None
+468,5151,NCR,Group Call,None
+469,5152,CRIRCV,Group Call,None
+470,5153,Cluzon,Group Call,None
+471,5154,BICOLR,Group Call,None
+472,5201,R1-Central,Group Call,None
+473,5202,R2-East,Group Call,None
+474,5203,R3-L.Northeast,Group Call,None
+475,5204,R4-U.Northeast,Group Call,None
+476,5205,R5-U.North,Group Call,None
+477,5206,R6-L.North,Group Call,None
+478,5207,R7-West,Group Call,None
+479,5208,R8-U.South,Group Call,None
+480,5209,R9-L.South,Group Call,None
+481,5301,ZL1 Regional,Group Call,None
+482,5302,ZL2 Regional,Group Call,None
+483,5303,ZL3 Regional,Group Call,None
+484,5304,ZL4 Regional,Group Call,None
+485,6041,Rabat,Group Call,None
+486,6042,Marrakech,Group Call,None
+487,6043,Meknes,Group Call,None
+488,6044,El Jadida,Group Call,None
+489,6045,Tetouan,Group Call,None
+490,6046,Fez,Group Call,None
+491,6047,Oujda,Group Call,None
+492,6471,La Réunion,Group Call,None
+493,6558,SARL Hamnet,Group Call,None
+494,7060,XLX526C,Group Call,None
+495,7061,Región 1,Group Call,None
+496,7062,Región 2,Group Call,None
+497,7063,Región 3,Group Call,None
+498,7064,Eventos Especiales,Group Call,None
+499,7065,Emergencias,Group Call,None
+500,7081,Honduras zone 1,Group Call,None
+501,7082,Honduras zone 2,Group Call,None
+502,7083,Honduras zone 3,Group Call,None
+503,7084,Honduras zone 4,Group Call,None
+504,7085,Honduras zone 5,Group Call,None
+505,7086,Honduras zone 6,Group Call,None
+506,7087,Honduras zone 7,Group Call,None
+507,7088,Honduras zone 8,Group Call,None
+508,7089,Honduras zone 9,Group Call,None
+509,7101,Managua Capital,Group Call,None
+510,7102,Zona del Pacifico,Group Call,None
+511,7103,Zona Del Atlantico,Group Call,None
+512,7104,Zona Norte,Group Call,None
+513,7141,Panama City,Group Call,None
+514,7142,Colon,Group Call,None
+515,7143,wires-x fusion link,Group Call,None
+516,7144,Chiriqui,Group Call,None
+517,7145,GREMPA,Group Call,None
+518,7146,UPRA,Group Call,None
+519,7148,RadioClubPanama,Group Call,None
+520,7162,TRUJILLO ZONA 2,Group Call,None
+521,7166,Peru Zona OA6,Group Call,None
+522,7220,Caba,Group Call,None
+523,7221,Amba,Group Call,None
+524,7222,Circulo Rosario,Group Call,None
+525,7223,Argentina Network,Group Call,None
+526,7224,AR-Nautica,Group Call,None
+527,7225,Argentina Digital,Group Call,None
+528,7226,Hamradio ARG,Group Call,None
+529,7227,Argentina Link,Group Call,None
+530,7229,Argentina Room,Group Call,None
+531,7300,Chile Zona 0 Rapanui Juan Fernández.,Group Call,None
+532,7301,Chile Zona 1 Atacama Tarapacá.,Group Call,None
+533,7302,Chile Zona 2 Valparaíso Coquimbo.,Group Call,None
+534,7303,Chile Zona 3 Reg. Metropolitana.,Group Call,None
+535,7304,Chile Zona 4 Lib. B. O'Higgins.,Group Call,None
+536,7305,Chile Zona 5 Ñuble Biobío.,Group Call,None
+537,7306,Chile Zona 6 Araucanía Los Ríos.,Group Call,None
+538,7307,Chile Zona 7 Llanquihue Aysén.,Group Call,None
+539,7308,Chile Zona 8 Magallanes Antártica.,Group Call,None
+540,7309,Chile Zona 9 Antártica Chilena.,Group Call,None
+541,7320,Colombia HK0 Zone,Group Call,None
+542,7323,Colombia HK3 Zone,Group Call,None
+543,7325,Colombia HK5 Zone,Group Call,None
+544,7326,Colombia HK6 Zone,Group Call,None
+545,7400,Ecuador-HC3-Loja-DMR/YSF,Group Call,None
+546,7401,Ecuador HC3 Loja,Group Call,None
+547,7402,Ecuador DX Club,Group Call,None
+548,7487,Uruguay Link,Group Call,None
+549,7489,Hamradio UY,Group Call,None
+550,9071,JOTA Tac 1,Group Call,None
+551,9072,JOTA Tac 2,Group Call,None
+552,9073,JOTA Tac 3,Group Call,None
+553,9074,JOTA Tac 4,Group Call,None
+554,9075,JOTA Tac 5,Group Call,None
+555,9076,JOTA Tac 6,Group Call,None
+556,9077,JOTA Tac 7,Group Call,None
+557,9078,JOTA Tac 8,Group Call,None
+558,9101,Worldwide Maritime,Group Call,None
+559,9102,Worldwide Aviation,Group Call,None
+560,9107,XRF007 B,Group Call,None
+561,9112,Emcom EU,Group Call,None
+562,9201,EURAO,Group Call,None
+563,9371,Francophonie C4FM,Group Call,None
+564,9410,ATV Talk,Group Call,None
+565,9480,ICQ Podcast,Group Call,None
+566,9500,Collegiate,Group Call,None
+567,9800,Cafe Gratis,Group Call,None
+568,9911,Emcom US,Group Call,None
+569,20201,Hellenic Tech 1,Group Call,None
+570,20202,Hellenic Tech 2,Group Call,None
+571,20203,Hellenic Echolink Bridge,Group Call,None
+572,20206,XLX145/DStar,Group Call,None
+573,20207,RAAG XLX737,Group Call,None
+574,20208,YSF202 Greece,Group Call,None
+575,20209,XLXQRZ Reflector,Group Call,None
+576,20231,PATRAS Group,Group Call,None
+577,20241,Trikala Greece,Group Call,None
+578,20261,Ioannina Greece,Group Call,None
+579,20281,Corfu Island Greece,Group Call,None
+580,20401,Wires-X Hobbyscoop,Group Call,None
+581,20413,Noordenveld,Group Call,None
+582,20421,Regio Keistad,Group Call,None
+583,20422,Rijk van Nijmegen,Group Call,None
+584,20423,Utrecht,Group Call,None
+585,20424,Rijnmond,Group Call,None
+586,20425,Apeldoorn,Group Call,None
+587,20426,Drechtsteden,Group Call,None
+588,20427,NHNoord,Group Call,None
+589,20431,Limburg,Group Call,None
+590,20432,Noord-Brabant,Group Call,None
+591,20433,Maasdriehoek,Group Call,None
+592,20434,Zeeland,Group Call,None
+593,20441,Regio IJsselmond,Group Call,None
+594,20443,Gelderland midden,Group Call,None
+595,20473,Den Bosch,Group Call,None
+596,20493,RFDX,Group Call,None
+597,20601,Belgium North YSF Bridge,Group Call,None
+598,20602,Belgium South YSF Bridge,Group Call,None
+599,20610,QO-100,Group Call,None
+600,20681,Gembloux,Group Call,None
+601,20800,Wires-X-France,Group Call,None
+602,20803,Dépt Allier,Group Call,None
+603,20810,Dépt Aube,Group Call,None
+604,20812,Dépt Aveyron,Group Call,None
+605,20813,Dépt Bouches-du-Rhône,Group Call,None
+606,20814,Dépt Calvados,Group Call,None
+607,20818,Dépt Cher,Group Call,None
+608,20820,Dépt Corse,Group Call,None
+609,20825,Dépt Doubs,Group Call,None
+610,20828,Dépt Eure-et-Loir,Group Call,None
+611,20830,Dépt Gard,Group Call,None
+612,20835,Dépt Ille et Vilaine,Group Call,None
+613,20837,Dépt Indre-et-Loire,Group Call,None
+614,20840,Dépt Landes,Group Call,None
+615,20843,Dépt Haute-Loire,Group Call,None
+616,20844,Dépt Loire-Atl,Group Call,None
+617,20845,Dépt Loiret,Group Call,None
+618,20853,Dépt Mayenne,Group Call,None
+619,20857,Dépt Moselle,Group Call,None
+620,20859,Dépt Nord,Group Call,None
+621,20866,Dépt Pyrénées-Orientales,Group Call,None
+622,20867,Dépt Bas-rhin,Group Call,None
+623,20869,Lyon Rhone-Alpes,Group Call,None
+624,20872,Département Sarthe,Group Call,None
+625,20877,Dépt Seine-et-Marne,Group Call,None
+626,20878,Dépt Yvelines,Group Call,None
+627,20881,Dépt Tarn,Group Call,None
+628,20883,Dépt Var,Group Call,None
+629,20887,Dépt Haute-Vienne,Group Call,None
+630,20894,Dépt Val-De-Marne,Group Call,None
+631,20895,Dépt Val-d'Oise,Group Call,None
+632,21401,Provincial Araba,Group Call,None
+633,21402,Provincial Albacete,Group Call,None
+634,21403,Provincial Alicante,Group Call,None
+635,21404,Provincial Almería,Group Call,None
+636,21405,Provincial Avila,Group Call,None
+637,21406,Provincial Badajoz,Group Call,None
+638,21407,Provincial Illes Balears,Group Call,None
+639,21408,Provincial Barcelona,Group Call,None
+640,21409,Provincial Burgos,Group Call,None
+641,21410,Provincial Cáceres,Group Call,None
+642,21411,Provincial Cádiz,Group Call,None
+643,21412,Provincial Castellón,Group Call,None
+644,21413,Provincial Ciudad Real,Group Call,None
+645,21414,Provincial Córdoba,Group Call,None
+646,21415,Provincial Coruña,Group Call,None
+647,21416,Provincial Cuenca,Group Call,None
+648,21417,Provincial Girona,Group Call,None
+649,21418,Provincial Granada,Group Call,None
+650,21419,Provincial Guadalajara,Group Call,None
+651,21420,Provincial Gipuzkoa,Group Call,None
+652,21421,Provincial Huelva,Group Call,None
+653,21422,Provincial Huesca,Group Call,None
+654,21423,Provincial Jaen,Group Call,None
+655,21424,Provincial Leon,Group Call,None
+656,21425,Provincial Lleida,Group Call,None
+657,21426,Provincial La Rioja,Group Call,None
+658,21427,Provincial Lugo,Group Call,None
+659,21428,Provincial Madrid,Group Call,None
+660,21429,Provincial Málaga,Group Call,None
+661,21430,Provincial Murcia,Group Call,None
+662,21431,Provincial Navarra,Group Call,None
+663,21432,Provincial Ourense,Group Call,None
+664,21433,Provincial Asturias,Group Call,None
+665,21434,Provincial Palencia,Group Call,None
+666,21436,Provincial Pontevedra,Group Call,None
+667,21437,Provincial Salamanca,Group Call,None
+668,21438,Provincial Tenerife,Group Call,None
+669,21439,Provincial Cantabria,Group Call,None
+670,21440,Provincial Segovia,Group Call,None
+671,21441,Provincial Sevilla,Group Call,None
+672,21442,Provincial Soria,Group Call,None
+673,21443,Provincial Tarragona,Group Call,None
+674,21444,Provincial Teruel,Group Call,None
+675,21445,Provincial Toledo,Group Call,None
+676,21446,Provincial Valencia,Group Call,None
+677,21447,Provincial Valladolid,Group Call,None
+678,21448,Provincial Bizkaia,Group Call,None
+679,21449,Provincial Zamora,Group Call,None
+680,21450,Provincial Zaragoza,Group Call,None
+681,21451,Provincial Ceuta,Group Call,None
+682,21452,Provincial Melilla,Group Call,None
+683,21460,BM-CAT,Group Call,None
+684,21461,TG de uso libre,Group Call,None
+685,21462,Técnico,Group Call,None
+686,21463,TG de uso libre,Group Call,None
+687,21464,TG de uso libre,Group Call,None
+688,21466,TG de uso libre,Group Call,None
+689,21467,TG de uso libre,Group Call,None
+690,21468,Multimodo,Group Call,None
+691,21469,Los jóvenes,Group Call,None
+692,21470,TG de uso libre,Group Call,None
+693,21471,TG de uso libre,Group Call,None
+694,21472,TG de uso libre,Group Call,None
+695,21477,Montaña,Group Call,None
+696,21482,Tetra Gateway,Group Call,None
+697,21810,Republic of Srpska,Group Call,None
+698,21811,Prijedor Region,Group Call,None
+699,21812,Banjaluka Region,Group Call,None
+700,21877,ZRHB Group,Group Call,None
+701,22201,Lazio,Group Call,None
+702,22202,Sardegna,Group Call,None
+703,22203,Umbria,Group Call,None
+704,22206,IT Onda Telematica,Group Call,None
+705,22208,Italy Centro,Group Call,None
+706,22209,IT Radio Group,Group Call,None
+707,22211,Liguria,Group Call,None
+708,22212,Piemonte,Group Call,None
+709,22213,Valle d’Aosta,Group Call,None
+710,22215,Rete D2ALP,Group Call,None
+711,22221,Lombardia,Group Call,None
+712,22222,Brescia Network,Group Call,None
+713,22231,Friuli Venezia Giulia,Group Call,None
+714,22232,Trentino Alto Adige,Group Call,None
+715,22233,Veneto,Group Call,None
+716,22241,Emilia Romagna,Group Call,None
+717,22251,Toscana,Group Call,None
+718,22261,Abruzzo,Group Call,None
+719,22262,Marche,Group Call,None
+720,22266,IT Abruzzo Radio,Group Call,None
+721,22269,IT Francavilla,Group Call,None
+722,22271,Puglia,Group Call,None
+723,22281,Basilicata,Group Call,None
+724,22282,Calabria,Group Call,None
+725,22283,Campania,Group Call,None
+726,22284,Molise,Group Call,None
+727,22287,IT C.I.S.A.R.,Group Call,None
+728,22288,IT A.R.I.,Group Call,None
+729,22289,IT E.R.A.,Group Call,None
+730,22290,IT A.R.F.I.,Group Call,None
+731,22291,Sicilia,Group Call,None
+732,22298,Italy-Nord,Group Call,None
+733,22601,Diaspora YO,Group Call,None
+734,22602,LoRa YO,Group Call,None
+735,22603,PensioNET,Group Call,None
+736,22610,Zello YO,Group Call,None
+737,22626,BM-HTR,Group Call,None
+738,22677,CW YO,Group Call,None
+739,22691,YO Start,Group Call,None
+740,22801,UA 1,Group Call,None
+741,22802,UA 2,Group Call,None
+742,22803,UA 3,Group Call,None
+743,22804,UA 4,Group Call,None
+744,22810,HB9-BM-WIRESX,Group Call,None
+745,22811,Vaud,Group Call,None
+746,22812,Genève,Group Call,None
+747,22813,Alpes Vaudoises,Group Call,None
+748,22814,Alpes Valaisannes,Group Call,None
+749,22815,Neuchâtel,Group Call,None
+750,22817,Fribourg,Group Call,None
+751,22821,HB9FG Multi,Group Call,None
+752,22822,XLX229D,Group Call,None
+753,22823,XLX229G,Group Call,None
+754,22825,HB-WIRESX,Group Call,None
+755,22826,HB9T-47052,Group Call,None
+756,22827,UNTERSEE/RHEIN,Group Call,None
+757,22829,HB9TF-ROOM,Group Call,None
+758,22860,Swiss-Italiana,Group Call,None
+759,22877,Poschiavo,Group Call,None
+760,23200,TAC 1 Austria,Group Call,None
+761,23207,Suedtirol,Group Call,None
+762,23229,Vorarlberg Tech,Group Call,None
+763,23290,BM OE,Group Call,None
+764,23299,TAC 2 Austria,Group Call,None
+765,23440,Special Events,Group Call,None
+766,23441,Special Events 1,Group Call,None
+767,23442,Special Events 2,Group Call,None
+768,23443,Special Events 3,Group Call,None
+769,23477,GB2RS News,Group Call,None
+770,23486,UK-TMO,Group Call,None
+771,23490,East Anglia,Group Call,None
+772,23500,S.West,Group Call,None
+773,23510,S.East,Group Call,None
+774,23515,Guernsey,Group Call,None
+775,23516,Jersey,Group Call,None
+776,23520,N.West,Group Call,None
+777,23526,Hubnet UK,Group Call,None
+778,23530,Yorkshire,Group Call,None
+779,23531,RAYNET UK,Group Call,None
+780,23540,Ireland Chat,Group Call,None
+781,23550,Scotland Chat,Group Call,None
+782,23557,Scotland East,Group Call,None
+783,23558,Scotland Highland & Islands,Group Call,None
+784,23559,Scotland West,Group Call,None
+785,23560,North East,Group Call,None
+786,23562,M62 Corridor,Group Call,None
+787,23570,Wales Chat,Group Call,None
+788,23575,SALOP Cluster,Group Call,None
+789,23580,West Midland,Group Call,None
+790,23590,East Midlands,Group Call,None
+791,23812,Test,Group Call,None
+792,23888,OZ0FT Link,Group Call,None
+793,24020,Young Ladies SM,Group Call,None
+794,24080,SM XIL,Group Call,None
+795,24090,SM0 Emergency,Group Call,None
+796,24091,SM1 Emergency,Group Call,None
+797,24092,SM2 Emergency,Group Call,None
+798,24093,SM3 Emergency,Group Call,None
+799,24094,SM4 Emergency,Group Call,None
+800,24095,SM5 Emergency,Group Call,None
+801,24096,SM6 Emergency,Group Call,None
+802,24097,SM7 Emergency,Group Call,None
+803,24098,Robust Packet,Group Call,None
+804,24201,Chatrom 1,Group Call,None
+805,24202,Chatrom 2,Group Call,None
+806,24203,Chatrom 3,Group Call,None
+807,24204,Chatrom 4,Group Call,None
+808,24400,AX OH0 QSY,Group Call,None
+809,24409,AX OH0 SAR/FRT,Group Call,None
+810,24410,FI OH1 QSY,Group Call,None
+811,24420,FI OH2 QSY,Group Call,None
+812,24421,FI OH2 PKS,Group Call,None
+813,24422,FI OH2 L-U,Group Call,None
+814,24423,FI OH2 I-U,Group Call,None
+815,24429,FI HyTalk,Group Call,None
+816,24430,FI OH3 QSY,Group Call,None
+817,24431,FI OH3 Pir,Group Call,None
+818,24432,FI OH3 P-H,Group Call,None
+819,24433,FI OH3 K-H,Group Call,None
+820,24440,FI OH4 QSY,Group Call,None
+821,24450,FI OH5 QSY,Group Call,None
+822,24451,FI OH5 EKa,Group Call,None
+823,24452,FI OH5 Kymi,Group Call,None
+824,24460,FI OH6 QSY,Group Call,None
+825,24461,FI OH6 K-S,Group Call,None
+826,24462,FI OH6 Pjm,Group Call,None
+827,24463,FI OH6 Öbo,Group Call,None
+828,24470,FI OH7 QSY,Group Call,None
+829,24471,FI OH7 PSa,Group Call,None
+830,24472,FI OH7 PKa,Group Call,None
+831,24480,FI OH8 QSY,Group Call,None
+832,24490,FI OH9 QSY,Group Call,None
+833,24600,D-Star Lithuania,Group Call,None
+834,24601,Lithuania MultiMode,Group Call,None
+835,24622,Lithuania HAM Talks,Group Call,None
+836,24706,Latvian MultiMode,Group Call,None
+837,24804,ES4 Narva Region,Group Call,None
+838,24810,Estonia-RUS / ham-dmr.ee,Group Call,None
+839,25011,Russian Tech,Group Call,None
+840,25033,Lampovaya,Group Call,None
+841,25501,Kyiv city,Group Call,None
+842,25502,Vinnyts`ka obl,Group Call,None
+843,25503,Volyns`ka obl,Group Call,None
+844,25504,Dnirpo obl,Group Call,None
+845,25505,Donets`ka obl,Group Call,None
+846,25506,Zhytomyrs`ka obl,Group Call,None
+847,25507,Zakarpats`ka obl,Group Call,None
+848,25508,Zaporiz`ka obl,Group Call,None
+849,25509,Ivano frankivs`ka obl,Group Call,None
+850,25510,Kyivs`ka obl,Group Call,None
+851,25511,OdesaRadioLink,Group Call,None
+852,25512,Kropyvnyts`kyj obl,Group Call,None
+853,25513,Radio Scouts URS,Group Call,None
+854,25514,Lvivs`ka obl,Group Call,None
+855,25515,Mykolaivs`ka obl,Group Call,None
+856,25516,Odes`ka obl,Group Call,None
+857,25517,Poltavs`ka obl,Group Call,None
+858,25518,Rivnens`ka obl,Group Call,None
+859,25519,Sums`ka obl,Group Call,None
+860,25520,Ternopils`ka obl,Group Call,None
+861,25521,Kharkivs`ka obl,Group Call,None
+862,25522,Khersons`ka obl,Group Call,None
+863,25523,Khmel`nyts`ka obl,Group Call,None
+864,25524,Cherkas`ka obl,Group Call,None
+865,25525,Chernigivs`ka obl,Group Call,None
+866,25526,Chernivets`ka obl,Group Call,None
+867,25527,Sevastopol,Group Call,None
+868,25577,UA Azimuth,Group Call,None
+869,25599,Emergency Zakarpattia,Group Call,None
+870,25701,Belarus / Minsk,Group Call,None
+871,25999,MD Tech Group,Group Call,None
+872,26011,Szczecin GRYF,Group Call,None
+873,26013,planawaryjny.com,Group Call,None
+874,26018,PAAROS Club,Group Call,None
+875,26021,Trojmiasto,Group Call,None
+876,26022,Trojmiasto C4FM,Group Call,None
+877,26026,SPEC Pomorskie,Group Call,None
+878,26040,Poland Tech,Group Call,None
+879,26041,Warmia Mazury,Group Call,None
+880,26042,Lomza,Group Call,None
+881,26043,Podlasie,Group Call,None
+882,26045,Podlasie EmComm,Group Call,None
+883,26053,Mazovia,Group Call,None
+884,26055,SP5KAB Club,Group Call,None
+885,26056,SP73VOT Club,Group Call,None
+886,26057,MASR,Group Call,None
+887,26058,SP1PMY Club,Group Call,None
+888,26059,Kurpie,Group Call,None
+889,26071,Lodz,Group Call,None
+890,26073,Busko Zdroj,Group Call,None
+891,26075,Kielce C4FM,Group Call,None
+892,26076,Skarzysko Kamienna,Group Call,None
+893,26078,Kutno,Group Call,None
+894,26079,Sandomierz,Group Call,None
+895,26084,RKSR,Group Call,None
+896,26091,BASR,Group Call,None
+897,26093,KPGK,Group Call,None
+898,26094,Krakow,Group Call,None
+899,26095,Nowy Sacz,Group Call,None
+900,26097,Bytom,Group Call,None
+901,26200,TAC 1,Group Call,None
+902,26201,DL Maritime,Group Call,None
+903,26202,DL Aeronautical,Group Call,None
+904,26207,Sachsen-Anhalt,Group Call,None
+905,26209,Brandenburg,Group Call,None
+906,26211,OV F11 Bad Homburg,Group Call,None
+907,26212,Berlin-City,Group Call,None
+908,26215,ILS Opf. Nord,Group Call,None
+909,26217,Mecklenburg - Vorpommern,Group Call,None
+910,26220,Grossraum Hamburg,Group Call,None
+911,26221,Hamburg-City,Group Call,None
+912,26222,Ostholstein-Nord,Group Call,None
+913,26223,Chaoswelle,Group Call,None
+914,26224,Elbe-Weser,Group Call,None
+915,26225,AFU-Nord,Group Call,None
+916,26226,DMR Netzverbund Nord,Group Call,None
+917,26227,DMR Netzverbund Nord,Group Call,None
+918,26228,Ostholstein-Sued,Group Call,None
+919,26229,Suedholstein,Group Call,None
+920,26230,Region Hannover,Group Call,None
+921,26231,NI Mitte,Group Call,None
+922,26232,Dreiländereck Mitte Deutschland,Group Call,None
+923,26233,TAC 3,Group Call,None
+924,26234,NI-Sued,Group Call,None
+925,26235,NI Suedheide,Group Call,None
+926,26236,NI-Nord,Group Call,None
+927,26237,Nordsee,Group Call,None
+928,26238,G38 - Wegberg,Group Call,None
+929,26239,NI Ost,Group Call,None
+930,26241,Rheinland,Group Call,None
+931,26242,Muensterland,Group Call,None
+932,26243,Ruhrgebiet,Group Call,None
+933,26244,Separee D/ME,Group Call,None
+934,26245,Rheinland-Sued,Group Call,None
+935,26246,Niederrhein,Group Call,None
+936,26247,DG Velbert,Group Call,None
+937,26248,N16 Rheine,Group Call,None
+938,26249,IGFS IG Funk Siebengebirge,Group Call,None
+939,26250,Saarland,Group Call,None
+940,26251,Pfalz,Group Call,None
+941,26253,Westpfalz,Group Call,None
+942,26254,Westerwald,Group Call,None
+943,26255,Kaiserslautern,Group Call,None
+944,26256,Eifel-Hunsrueck,Group Call,None
+945,26257,Siegerland,Group Call,None
+946,26259,Trier-Saarburg,Group Call,None
+947,26260,Mittelhessen,Group Call,None
+948,26261,Nordhessen,Group Call,None
+949,26262,Rhein-Main-Neckar,Group Call,None
+950,26263,Bergstrasse,Group Call,None
+951,26264,Odenwald,Group Call,None
+952,26265,Taunus,Group Call,None
+953,26266,TAC 4,Group Call,None
+954,26267,TETRA Nordhessen,Group Call,None
+955,26268,TETRA-TAC,Group Call,None
+956,26269,Hessen-RLP multimode,Group Call,None
+957,26270,Stuttgart,Group Call,None
+958,26271,Baden,Group Call,None
+959,26272,Neckar-Odenwald,Group Call,None
+960,26273,BW-Ostalb,Group Call,None
+961,26274,BW-Böblingen,Group Call,None
+962,26275,Schwarzwald-Nord,Group Call,None
+963,26276,Neckar-Alb,Group Call,None
+964,26277,Schwarzwald,Group Call,None
+965,26278,BW Herrenberg,Group Call,None
+966,26279,BW-Mittlerer-Neckar,Group Call,None
+967,26280,Niederbayern,Group Call,None
+968,26282,Schwaben,Group Call,None
+969,26283,Region München,Group Call,None
+970,26284,Region Franken,Group Call,None
+971,26285,Oberbayern,Group Call,None
+972,26286,Coburg-Rennsteig,Group Call,None
+973,26287,Allgäu-Bodensee,Group Call,None
+974,26288,Region Bayern Oberland,Group Call,None
+975,26289,Oberpfalz,Group Call,None
+976,26290,Frankenwelle,Group Call,None
+977,26291,Ebersberg Sued,Group Call,None
+978,26295,Ostthueringen,Group Call,None
+979,26296,Weimar,Group Call,None
+980,26297,Dresden,Group Call,None
+981,26298,Thüringen,Group Call,None
+982,26299,TAC 2,Group Call,None
+983,26301,Sachsen-Erzgebirge,Group Call,None
+984,26302,Leipzig,Group Call,None
+985,26313,Bergisch Land,Group Call,None
+986,26314,Brandenburg Sued,Group Call,None
+987,26322,OV D22 Soziale Medien,Group Call,None
+988,26331,NI Mitte,Group Call,None
+989,26333,funkforum.com,Group Call,None
+990,26334,Funknetz-Celle,Group Call,None
+991,26338,afu38,Group Call,None
+992,26339,Magdeburg,Group Call,None
+993,26340,Hilden,Group Call,None
+994,26345,Paderborn,Group Call,None
+995,26346,Ostwestfalen-Lippe,Group Call,None
+996,26347,IGA Rhein-Erft,Group Call,None
+997,26348,Westmuensterland,Group Call,None
+998,26349,Hochsauerland,Group Call,None
+999,26355,Agfaa,Group Call,None
+1000,26362,P62 Virt. Württemberg,Group Call,None
+1001,26363,Fernmeldezug SAL,Group Call,None
+1002,26370,Ulm / Donau,Group Call,None
+1003,26371,Schwarzwald-Baar-Heuberg,Group Call,None
+1004,26374,ARIG-MN,Group Call,None
+1005,26375,Bodensee-Oberschwaben,Group Call,None
+1006,26377,Ortenau,Group Call,None
+1007,26379,Hochrhein,Group Call,None
+1008,26384,Schrobenhausen,Group Call,None
+1009,26385,Jura,Group Call,None
+1010,26386,Suedostbayern,Group Call,None
+1011,26387,Cham,Group Call,None
+1012,26388,Region Bayern Chiemgau,Group Call,None
+1013,26389,Neumarkt,Group Call,None
+1014,26391,Metropolregion Nuernberg,Group Call,None
+1015,26417,DARC OV Q17,Group Call,None
+1016,26421,C4FM DL-Hamburg,Group Call,None
+1017,26429,DL-Nordwest,Group Call,None
+1018,26439,Eder-Lahn,Group Call,None
+1019,26444,Inselfreunde,Group Call,None
+1020,26446,Multibridge OWL,Group Call,None
+1021,26447,OWL-Talk,Group Call,None
+1022,26486,draussenfunker.de,Group Call,None
+1023,26538,Nordharz,Group Call,None
+1024,26577,Germany DX,Group Call,None
+1025,26585,TETRA Oberbayern,Group Call,None
+1026,26591,HyTalk chat,Group Call,None
+1027,26599,BFG Siemens,Group Call,None
+1028,26810,PT Bridge NXDN PT,Group Call,None
+1029,26820,VoxDMR,Group Call,None
+1030,26861,CU1-Sta.Maria Isl.,Group Call,None
+1031,26862,CU2-S.Miguel Isl.,Group Call,None
+1032,26863,CU3-Terceira Isl.,Group Call,None
+1033,26864,CU4-Graciosa Isl.,Group Call,None
+1034,26865,CU5-S.Jorge Isl.,Group Call,None
+1035,26866,CU6-Pico Isl.,Group Call,None
+1036,26867,CU7-Faial Isl.,Group Call,None
+1037,26868,CU8-Flores Isl.,Group Call,None
+1038,26869,CU9-Corvo Isl.,Group Call,None
+1039,26891,Tetra PT,Group Call,None
+1040,27051,LX ADRAD Test,Group Call,None
+1041,27062,XLX270 B,Group Call,None
+1042,27070,LX LARU On-Demand,Group Call,None
+1043,27071,LX LARU North,Group Call,None
+1044,27072,LX LARU Center,Group Call,None
+1045,27073,LX LARU South,Group Call,None
+1046,27077,LX LARU TS2,Group Call,None
+1047,27079,LX LARU EMCOMM,Group Call,None
+1048,27230,AREN logistics,Group Call,None
+1049,27240,SIRN Gateway,Group Call,None
+1050,27247,XLX 925 D,Group Call,None
+1051,27248,XLX 925 C,Group Call,None
+1052,27250,Connacht,Group Call,None
+1053,27251,Leinster,Group Call,None
+1054,27252,Munster,Group Call,None
+1055,27253,Ulster,Group Call,None
+1056,27254,Southern Ireland Repeater Group,Group Call,None
+1057,27255,Galway Digital Radio Group,Group Call,None
+1058,27273,EMF Camp Hub,Group Call,None
+1059,27291,AREN Tactical 1,Group Call,None
+1060,28091,Youth 1,Group Call,None
+1061,28092,Youth 2,Group Call,None
+1062,28096,XLX146,Group Call,None
+1063,28097,WiresX Cyprus,Group Call,None
+1064,28430,LZ0PLD-R,Group Call,None
+1065,28600,Multimode Türkiye,Group Call,None
+1066,28601,Türkiye Adana,Group Call,None
+1067,28606,Türkiye Ankara,Group Call,None
+1068,28607,Türkiye Antalya,Group Call,None
+1069,28609,Türkiye Aydin,Group Call,None
+1070,28614,Türkiye Bolu,Group Call,None
+1071,28616,Türkiye Bursa,Group Call,None
+1072,28617,Türkiye Canakkale,Group Call,None
+1073,28620,Türkiye Denizli,Group Call,None
+1074,28625,Erzurum,Group Call,None
+1075,28627,Türkiye Gaziantep,Group Call,None
+1076,28633,Türkiye Mersin,Group Call,None
+1077,28634,Türkiye Istanbul,Group Call,None
+1078,28635,Türkiye Izmir,Group Call,None
+1079,28641,Türkiye Kocaeli,Group Call,None
+1080,28645,Türkiye Manisa,Group Call,None
+1081,28646,Türkiye K.Maras,Group Call,None
+1082,28677,Türkiye Yalova,Group Call,None
+1083,28695,ANKA Arama Kurtarma,Group Call,None
+1084,28696,HAK Search and Rescue,Group Call,None
+1085,29410,Bitola,Group Call,None
+1086,29411,Gevgelija,Group Call,None
+1087,29412,Kocani,Group Call,None
+1088,29413,Veles,Group Call,None
+1089,29414,Stip,Group Call,None
+1090,29415,Kavadarci,Group Call,None
+1091,29416,Debar,Group Call,None
+1092,29417,Resen,Group Call,None
+1093,29418,Negotino,Group Call,None
+1094,29419,Krusevo,Group Call,None
+1095,29420,Radovis,Group Call,None
+1096,29421,Berovo,Group Call,None
+1097,29422,Delcevo,Group Call,None
+1098,29423,Vinica,Group Call,None
+1099,29424,Kriva Palanka,Group Call,None
+1100,29425,Demir Hisar,Group Call,None
+1101,29444,RASM,Group Call,None
+1102,29495,Mavrovo National Park,Group Call,None
+1103,29496,Sport Weapons Hunting,Group Call,None
+1104,29497,Traffic NAV Borders,Group Call,None
+1105,29498,Multilanguage,Group Call,None
+1106,29499,TechZone,Group Call,None
+1107,30205,Atlantic Canada,Group Call,None
+1108,30206,Atlantic / CANWARN,Group Call,None
+1109,30207,Atlantic / NE,Group Call,None
+1110,30208,Atlantic / WPB,Group Call,None
+1111,30217,The Canada Hub,Group Call,None
+1112,30227,Technique / Tech Talk,Group Call,None
+1113,30230,Southern Ontario Area,Group Call,None
+1114,30234,FlexRadio SIG,Group Call,None
+1115,30235,SWARC,Group Call,None
+1116,30252,SASKWARN,Group Call,None
+1117,30253,SaDARA,Group Call,None
+1118,30271,Canada BC 1,Group Call,None
+1119,30272,Canada BC 2,Group Call,None
+1120,30273,BC Vancouver Island,Group Call,None
+1121,30274,BC-4 North BC,Group Call,None
+1122,31000,USA EmComm,Group Call,None
+1123,31001,Net Talkgroup 1,Group Call,None
+1124,31002,Net Talkgroup 2,Group Call,None
+1125,31011,Gulf Coast DMR,Group Call,None
+1126,31013,ALERT-K4NWS,Group Call,None
+1127,31014,HSV,Group Call,None
+1128,31015,Central Alabama,Group Call,None
+1129,31016,NW Alabama,Group Call,None
+1130,31017,Alabama East,Group Call,None
+1131,31019,Alabama TAC,Group Call,None
+1132,31020,Alaska TAC,Group Call,None
+1133,31021,AK Contesting,Group Call,None
+1134,31022,Alaska Skywarn,Group Call,None
+1135,31040,AZ EmComm,Group Call,None
+1136,31041,Arizona TAC,Group Call,None
+1137,31050,Arkansas Tac,Group Call,None
+1138,31051,ARWX,Group Call,None
+1139,31052,Arkansas ARES,Group Call,None
+1140,31055,NC Arkansas,Group Call,None
+1141,31058,NW Arkansas,Group Call,None
+1142,31060,PVARC,Group Call,None
+1143,31061,Cal 1,Group Call,None
+1144,31062,Mountain West,Group Call,None
+1145,31063,Mtn West 1,Group Call,None
+1146,31064,Santa Clara County,Group Call,None
+1147,31066,SoCal,Group Call,None
+1148,31067,SoCal 1,Group Call,None
+1149,31068,NorCal,Group Call,None
+1150,31069,NorCal 1,Group Call,None
+1151,31070,VCDRC,Group Call,None
+1152,31072,California TAC,Group Call,None
+1153,31073,SBARC,Group Call,None
+1154,31075,BayNet,Group Call,None
+1155,31076,CDM,Group Call,None
+1156,31077,PAPA Chat,Group Call,None
+1157,31078,PAPA Bridge,Group Call,None
+1158,31079,Alert Radio,Group Call,None
+1159,31080,Colorado TAC,Group Call,None
+1160,31082,Colorado-Link,Group Call,None
+1161,31083,CO Severe WX,Group Call,None
+1162,31084,NOCO Mountain FR,Group Call,None
+1163,31085,SkiCountryARC,Group Call,None
+1164,31086,Western Colorado,Group Call,None
+1165,31088,Colorado HD,Group Call,None
+1166,31089,Hytera USA,Group Call,None
+1167,31090,Connecticut TAC,Group Call,None
+1168,31092,Connecticut Chat,Group Call,None
+1169,31093,PVRA,Group Call,None
+1170,31094,CDRA,Group Call,None
+1171,31100,Delaware TAC,Group Call,None
+1172,31120,Florida TAC,Group Call,None
+1173,31121,First Coast DMR,Group Call,None
+1174,31122,WC Florida,Group Call,None
+1175,31123,Treasure Coast,Group Call,None
+1176,31124,South-East-Florida,Group Call,None
+1177,31125,DEARS,Group Call,None
+1178,31127,FL State ARES,Group Call,None
+1179,31128,NE FL ARES,Group Call,None
+1180,31129,Orlando / Hamcation,Group Call,None
+1181,31130,Georgia ARES,Group Call,None
+1182,31131,Atlanta Metro,Group Call,None
+1183,31132,South Georgia,Group Call,None
+1184,31133,SETN NWGA,Group Call,None
+1185,31134,North Georgia,Group Call,None
+1186,31135,Central GA,Group Call,None
+1187,31136,Southwest GA,Group Call,None
+1188,31137,KingsLand Digital,Group Call,None
+1189,31138,GA TAC,Group Call,None
+1190,31139,Georgia Skywarn,Group Call,None
+1191,31150,Hawaii 2,Group Call,None
+1192,31151,Maui County,Group Call,None
+1193,31152,Honolulu County,Group Call,None
+1194,31153,Hawaii County,Group Call,None
+1195,31154,Kauai County,Group Call,None
+1196,31155,Hawaii TAC,Group Call,None
+1197,31158,HMASN,Group Call,None
+1198,31159,Hawaii DEM,Group Call,None
+1199,31160,ARES Idaho,Group Call,None
+1200,31161,ARES ID N,Group Call,None
+1201,31162,ARES ID CENTRAL,Group Call,None
+1202,31164,ARES ID SE,Group Call,None
+1203,31165,ARES ID SW,Group Call,None
+1204,31166,TC ID ARES,Group Call,None
+1205,31167,Southeastern Idaho,Group Call,None
+1206,31169,Idaho TAC,Group Call,None
+1207,31170,Il TAC,Group Call,None
+1208,31171,Illinois Link,Group Call,None
+1209,31172,CHI-NET,Group Call,None
+1210,31173,N Ill EComm,Group Call,None
+1211,31174,ECntrl Ill WxOps,Group Call,None
+1212,31175,NA Astronomy,Group Call,None
+1213,31176,Chi Metro,Group Call,None
+1214,31177,East Central IL,Group Call,None
+1215,31178,WXCTAC,Group Call,None
+1216,31179,Woodford County IL ARES,Group Call,None
+1217,31180,Indiana TAC,Group Call,None
+1218,31181,Indiana Link,Group Call,None
+1219,31183,Indiana WX Ops,Group Call,None
+1220,31184,Parke-Vermillion CO,Group Call,None
+1221,31188,SIN,Group Call,None
+1222,31189,Crossroads Statewide,Group Call,None
+1223,31190,Iowa TAC,Group Call,None
+1224,31191,IA DSM 1,Group Call,None
+1225,31193,IA NW 3,Group Call,None
+1226,31194,IA SW 4,Group Call,None
+1227,31195,IA SE 5,Group Call,None
+1228,31196,IA CID 6,Group Call,None
+1229,31197,WCARES,Group Call,None
+1230,31198,NWS DVN,Group Call,None
+1231,31199,NWS DMX/SEOC,Group Call,None
+1232,31200,Ks Sw ARES,Group Call,None
+1233,31201,BYRG,Group Call,None
+1234,31202,BYRG Spotting,Group Call,None
+1235,31203,Kansas TAC,Group Call,None
+1236,31204,Central Kansas,Group Call,None
+1237,31206,Cen Ks Skywarn,Group Call,None
+1238,31207,Jackson County Chat,Group Call,None
+1239,31208,WY CO RACES,Group Call,None
+1240,31209,WY CO CERT,Group Call,None
+1241,31211,KY ARES Statewide,Group Call,None
+1242,31212,NE KY WX Spotters,Group Call,None
+1243,31213,East Kentucky,Group Call,None
+1244,31214,Kentucky TAC,Group Call,None
+1245,31220,Louisiana TAC,Group Call,None
+1246,31222,LA AUXCOMM,Group Call,None
+1247,31225,Southeast Louisiana,Group Call,None
+1248,31226,Gulf Coast Link System,Group Call,None
+1249,31229,ArkLaTex,Group Call,None
+1250,31230,Maine TAC,Group Call,None
+1251,31240,RC CGR DST,Group Call,None
+1252,31242,MD TAC,Group Call,None
+1253,31250,Massachusetts TAC,Group Call,None
+1254,31251,Metro Boston,Group Call,None
+1255,31252,Berkshire County,Group Call,None
+1256,31254,XRF054 C,Group Call,None
+1257,31255,HCRA,Group Call,None
+1258,31257,NEARC,Group Call,None
+1259,31260,Michigan WX ARES EmComm,Group Call,None
+1260,31261,Mi5-STATEWIDE1,Group Call,None
+1261,31262,Mi5-STATEWIDE2,Group Call,None
+1262,31263,Mi5-EVENT1,Group Call,None
+1263,31264,Michigan TAC,Group Call,None
+1264,31265,Mi5-EVENT3,Group Call,None
+1265,31266,Michigan Nets,Group Call,None
+1266,31267,West Michigan,Group Call,None
+1267,31268,UP of Michigan,Group Call,None
+1268,31269,WMTG,Group Call,None
+1269,31270,Minnesota TAC,Group Call,None
+1270,31271,CMNDMR,Group Call,None
+1271,31272,Minn Metro,Group Call,None
+1272,31273,Northstar Hub,Group Call,None
+1273,31275,Southern MN,Group Call,None
+1274,31276,Minnesota ARES,Group Call,None
+1275,31280,Mississippi TAC,Group Call,None
+1276,31281,XRF813 A,Group Call,None
+1277,31285,NorthEast MS,Group Call,None
+1278,31290,Missouri ARES,Group Call,None
+1279,31291,SWMO,Group Call,None
+1280,31292,STL Metro,Group Call,None
+1281,31293,Branson Area,Group Call,None
+1282,31294,NW Missouri,Group Call,None
+1283,31295,SE Missouri,Group Call,None
+1284,31296,Central Missouri,Group Call,None
+1285,31297,SW MO SkyWarn,Group Call,None
+1286,31298,KCN ARES,Group Call,None
+1287,31299,Missouri TAC,Group Call,None
+1288,31300,Montana TAC,Group Call,None
+1289,31301,MPRG,Group Call,None
+1290,31302,MPRG 2,Group Call,None
+1291,31304,NW7RG-USA,Group Call,None
+1292,31305,Bitterroot Valley,Group Call,None
+1293,31309,Montana ARES,Group Call,None
+1294,31310,Nebraska EmComm,Group Call,None
+1295,31311,Nebraska_Hub,Group Call,None
+1296,31319,Nebraska TAC,Group Call,None
+1297,31320,NV TAC,Group Call,None
+1298,31321,NV 1,Group Call,None
+1299,31322,NV ARES,Group Call,None
+1300,31323,ENARS,Group Call,None
+1301,31324,NV4,Group Call,None
+1302,31325,HXO,Group Call,None
+1303,31326,Burning Man,Group Call,None
+1304,31327,Las Vegas,Group Call,None
+1305,31328,SNARS (Reno/Tahoe),Group Call,None
+1306,31329,SNARS 2,Group Call,None
+1307,31330,EmComm,Group Call,None
+1308,31331,New Hampshire TAC,Group Call,None
+1309,31332,New Hampshire North,Group Call,None
+1310,31333,New Hampshire South,Group Call,None
+1311,31334,New Hampshire East,Group Call,None
+1312,31335,New Hampshire West,Group Call,None
+1313,31340,CNJHAM,Group Call,None
+1314,31341,South Jersey,Group Call,None
+1315,31342,North Jersey,Group Call,None
+1316,31343,New Jersey TAC,Group Call,None
+1317,31349,N2MO OMARC,Group Call,None
+1318,31350,NM TAC,Group Call,None
+1319,31360,NY-NJ-PA TriState,Group Call,None
+1320,31361,Upstate NY,Group Call,None
+1321,31362,NY-Metro,Group Call,None
+1322,31363,ADK,Group Call,None
+1323,31364,Lower Hudson Valley,Group Call,None
+1324,31365,K2MAK,Group Call,None
+1325,31366,New York TAC,Group Call,None
+1326,31367,Southern Tier NY,Group Call,None
+1327,31368,Mid-Hudson Valley,Group Call,None
+1328,31369,Monroe County,Group Call,None
+1329,31370,NC TAC,Group Call,None
+1330,31371,Gammer Talk,Group Call,None
+1331,31373,Eastern NC,Group Call,None
+1332,31374,Carolina Link,Group Call,None
+1333,31375,The Hornet's Nest,Group Call,None
+1334,31376,WNC TacComm,Group Call,None
+1335,31377,Outer Banks,Group Call,None
+1336,31378,NC Weather,Group Call,None
+1337,31380,North Dakota TAC,Group Call,None
+1338,31390,Ohio TAC,Group Call,None
+1339,31391,NorthEast Ohio,Group Call,None
+1340,31392,Central OH WX,Group Call,None
+1341,31393,SouthEast Ohio,Group Call,None
+1342,31394,SW Ohio,Group Call,None
+1343,31395,ARES,Group Call,None
+1344,31396,Ohio TAC,Group Call,None
+1345,31398,EMCOMM,Group Call,None
+1346,31399,Ohio-Link-YSF,Group Call,None
+1347,31400,OK TAC,Group Call,None
+1348,31401,OK Central,Group Call,None
+1349,31402,OK East,Group Call,None
+1350,31403,YSF Oklahoma Link,Group Call,None
+1351,31404,SE OK EM TAC,Group Call,None
+1352,31408,Oklahoma WX,Group Call,None
+1353,31410,Oregon TAC,Group Call,None
+1354,31411,Central Oregon,Group Call,None
+1355,31412,Western Oregon,Group Call,None
+1356,31419,RepeaterBook,Group Call,None
+1357,31420,PEMA EmComm RACES,Group Call,None
+1358,31421,PA Tac (Inside State Communications),Group Call,None
+1359,31422,Western PA,Group Call,None
+1360,31423,North-Central PA,Group Call,None
+1361,31424,North East PA,Group Call,None
+1362,31425,PA Cross-mode,Group Call,None
+1363,31427,Tri-County,Group Call,None
+1364,31431,New York TAC,Group Call,None
+1365,31441,Rhode Island TAC,Group Call,None
+1366,31444,Rhode Island Digital Link,Group Call,None
+1367,31445,Quahog Repeater Network,Group Call,None
+1368,31450,SC ARES,Group Call,None
+1369,31451,SC TAC,Group Call,None
+1370,31456,Low Country,Group Call,None
+1371,31457,Upstate,Group Call,None
+1372,31458,Midlands,Group Call,None
+1373,31459,Pee Dee SC,Group Call,None
+1374,31460,SD ARES,Group Call,None
+1375,31461,SD TAC,Group Call,None
+1376,31466,SD Digital Hub,Group Call,None
+1377,31471,Memphis Metro,Group Call,None
+1378,31472,TN Skywarn MTEARS,Group Call,None
+1379,31473,Knox-Metro area,Group Call,None
+1380,31474,Fusion-Link,Group Call,None
+1381,31475,Tennessee TAC,Group Call,None
+1382,31476,Tennessee ARES,Group Call,None
+1383,31478,TEMA,Group Call,None
+1384,31480,TX Chat,Group Call,None
+1385,31481,North Texas,Group Call,None
+1386,31482,South Texas,Group Call,None
+1387,31483,West Texas,Group Call,None
+1388,31484,SouthEast Texas,Group Call,None
+1389,31487,TX ARES EmComm,Group Call,None
+1390,31488,Central Texas,Group Call,None
+1391,31489,Texas TAC,Group Call,None
+1392,31491,Northern Utah,Group Call,None
+1393,31492,Davis Utah,Group Call,None
+1394,31493,Northeast Utah,Group Call,None
+1395,31499,Utah TAC,Group Call,None
+1396,31500,Vermont TAC,Group Call,None
+1397,31510,VA TAC,Group Call,None
+1398,31511,Richmond Metro,Group Call,None
+1399,31512,ARES Emcomm,Group Call,None
+1400,31513,Southwest Virginia,Group Call,None
+1401,31514,Shenandoah Valley,Group Call,None
+1402,31515,Tidewater VA,Group Call,None
+1403,31516,VA PENINSULA,Group Call,None
+1404,31530,PNW-West,Group Call,None
+1405,31531,Olympic Peninsula,Group Call,None
+1406,31532,Washington TAC,Group Call,None
+1407,31538,Washington State ARES,Group Call,None
+1408,31539,Washington State ARES TAC,Group Call,None
+1409,31540,West Virginia TAC,Group Call,None
+1410,31541,West Virginia ARES,Group Call,None
+1411,31550,Wisconsin TAC,Group Call,None
+1412,31551,WI--Fusion,Group Call,None
+1413,31556,WI Ares/Emcomm,Group Call,None
+1414,31560,SE Wyoming chat,Group Call,None
+1415,31561,Wyoming Tac,Group Call,None
+1416,31563,Wyoming Severe WX,Group Call,None
+1417,31564,SW Wyoming,Group Call,None
+1418,31565,NW Wyoming,Group Call,None
+1419,31566,NE Wyoming,Group Call,None
+1420,31567,Central Wyoming,Group Call,None
+1421,31600,USA - Area 0,Group Call,None
+1422,31601,USA - Area 1,Group Call,None
+1423,31602,USA - Area 2,Group Call,None
+1424,31603,USA - Area 3,Group Call,None
+1425,31604,USA - Area 4,Group Call,None
+1426,31605,USA - Area 5,Group Call,None
+1427,31606,USA - Area 6,Group Call,None
+1428,31607,USA - Area 7,Group Call,None
+1429,31608,USA - Area 8,Group Call,None
+1430,31609,USA - Area 9,Group Call,None
+1431,31620,Kings of Digital,Group Call,None
+1432,31621,HRCC,Group Call,None
+1433,31622,South East FL,Group Call,None
+1434,31623,Public Safety Chat,Group Call,None
+1435,31629,SwiNe,Group Call,None
+1436,31652,RVing Hams,Group Call,None
+1437,31654,4SQRP,Group Call,None
+1438,31655,Venture Overland,Group Call,None
+1439,31660,Ocean County NJ,Group Call,None
+1440,31661,OMIK,Group Call,None
+1441,31662,LIMARC,Group Call,None
+1442,31663,Truck-N-Travel,Group Call,None
+1443,31665,DMR Campfire-No LINKS No Crossmode,Group Call,None
+1444,31666,DMR of Anarchy,Group Call,None
+1445,31667,Old Friends,Group Call,None
+1446,31670,Florida Gulf Coast,Group Call,None
+1447,31672,PI-Star Chat,Group Call,None
+1448,31673,R5AUXCOMM,Group Call,None
+1449,31675,REF020A Bridge,Group Call,None
+1450,31676,Allstar 46031/Wires-X,Group Call,None
+1451,31677,OEI Repeater Group,Group Call,None
+1452,31678,Catawba Valley DMR,Group Call,None
+1453,31686,Metropolitan Amateur Repeater System,Group Call,None
+1454,31689,FDMRCCU,Group Call,None
+1455,31697,Russian Americans,Group Call,None
+1456,31699,Greek Americans,Group Call,None
+1457,31771,PNWR,Group Call,None
+1458,31801,The Gathering Spot,Group Call,None
+1459,31821,Jefferson State,Group Call,None
+1460,31900,900 Mhz Repeaters,Group Call,None
+1461,33010,Distrito Ponce,Group Call,None
+1462,33011,Distrito San Juan,Group Call,None
+1463,33016,Alpha & Omega Tech Group,Group Call,None
+1464,33017,PRnet,Group Call,None
+1465,33020,Western PR English,Group Call,None
+1466,33033,KP3AV Systems,Group Call,None
+1467,33057,Puerto Rico D-ZONE,Group Call,None
+1468,33450,FMRE,Group Call,None
+1469,33451,ARARM,Group Call,None
+1470,33452,RADIOAFICIONADOS XE,Group Call,None
+1471,37022,RDNet,Group Call,None
+1472,37040,DMR DOMINICAN REPUBLIC,Group Call,None
+1473,37218,Haiti Urgences EmComm,Group Call,None
+1474,40402,Himachal Pradesh,Group Call,None
+1475,40403,Punjab,Group Call,None
+1476,40405,Uttarakhand,Group Call,None
+1477,40406,Haryana,Group Call,None
+1478,40407,Kerala,Group Call,None
+1479,40408,Rajasthan,Group Call,None
+1480,40409,Uttar Pradesh,Group Call,None
+1481,40410,Bihar,Group Call,None
+1482,40416,Tripura,Group Call,None
+1483,40418,Assam,Group Call,None
+1484,40419,West Bengal,Group Call,None
+1485,40420,Jharkhand,Group Call,None
+1486,40421,Odisha,Group Call,None
+1487,40422,Chhattisgarh,Group Call,None
+1488,40423,Madhya Pradesh,Group Call,None
+1489,40424,Gujarat,Group Call,None
+1490,40427,Maharashtra,Group Call,None
+1491,40429,Karnataka,Group Call,None
+1492,40430,New Delhi,Group Call,None
+1493,40432,Kerala,Group Call,None
+1494,40433,Tamil Nadu,Group Call,None
+1495,40436,Telangana,Group Call,None
+1496,40437,Andhra Pradesh,Group Call,None
+1497,40438,Gujarat,Group Call,None
+1498,40459,Uttar Pradesh,Group Call,None
+1499,40480,Bangalore,Group Call,None
+1500,42201,Muscat,Group Call,None
+1501,44155,shounanYSF,Group Call,None
+1502,45401,HK Chat 1,Group Call,None
+1503,46001,National Multi mode,Group Call,None
+1504,46002,China Section #2,Group Call,None
+1505,46004,China Section #4,Group Call,None
+1506,46005,China Section #5,Group Call,None
+1507,46007,China Section #7,Group Call,None
+1508,46010,Beijing,Group Call,None
+1509,46020,Guangdong,Group Call,None
+1510,46021,Shanghai,Group Call,None
+1511,46022,Tianjin,Group Call,None
+1512,46023,Chongqing,Group Call,None
+1513,46024,Liaoning,Group Call,None
+1514,46025,Jiangsu,Group Call,None
+1515,46027,Hubei,Group Call,None
+1516,46028,Sichuan,Group Call,None
+1517,46029,Shaanxi,Group Call,None
+1518,46031,Hebei,Group Call,None
+1519,46035,Shanxi,Group Call,None
+1520,46037,Henan,Group Call,None
+1521,46043,Jilin,Group Call,None
+1522,46045,Heilongjiang,Group Call,None
+1523,46047,Inner Mongolia,Group Call,None
+1524,46053,Shandong,Group Call,None
+1525,46055,Anhui,Group Call,None
+1526,46057,Zhejiang,Group Call,None
+1527,46059,Fujian,Group Call,None
+1528,46073,Hunan,Group Call,None
+1529,46077,Guangxi,Group Call,None
+1530,46079,Jiangxi,Group Call,None
+1531,46081,Hong Kong,Group Call,None
+1532,46082,Macao,Group Call,None
+1533,46083,Taiwan,Group Call,None
+1534,46085,Guizhou,Group Call,None
+1535,46087,Yunnan,Group Call,None
+1536,46089,Hainan & Tibet,Group Call,None
+1537,46093,Gansu,Group Call,None
+1538,46095,Ningxia,Group Call,None
+1539,46097,Qinghai,Group Call,None
+1540,46099,Xinjiang,Group Call,None
+1541,46600,Taiwan 全,Group Call,None
+1542,46606,388 Radio Club,Group Call,None
+1543,46609,HAMTalk Club,Group Call,None
+1544,46610,Taiwan CTARL,Group Call,None
+1545,46621,TMMARC,Group Call,None
+1546,46666,Ctr TW HRESN,Group Call,None
+1547,50210,MY Wires-X YSF Bridge,Group Call,None
+1548,50288,Malaysia Canton Channel,Group Call,None
+1549,50297,JOTA Malaysia,Group Call,None
+1550,50298,JOTA Malaysia,Group Call,None
+1551,50521,IARS Chat,Group Call,None
+1552,50525,P25 50525 Bridge,Group Call,None
+1553,50526,CCARC,Group Call,None
+1554,50531,VK3 Chat 1,Group Call,None
+1555,50533,S.P.A.R.C,Group Call,None
+1556,50539,NEX-GEN,Group Call,None
+1557,50566,WICEN,Group Call,None
+1558,50590,VK2HK-2-ROOM Wires-X,Group Call,None
+1559,50591,VK2GP-ND wires-x,Group Call,None
+1560,50592,VK3KAY-ROOM wires-x,Group Call,None
+1561,50594,VK2RFG-ROOM,Group Call,None
+1562,50595,JOTA VK2,Group Call,None
+1563,50596,JOTA VK1,Group Call,None
+1564,50597,JOTA Calling,Group Call,None
+1565,50598,JOTA TAC,Group Call,None
+1566,51010,Sumatra,Group Call,None
+1567,51011,Palembang,Group Call,None
+1568,51020,Java,Group Call,None
+1569,51021,Jakarta,Group Call,None
+1570,51022,Surabaya,Group Call,None
+1571,51030,Kalimantan,Group Call,None
+1572,51040,Nusa Tenggara,Group Call,None
+1573,51050,Sulawesi,Group Call,None
+1574,51051,Makassar,Group Call,None
+1575,51060,Maluku Islands,Group Call,None
+1576,51070,Papua,Group Call,None
+1577,51502,DX1ACE Club,Group Call,None
+1578,51518,DX1ARM Club,Group Call,None
+1579,51525,SCAN I,Group Call,None
+1580,51533,ARES PH,Group Call,None
+1581,51546,SCAN I,Group Call,None
+1582,51569,BADMG,Group Call,None
+1583,52001,NBTC (HS0AB),Group Call,None
+1584,52002,RAST (HS0AC),Group Call,None
+1585,52008,DTDXA,Group Call,None
+1586,52009,Thailand Emergency,Group Call,None
+1587,53020,XLX626A,Group Call,None
+1588,53021,IFROAR,Group Call,None
+1589,53029,XLX299X,Group Call,None
+1590,53050,XLX751,Group Call,None
+1591,53060,Taupo ARC NZART,Group Call,None
+1592,53099,XLX750,Group Call,None
+1593,65561,Pretoria Repeater Network Link,Group Call,None
+1594,70403,Guatemala Evento Especial,Group Call,None
+1595,70404,Guatemala Area 4,Group Call,None
+1596,70405,Guatemala Area 5,Group Call,None
+1597,70406,Guatemala Area 6,Group Call,None
+1598,70407,Guatemala Area 7,Group Call,None
+1599,70408,Guatemala Area 8,Group Call,None
+1600,70409,Guatemala Area 9,Group Call,None
+1601,71200,CRLinkHub,Group Call,None
+1602,72201,DMR Buenos Aires,Group Call,None
+1603,72205,AR Cordoba,Group Call,None
+1604,72233,Avellaneda Radio Club,Group Call,None
+1605,72234,Digitales La Plata,Group Call,None
+1606,73050,Boletines de Radio Clubes,Group Call,None
+1607,73073,Chile Ámbito Nacional (Multi-protocolo).,Group Call,None
+1608,73090,CE3SER Coordinación,Group Call,None
+1609,73091,EMCOMM InterOp,Group Call,None
+1610,73092,EMCOMM DC RAE,Group Call,None
+1611,73093,EMCOMM DC Sedes,Group Call,None
+1612,73094,EMCOMM DC Nacional,Group Call,None
+1613,73098,Chile-D-Star XRF046-A,Group Call,None
+1614,73099,YSF TG 730911,Group Call,None
+1615,73203,Colombia Digi-Link,Group Call,None
+1616,73209,CAFÉ DIGITAL COLOMBIA,Group Call,None
+1617,73257,Colombia-Links,Group Call,None
+1618,73452,YVRNE,Group Call,None
+1619,74801,Montevideo,Group Call,None
+1620,74803,Artigas,Group Call,None
+1621,74804,Canelones,Group Call,None
+1622,74805,Cerro Largo,Group Call,None
+1623,74806,Colonia,Group Call,None
+1624,74807,Durazno,Group Call,None
+1625,74808,Flores,Group Call,None
+1626,74809,Florida,Group Call,None
+1627,74810,Lavalleja,Group Call,None
+1628,74811,Maldonado,Group Call,None
+1629,74812,Paysandú,Group Call,None
+1630,74813,R Negro,Group Call,None
+1631,74814,Rivera,Group Call,None
+1632,74815,Rocha,Group Call,None
+1633,74816,Salto,Group Call,None
+1634,74817,San José,Group Call,None
+1635,74818,Soriano,Group Call,None
+1636,74819,Tacuaremb',Group Call,None
+1637,74820,Treinta y Tres,Group Call,None
+1638,74830,CX TAC 1,Group Call,None
+1639,74840,CX TAC 2,Group Call,None
+1640,90710,JOTA DACH,Group Call,None
+1641,91665,RNLMC,Group Call,None
+1642,93224,9-DACH,Group Call,None
+1643,95150,Global NorCal 5150,Group Call,None
+1644,97887,9-RTVS,Group Call,None
+1645,97911,Red Américas EMCOM,Group Call,None
+1646,98003,Reddit,Group Call,None
+1647,98006,AMSAT,Group Call,None
+1648,98008,Military Veterans,Group Call,None
+1649,98012,LBGTQ+,Group Call,None
+1650,98080,Manna/Chowhound,Group Call,None
+1651,98638,WVNET,Group Call,None
+1652,204907,JOTA NL CQ,Group Call,None
+1653,204911,EmComm NL,Group Call,None
+1654,208647,Reunion Island,Group Call,None
+1655,208963,RPT Capelle L.G. JO11ea,Group Call,None
+1656,214012,Galicia,Group Call,None
+1657,214112,Emergencias,Group Call,None
+1658,226112,EMCOMM 112 YO,Group Call,None
+1659,235907,JOTA UK,Group Call,None
+1660,240240,DCS010B,Group Call,None
+1661,240907,JOTA SE,Group Call,None
+1662,250011,Russia / Komi,Group Call,None
+1663,250013,Russia / Saransk,Group Call,None
+1664,250014,Russia / Khabarovsk,Group Call,None
+1665,250015,Russia / Truck Driver RUS,Group Call,None
+1666,250016,Russia / Nizhnekamsk,Group Call,None
+1667,250021,Russia / Cheboksary,Group Call,None
+1668,250024,Russia / Krasnoyarsk Region,Group Call,None
+1669,250029,Russia / Arkhangelsk Region,Group Call,None
+1670,250030,Russia / Astrakhan',Group Call,None
+1671,250032,Russia / Bryansk,Group Call,None
+1672,250033,Russia / Vladimir,Group Call,None
+1673,250037,Russia / Chaykovsky (Perm region),Group Call,None
+1674,250039,Russia / Kaliningrad region,Group Call,None
+1675,250040,Russia / Kaluga,Group Call,None
+1676,250042,Russia / Seversk,Group Call,None
+1677,250043,Russia / Kirov,Group Call,None
+1678,250048,Russia / Lipetsk,Group Call,None
+1679,250051,Russia / Murmansk Region,Group Call,None
+1680,250052,Russia / Nizhniy Novgorod,Group Call,None
+1681,250056,Russia / Orenburg,Group Call,None
+1682,250067,Russia / Smolenskaya oblast,Group Call,None
+1683,250069,Russia / Tverskaya oblast,Group Call,None
+1684,250070,Russia / Tomsk,Group Call,None
+1685,250071,Russia / Tula,Group Call,None
+1686,250073,Russia / Ulyanovsk,Group Call,None
+1687,250078,Russia / 4POC,Group Call,None
+1688,250084,Russia / Norilsk,Group Call,None
+1689,250096,Russia / Ekaterinburg,Group Call,None
+1690,250100,Russia / Satellite Talks,Group Call,None
+1691,250111,Russia / SmokingRoom,Group Call,None
+1692,250112,Radio Amateur Rescue Service,Group Call,None
+1693,250116,Russia / Kazan,Group Call,None
+1694,250125,Russia / Ussuriisk,Group Call,None
+1695,250142,Russia / Kuzbass,Group Call,None
+1696,250159,Russia / Perm,Group Call,None
+1697,250163,Russia / Samara,Group Call,None
+1698,250164,Russia / Saratov Region,Group Call,None
+1699,250212,Russia / Joshkar-Ola (Mari El),Group Call,None
+1700,250233,Russia / Moscow Bus 233,Group Call,None
+1701,250246,Russia / Ramenskoe,Group Call,None
+1702,250250,Motorola users RF,Group Call,None
+1703,250351,Russia / Chelyabinsk,Group Call,None
+1704,250500,Russia / Rostov-on-Don,Group Call,None
+1705,250505,Russia / Chekhov,Group Call,None
+1706,250600,Russia / Ivanovo,Group Call,None
+1707,250601,Russia / Tarko-Sale / RT9K,Group Call,None
+1708,250602,Russia / Tarko-Sale / RT9K / Emergency,Group Call,None
+1709,250603,Russia / Moscow / UA3AAT,Group Call,None
+1710,250604,Russia / Moscow / ICS,Group Call,None
+1711,250605,Russia / Radioclub Ekat,Group Call,None
+1712,250606,Russia / Chekhov,Group Call,None
+1713,250607,Russia / Verkhnaya Pyshma,Group Call,None
+1714,250608,Russia / Sochi,Group Call,None
+1715,250609,Russia / Syktyvkar,Group Call,None
+1716,250610,Russia / Vladivostok,Group Call,None
+1717,250611,Russia / Moscow / RD3ANL,Group Call,None
+1718,250612,Russia / Omsk,Group Call,None
+1719,250613,Russia / Dorokhovo,Group Call,None
+1720,250614,Russia / Domodedovo,Group Call,None
+1721,250615,Russia / Podolsk,Group Call,None
+1722,250616,Russia / Rostov Region,Group Call,None
+1723,250617,Russia / Caucasus,Group Call,None
+1724,250618,Russia / Moscow / Tushino,Group Call,None
+1725,250619,Russia / Volgodonsk,Group Call,None
+1726,250620,Russia / Moscow / R2AJV,Group Call,None
+1727,250621,Russia / Moscow,Group Call,None
+1728,250622,Russia / Krasnoyarsk (1),Group Call,None
+1729,250623,Russia / Selyatino,Group Call,None
+1730,250624,Russia / Mozhaysk,Group Call,None
+1731,250625,Russia / Krasnogorsk,Group Call,None
+1732,250626,Russia / Narofominsk,Group Call,None
+1733,250627,Russia / Krasnodar,Group Call,None
+1734,250628,Russia / Egorievsk,Group Call,None
+1735,250629,Russia / Orel,Group Call,None
+1736,250630,Russia / Sergiev Posad,Group Call,None
+1737,250631,Russia / Uglich,Group Call,None
+1738,250632,Russia / Syberia and Far East,Group Call,None
+1739,250633,Russia / Ufa,Group Call,None
+1740,250634,Russia / Kurganinsk,Group Call,None
+1741,250635,Russia / Irkutsk Chita,Group Call,None
+1742,250636,Russia / Sarov,Group Call,None
+1743,250637,Russia / Tver,Group Call,None
+1744,250638,Russia / Crimea,Group Call,None
+1745,250639,Russia / Primorye,Group Call,None
+1746,250640,Russia / Maikop,Group Call,None
+1747,250641,RuDiVo (Russia),Group Call,None
+1748,250642,Russia / Snezhinsk,Group Call,None
+1749,250643,Russia / Yaroslavl Region,Group Call,None
+1750,250644,Russia / Novosibirsk,Group Call,None
+1751,250645,Russia / Mytischi,Group Call,None
+1752,250646,Russia / Veliky Novgorod,Group Call,None
+1753,250647,Russia / DMR Technical Group,Group Call,None
+1754,250648,Russia / Belgorod,Group Call,None
+1755,250649,Russia / Shakhty,Group Call,None
+1756,250650,Russia / Voronezh,Group Call,None
+1757,250651,Russia / Tyumen,Group Call,None
+1758,250652,Russia / Ulan-Ude,Group Call,None
+1759,250653,Russia / Stupino,Group Call,None
+1760,250654,Russia / Shatura,Group Call,None
+1761,250655,Russia / Obninsk,Group Call,None
+1762,250656,Russia / Altai Region,Group Call,None
+1763,250657,Russia / Balabanovo,Group Call,None
+1764,250658,Russia / Izhevsk,Group Call,None
+1765,250659,Russia / Ryazan,Group Call,None
+1766,250660,Russia / local R2AWN,Group Call,None
+1767,250661,Russia / Liza Alert Resque Team,Group Call,None
+1768,250662,Russia / Hytera_ru,Group Call,None
+1769,250663,Russia / Zelenograd (Moscow),Group Call,None
+1770,250664,Russia / News Feed R2ARL,Group Call,None
+1771,250665,Russia / Ateptsevo,Group Call,None
+1772,250666,Russia / Serpukhov,Group Call,None
+1773,250667,Russia / Smolensk,Group Call,None
+1774,250668,Russia / Nalchik,Group Call,None
+1775,250669,Russia / RoIP,Group Call,None
+1776,250700,Russia / Klimovsk,Group Call,None
+1777,250707,Russia / Sevastopol,Group Call,None
+1778,250716,Russia / Almetevsk,Group Call,None
+1779,250775,Russia / Kaliningrad-2,Group Call,None
+1780,250777,Russia / Kaliningrad,Group Call,None
+1781,250800,WorldWideMobile,Group Call,None
+1782,250812,Russia / Saint Petersburg,Group Call,None
+1783,250813,Russia / SPBR7,Group Call,None
+1784,250888,Russia / Shumerlya,Group Call,None
+1785,250907,JOTA RU,Group Call,None
+1786,250916,Russia / local R4PEG,Group Call,None
+1787,250942,Russia / Kemerovo,Group Call,None
+1788,250980,Test Lab,Group Call,None
+1789,260014,Poland Tech,Group Call,None
+1790,260015,SP EmCom,Group Call,None
+1791,260019,Homebrew testing,Group Call,None
+1792,260041,DstarLinkXLX132G,Group Call,None
+1793,260042,WiresX Link,Group Call,None
+1794,260112,Szczecin,Group Call,None
+1795,260460,Elblag,Group Call,None
+1796,260947,Scout Radio,Group Call,None
+1797,262339,H32-Lehrte,Group Call,None
+1798,262810,Pegasus-Projekt,Group Call,None
+1799,262826,DM0QN,Group Call,None
+1800,262841,Region Ingolstadt,Group Call,None
+1801,262872,Amberg,Group Call,None
+1802,262876,Ostallgäu,Group Call,None
+1803,263112,HiOrg-Talk EmComm,Group Call,None
+1804,263113,(Un)Wetter Netz,Group Call,None
+1805,263301,Bahnfreunde,Group Call,None
+1806,263333,Twitterrunde,Group Call,None
+1807,263815,Funkerportal,Group Call,None
+1808,263907,JOTA DL,Group Call,None
+1809,264555,IG HamSpirit,Group Call,None
+1810,265112,Notfunk-Deutschland,Group Call,None
+1811,268112,EmComm PT,Group Call,None
+1812,268901,Oporto group,Group Call,None
+1813,268902,R. A. T. A.,Group Call,None
+1814,268903,ARAT Club,Group Call,None
+1815,268907,JOTA PT,Group Call,None
+1816,268911,PT Hotspot(1),Group Call,None
+1817,268912,PT DMR<>DSTAR,Group Call,None
+1818,268913,PT DMR<>C4FM PT,Group Call,None
+1819,268914,PT DMR<>CS5LART,Group Call,None
+1820,268915,PT Hotspot(2),Group Call,None
+1821,268916,C4FM BR,Group Call,None
+1822,272907,JOTA IRL,Group Call,None
+1823,283001,Armenia Global,Group Call,None
+1824,284359,XLX359B,Group Call,None
+1825,286112,AFET ACIL DURUM,Group Call,None
+1826,292112,San Marino Emergenza,Group Call,None
+1827,310997,Parrot,Group Call,None
+1828,330013,IslaComm DMR Rpts,Group Call,None
+1829,330911,Emergencia,Group Call,None
+1830,334911,EMCOMM Mexico,Group Call,None
+1831,704911,SER-CRAG,Group Call,None
+1832,714911,EMERGENCIA PMA,Group Call,None
+1833,724942,XLX-YSF 724,Group Call,None
+1834,730911,EMCOMM Chile,Group Call,None
+1835,732911,HK EMMCOMM,Group Call,None
+1836,734911,EMCOMM RNE Venezuela,Group Call,None
+1837,975366,9-PLDMO,Group Call,None
+1838,983477,9-TEHRS,Group Call,None
+1839,983872,9-TETRA,Group Call,None
+1840,2049881,XRF088 A,Group Call,None
+1841,2049882,XRF088 B,Group Call,None
+1842,2169112,Emergency Hungary,Group Call,None
+1843,2319112,Slovakia Skywarn,Group Call,None
+1844,2501917,Russia / GENTLE HAM'S,Group Call,None
+1845,2709112,LX EMCOMM,Group Call,None
