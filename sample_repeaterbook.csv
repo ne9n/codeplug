@@ -1,0 +1,4 @@
+name,frequency_tx,frequency_rx,offset,mode,location,state,latitude,longitude
+W5XYZ Repeater,146.52,146.52,0,FM,Denver,Colorado,39.7392,-104.9903
+N0ABC DMR,443.5,448.5,5,DMR,Denver,Colorado,39.7392,-104.9903
+K2XYZ Repeater,145.23,145.23,0,FM,Boulder,Colorado,40.0150,-105.2705

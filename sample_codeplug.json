@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "created": "2026-11-16T08:11:52.819321",
+    "tool": "RadioFoundry Code Plug Builder",
+    "radio_name": "RadioFoundry",
+    "dmr_id": 0
+  },
+  "channels": [
+    {
+      "number": 1,
+      "name": "K2XYZ Repeater",
+      "frequency_tx": 145.23,
+      "frequency_rx": 145.23,
+      "offset": 0.0,
+      "mode": "FM",
+      "power": "High",
+      "location": "Boulder",
+      "latitude": 40.015,
+      "longitude": -105.2705
+    },
+    {
+      "number": 2,
+      "name": "W5XYZ Repeater",
+      "frequency_tx": 146.52,
+      "frequency_rx": 146.52,
+      "offset": 0.0,
+      "mode": "FM",
+      "power": "High",
+      "location": "Denver",
+      "latitude": 39.7392,
+      "longitude": -104.9903
+    },
+    {
+      "number": 3,
+      "name": "Illinois FM",
+      "frequency_tx": 146.52,
+      "frequency_rx": 146.52,
+      "offset": 0.0,
+      "mode": "FM",
+      "power": "High",
+      "location": "Springfield",
+      "latitude": 39.7817,
+      "longitude": -89.6501
+    },
+    {
+      "number": 4,
+      "name": "Chicago DMR 1",
+      "frequency_tx": 443.0625,
+      "frequency_rx": 448.0625,
+      "offset": -5.0,
+      "mode": "DMR",
+      "power": "High",
+      "location": "Chicago",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "color_code": 1,
+      "timeslot": 1,
+      "contact": 1
+    },
+    {
+      "number": 5,
+      "name": "Chicago DMR 2",
+      "frequency_tx": 443.1375,
+      "frequency_rx": 448.1375,
+      "offset": -5.0,
+      "mode": "DMR",
+      "power": "High",
+      "location": "Chicago",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "color_code": 1,
+      "timeslot": 2,
+      "contact": 1
+    },
+    {
+      "number": 6,
+      "name": "N0ABC DMR",
+      "frequency_tx": 443.5,
+      "frequency_rx": 448.5,
+      "offset": 5.0,
+      "mode": "DMR",
+      "power": "High",
+      "location": "Denver",
+      "latitude": 39.7392,
+      "longitude": -104.9903,
+      "color_code": 1,
+      "timeslot": 1
+    }
+  ],
+  "zones": [
+    {
+      "name": "Colorado VHF",
+      "channels": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Illinois VHF",
+      "channels": [
+        3
+      ]
+    },
+    {
+      "name": "Illinois UHF",
+      "channels": [
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Colorado UHF",
+      "channels": [
+        6
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": 1,
+      "name": "TG 1",
+      "type": "Group"
+    },
+    {
+      "id": 2,
+      "name": "TG 2",
+      "type": "Group"
+    },
+    {
+      "id": 9,
+      "name": "TG 9",
+      "type": "Group"
+    },
+    {
+      "id": 10,
+      "name": "TG 10",
+      "type": "Group"
+    }
+  ]
+}
