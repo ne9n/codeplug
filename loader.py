@@ -91,15 +91,68 @@ def load_chicagoland_csv(filepath: str) -> List[Repeater]:
     return repeaters
 
 
-def load_csv_files(repeaterbook_path: str = None, chicagoland_path: str = None) -> Tuple[List[Repeater], List[Repeater]]:
+def load_fm38_csv(filepath: str) -> List[Repeater]:
+    """
+    Load FM38 (AllStar/IRLP) repeater CSV data.
+    
+    Expected columns: Output Freq, Input Freq, Offset, Uplink Tone, Downlink Tone, 
+                      Call, Location, County, State, Modes, Digital Access
+    """
+    df = pd.read_csv(filepath)
+    repeaters = []
+    
+    for _, row in df.iterrows():
+        try:
+            # Parse frequencies (they come as strings like "145.110000")
+            output_freq = float(row.get('Output Freq', 0))
+            input_freq = float(row.get('Input Freq', 0))
+            
+            # Determine offset direction and magnitude
+            offset = abs(output_freq - input_freq)
+            
+            # Parse mode string - could contain multiple modes like "FM AllStar"
+            modes_str = str(row.get('Modes', 'FM')).strip()
+            mode = 'FM'  # Default to FM
+            if 'DMR' in modes_str.upper():
+                mode = 'DMR'
+            elif 'D-STAR' in modes_str.upper():
+                mode = 'D-STAR'
+            elif 'FUSION' in modes_str.upper():
+                mode = 'FUSION'
+            
+            repeater = Repeater(
+                name=str(row.get('Call', 'FM38')).strip(),
+                frequency_tx=output_freq,
+                frequency_rx=input_freq,
+                offset=offset,
+                mode=mode,
+                location=str(row.get('Location', '')).strip(),
+                state=str(row.get('State', '')).strip(),
+                latitude=float(row.get('latitude', 0)) if 'latitude' in df.columns else 0,
+                longitude=float(row.get('longitude', 0)) if 'longitude' in df.columns else 0,
+                source='fm38',
+                notes=f"AllStar/IRLP - {modes_str}"
+            )
+            repeaters.append(repeater)
+        except Exception as e:
+            print(f"Warning: Skipped row in FM38 CSV: {e}")
+            continue
+    
+    print(f"Loaded {len(repeaters)} repeaters from FM38 CSV")
+    return repeaters
+
+
+def load_csv_files(repeaterbook_path: str = None, chicagoland_path: str = None, 
+                   fm38_path: str = None) -> Tuple[List[Repeater], List[Repeater], List[Repeater]]:
     """
     Load CSV files and return lists of repeaters.
     
     Returns:
-        (repeaterbook_repeaters, chicagoland_repeaters)
+        (repeaterbook_repeaters, chicagoland_repeaters, fm38_repeaters)
     """
     rb_repeaters = []
     cc_repeaters = []
+    fm38_repeaters = []
     
     if repeaterbook_path:
         rb_repeaters = load_repeaterbook_csv(repeaterbook_path)
@@ -107,4 +160,7 @@ def load_csv_files(repeaterbook_path: str = None, chicagoland_path: str = None) 
     if chicagoland_path:
         cc_repeaters = load_chicagoland_csv(chicagoland_path)
     
-    return rb_repeaters, cc_repeaters
+    if fm38_path:
+        fm38_repeaters = load_fm38_csv(fm38_path)
+    
+    return rb_repeaters, cc_repeaters, fm38_repeaters

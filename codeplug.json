@@ -1,0 +1,302 @@
+{
+  "channels": [
+    {
+      "number": 1,
+      "name": "W9CVA",
+      "rxfreq": 144.51,
+      "txfreq": 145.11,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 2,
+      "name": "WI9DX",
+      "rxfreq": 445.3,
+      "txfreq": 440.3,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 3,
+      "name": "N9GMT",
+      "rxfreq": 446.525,
+      "txfreq": 441.525,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 4,
+      "name": "W9UUM",
+      "rxfreq": 447.3,
+      "txfreq": 442.3,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 5,
+      "name": "N9GMT",
+      "rxfreq": 447.35,
+      "txfreq": 442.35,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 6,
+      "name": "W9MRA",
+      "rxfreq": 447.425,
+      "txfreq": 442.425,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 7,
+      "name": "KT0V",
+      "rxfreq": 447.55,
+      "txfreq": 442.55,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 8,
+      "name": "N9GMT",
+      "rxfreq": 447.6,
+      "txfreq": 442.6,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 9,
+      "name": "KA9VZD",
+      "rxfreq": 447.6,
+      "txfreq": 442.6,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 10,
+      "name": "W9FT",
+      "rxfreq": 447.625,
+      "txfreq": 442.625,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 11,
+      "name": "N9GMT",
+      "rxfreq": 447.7,
+      "txfreq": 442.7,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 12,
+      "name": "N9GMT",
+      "rxfreq": 447.8,
+      "txfreq": 442.8,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 13,
+      "name": "N9GMT",
+      "rxfreq": 448.0,
+      "txfreq": 443.0,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 14,
+      "name": "NX9S",
+      "rxfreq": 448.35,
+      "txfreq": 443.35,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 15,
+      "name": "K9MOT",
+      "rxfreq": 448.575,
+      "txfreq": 443.575,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 16,
+      "name": "AC9F",
+      "rxfreq": 448.6,
+      "txfreq": 443.6,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 17,
+      "name": "N9GMT",
+      "rxfreq": 448.625,
+      "txfreq": 443.625,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 18,
+      "name": "N9GMT",
+      "rxfreq": 448.625,
+      "txfreq": 443.625,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 19,
+      "name": "KD9UWG",
+      "rxfreq": 448.675,
+      "txfreq": 443.675,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 20,
+      "name": "N9GMT",
+      "rxfreq": 448.8,
+      "txfreq": 443.8,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 21,
+      "name": "W9BCC",
+      "rxfreq": 449.3,
+      "txfreq": 444.3,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 22,
+      "name": "W9CVA",
+      "rxfreq": 449.35,
+      "txfreq": 444.35,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 23,
+      "name": "N9GMT",
+      "rxfreq": 449.475,
+      "txfreq": 444.475,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 24,
+      "name": "N9GMT",
+      "rxfreq": 449.475,
+      "txfreq": 444.475,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 25,
+      "name": "N9GMT",
+      "rxfreq": 449.5,
+      "txfreq": 444.5,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 26,
+      "name": "KB9QJN",
+      "rxfreq": 449.575,
+      "txfreq": 444.575,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 27,
+      "name": "N9GMT",
+      "rxfreq": 449.6,
+      "txfreq": 444.6,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 28,
+      "name": "NI0K",
+      "rxfreq": 449.95,
+      "txfreq": 444.95,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    },
+    {
+      "number": 29,
+      "name": "N9GMT",
+      "rxfreq": 449.95,
+      "txfreq": 444.95,
+      "power": "High",
+      "scan": true,
+      "type": "FM"
+    }
+  ],
+  "zones": [
+    {
+      "name": "FM38 - AllStar/IRLP",
+      "channels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "contacts": []
+}

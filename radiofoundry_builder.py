@@ -36,6 +36,7 @@ Examples:
     
     parser.add_argument('--repeaterbook', help='RepeaterBook CSV export file')
     parser.add_argument('--chicagoland', help='Chicago Control Center CSV export file')
+    parser.add_argument('--fm38', help='FM38 (AllStar/IRLP) CSV export file')
     parser.add_argument('--output', default='codeplug.json', help='Output file path (default: codeplug.json)')
     parser.add_argument('--format', default='json', choices=['json', 'csv', 'qdmr'],
                        help='Output format (default: json)')
@@ -48,15 +49,15 @@ Examples:
     args = parser.parse_args()
     
     # Validate input
-    if not args.repeaterbook and not args.chicagoland:
-        parser.error("At least one of --repeaterbook or --chicagoland must be specified")
+    if not args.repeaterbook and not args.chicagoland and not args.fm38:
+        parser.error("At least one of --repeaterbook, --chicagoland, or --fm38 must be specified")
     
     if args.verbose:
         print("[*] Loading CSV files...")
     
     try:
         # Load CSV files
-        rb_repeaters, cc_repeaters = load_csv_files(args.repeaterbook, args.chicagoland)
+        rb_repeaters, cc_repeaters, fm38_repeaters = load_csv_files(args.repeaterbook, args.chicagoland, args.fm38)
         
         # Parse mode filter
         modes_filter = None
@@ -64,13 +65,13 @@ Examples:
             modes_filter = [m.strip() for m in args.modes.split(',')]
         
         if args.verbose:
-            print(f"[*] Loaded {len(rb_repeaters)} from RepeaterBook, {len(cc_repeaters)} from Chicago Control Center")
+            print(f"[*] Loaded {len(rb_repeaters)} from RepeaterBook, {len(cc_repeaters)} from Chicago Control Center, {len(fm38_repeaters)} from FM38")
         
         # Normalize and deduplicate
         if args.verbose:
             print("[*] Normalizing and deduplicating data...")
         
-        repeaters = normalize_all_data(rb_repeaters, cc_repeaters, args.region, modes_filter)
+        repeaters = normalize_all_data(rb_repeaters, cc_repeaters, fm38_repeaters, args.region, modes_filter)
         
         # Create settings
         settings = RadioSettings(name=args.radio_name, dmr_id=args.dmr_id)

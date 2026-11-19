@@ -1,6 +1,6 @@
 # RadioFoundry Code Plug Builder
 
-A simple command-line tool that converts repeater data from CSV exports (RepeaterBook and Chicago Control Center) into RadioFoundry-compatible code plug files.
+A simple command-line tool that converts repeater data from CSV exports (RepeaterBook, Chicago Control Center, and FM38/AllStar) into RadioFoundry-compatible code plug files.
 
 ## Quick Start
 
@@ -12,6 +12,7 @@ pip install -r requirements.txt
 python radiofoundry_builder.py \
   --repeaterbook repeaterbook.csv \
   --chicagoland chicagoland.csv \
+  --fm38 fm38.csv \
   --output codeplug.json
 ```
 
@@ -19,14 +20,15 @@ python radiofoundry_builder.py \
 
 ### Basic Command
 ```bash
-python radiofoundry_builder.py --repeaterbook rb.csv --chicagoland cc.csv --output codeplug.json
+python radiofoundry_builder.py --repeaterbook rb.csv --chicagoland cc.csv --fm38 fm38.csv --output codeplug.json
 ```
 
 ### Available Options
 
 ```
 --repeaterbook FILE     RepeaterBook CSV export file
---chicagoland FILE      Chicago Control Center CSV export file  
+--chicagoland FILE      Chicago Control Center CSV export file
+--fm38 FILE             FM38 (AllStar/IRLP) CSV export file
 --output FILE           Output file path (default: codeplug.json)
 --format FORMAT         Output format: json, csv, qdmr (default: json)
 --region REGION         Filter by region/state (e.g., Illinois)
@@ -38,21 +40,30 @@ python radiofoundry_builder.py --repeaterbook rb.csv --chicagoland cc.csv --outp
 
 ## Examples
 
-### Convert both sources to JSON code plug
+### Convert all three sources to JSON code plug
 ```bash
 python radiofoundry_builder.py \
   --repeaterbook repeaterbook.csv \
   --chicagoland chicagoland.csv \
+  --fm38 fm38.csv \
   --output my_codeplug.json
+```
+
+### Create FM38 (AllStar/IRLP) only code plug
+```bash
+python radiofoundry_builder.py \
+  --fm38 fm38.csv \
+  --output allstar_codeplug.json
 ```
 
 ### Filter by region and modes
 ```bash
 python radiofoundry_builder.py \
   --repeaterbook rb.csv \
-  --region Illinois \
-  --modes DMR,FM \
-  --output chicago.json
+  --fm38 fm38.csv \
+  --region Wisconsin \
+  --modes FM \
+  --output wisconsin_fm.json
 ```
 
 ### Export to CSV for review/editing
@@ -68,6 +79,7 @@ python radiofoundry_builder.py \
 python radiofoundry_builder.py \
   --repeaterbook rb.csv \
   --chicagoland cc.csv \
+  --fm38 fm38.csv \
   --output codeplug.json \
   --radio-name "My Repeaters" \
   --dmr-id 1234567 \
@@ -116,6 +128,29 @@ Chicago DMR 1,443.0625,448.0625,DMR,Chicago,IL,41.8781,-87.6298,1,1,"1,2,9,10"
 Chicago DMR 2,443.1375,448.1375,DMR,Chicago,IL,41.8781,-87.6298,1,2,"1,2,9,10"
 ```
 
+### FM38 (AllStar/IRLP) CSV Requirements
+Expected columns:
+- `Output Freq` - Transmit frequency in MHz (repeater output/your input)
+- `Input Freq` - Receive frequency in MHz (repeater input/your output)
+- `Offset` - Frequency offset (optional, calculated if missing)
+- `Uplink Tone` - CTCSS tone frequency for transmission
+- `Downlink Tone` - CTCSS tone frequency for reception
+- `Call` - Repeater callsign/name
+- `Location` - City/location name
+- `County` - County name (optional)
+- `State` - State/province abbreviation
+- `Modes` - Supported modes (FM, AllStar, EchoLink, etc.)
+- `Digital Access` - Digital access info (optional)
+
+**Example:**
+```csv
+Output Freq,Input Freq,Offset,Uplink Tone,Downlink Tone,Call,Location,County,State,Modes,Digital Access
+145.110000,144.51000,-,110.9,110.9,W9CVA,Meteor,Sawyer,Wisconsin,FM AllStar,
+440.300000,445.30000,+,123.0,123.0,WI9DX,Washington Island,Door,Wisconsin,FM AllStar,
+```
+
+**Note:** FM38 repeaters are automatically organized into their own group/zone in the code plug output for easy access.
+
 ## Output Formats
 
 ### JSON (Default)
@@ -132,6 +167,8 @@ Generates a structured JSON code plug with channels organized into zones. This i
 }
 ```
 
+FM38 repeaters appear in a dedicated zone named "FM38 - AllStar/IRLP" for easy access.
+
 ### CSV
 Exports repeater data as CSV with channel numbers, frequencies, DMR settings, and location info. Useful for review and editing before final import.
 
@@ -140,19 +177,20 @@ Generates output in qdmr-compatible format for use with qdmr-based tools.
 
 ## Features
 
-- **Automatic Deduplication** - Merges duplicate repeaters from both sources
+- **Automatic Deduplication** - Merges duplicate repeaters from all sources
 - **Data Enrichment** - Combines data from multiple sources (e.g., DMR info from Chicago CC + frequencies from RepeaterBook)
-- **Zone Organization** - Automatically organizes channels into zones by state and frequency band (VHF/UHF)
+- **Zone Organization** - Automatically organizes channels into zones by state/frequency band, with FM38 in its own group
 - **Filtering** - Filter by region/state and mode
 - **Multiple Formats** - Export to JSON, CSV, or qdmr format
 - **Easy Integration** - Simple CLI interface, no GUI required
+- **AllStar/IRLP Support** - Dedicated support for FM38 repeaters
 
 ## How It Works
 
-1. **Load** - Reads repeater data from CSV files
-2. **Normalize** - Converts both sources to unified format
+1. **Load** - Reads repeater data from CSV files (all sources)
+2. **Normalize** - Converts all sources to unified format
 3. **Deduplicate** - Merges duplicate repeaters, preferring records with more information
-4. **Organize** - Groups channels into zones by region and frequency band
+4. **Organize** - Groups channels into zones by region, frequency band, and source
 5. **Export** - Generates code plug in selected format
 
 ## Deduplication Logic
@@ -162,6 +200,8 @@ When the tool finds repeaters with the same frequency and location from both sou
 - Merges fields from both records
 - Notes the combined sources in the output
 - Keeps the longer/better name
+
+FM38 repeaters are matched with other sources where frequency and location align, allowing for data enrichment.
 
 ## Customization
 
@@ -176,7 +216,7 @@ You can customize the generated code plug by:
 ```
 radiofoundry-builder/
 ├── radiofoundry_builder.py    # Main CLI entry point
-├── loader.py                   # CSV loading functions
+├── loader.py                   # CSV loading functions (includes FM38)
 ├── normalizer.py              # Data normalization & deduplication
 ├── exporter.py                # Code plug export functions
 ├── models.py                  # Data models
@@ -240,3 +280,4 @@ MIT License - See LICENSE file (or use standard MIT if not specified)
 - [RadioFoundry GitHub](https://github.com/RadioFoundry/RadioFoundry)
 - [RepeaterBook](https://www.repeaterbook.com)
 - [Chicago Control Center](https://chicagoland-cc.net)
+- [AllStar Network](http://allstarlink.org/)

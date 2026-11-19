@@ -40,19 +40,23 @@ class RadioFoundryExporter:
             )
     
     def _organize_zones(self):
-        """Organize repeaters into zones by state/frequency band"""
+        """Organize repeaters into zones by source/state/frequency band"""
         self.zones.clear()
         
         for idx, repeater in enumerate(self.repeaters, 1):
-            # Zone name: State + Band
-            if repeater.frequency_tx < 174:
-                band = "VHF"
-            elif repeater.frequency_tx < 400:
-                band = "220"
+            # Create separate zone for FM38 repeaters
+            if repeater.source == 'fm38':
+                zone_name = "FM38 - AllStar/IRLP"
             else:
-                band = "UHF"
-            
-            zone_name = f"{repeater.state} {band}".strip()
+                # Zone name: State + Band for other repeaters
+                if repeater.frequency_tx < 174:
+                    band = "VHF"
+                elif repeater.frequency_tx < 400:
+                    band = "220"
+                else:
+                    band = "UHF"
+                
+                zone_name = f"{repeater.state} {band}".strip()
             
             if zone_name not in self.zones:
                 self.zones[zone_name] = Zone(name=zone_name)

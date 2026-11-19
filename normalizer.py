@@ -72,15 +72,18 @@ def filter_by_modes(repeaters: List[Repeater], modes: List[str]) -> List[Repeate
 
 
 def normalize_all_data(rb_repeaters: List[Repeater], cc_repeaters: List[Repeater],
+                       fm38_repeaters: List[Repeater] = None,
                        region: str = None, modes: List[str] = None) -> List[Repeater]:
     """
-    Normalize and merge data from both sources.
+    Normalize and merge data from all sources.
     
     Returns:
         Merged and deduplicated list of repeaters
     """
-    # Combine both sources
+    # Combine all sources
     all_repeaters = rb_repeaters + cc_repeaters
+    if fm38_repeaters:
+        all_repeaters.extend(fm38_repeaters)
     
     # Apply filters
     if region:
