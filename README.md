@@ -91,9 +91,9 @@ python radiofoundry_builder.py \
 ### RepeaterBook CSV Requirements
 Expected columns:
 - `name` - Repeater name/callsign
-- `frequency_tx` - Transmit frequency in MHz
-- `frequency_rx` - Receive frequency in MHz
-- `offset` - Tx-Rx offset in MHz (optional, calculated if missing)
+- `frequency_tx` - Radio transmit frequency in MHz (repeater input)
+- `frequency_rx` - Radio receive frequency in MHz (repeater output)
+- `offset` - Signed radio Tx-Rx offset in MHz (optional, calculated if missing)
 - `mode` - Mode (FM, DMR, D-STAR, Fusion, NXDN, P25, M17, etc.)
 - `location` - City/location name
 - `state` - State/province abbreviation
@@ -104,14 +104,14 @@ Expected columns:
 ```csv
 name,frequency_tx,frequency_rx,offset,mode,location,state,latitude,longitude
 W5XYZ Repeater,146.52,146.52,0,FM,Denver,CO,39.7392,-104.9903
-N0ABC DMR,443.5625,448.5625,5,DMR,Denver,CO,39.7392,-104.9903
+N0ABC DMR,448.5625,443.5625,5,DMR,Denver,CO,39.7392,-104.9903
 ```
 
 ### Chicago Control Center CSV Requirements
 Expected columns:
 - `name` - Repeater name/callsign
-- `frequency_tx` - Transmit frequency in MHz
-- `frequency_rx` - Receive frequency in MHz
+- `frequency_tx` - Radio transmit frequency in MHz (repeater input)
+- `frequency_rx` - Radio receive frequency in MHz (repeater output)
 - `mode` - Mode (usually DMR for this source)
 - `location` - City/location name
 - `state` - State/province abbreviation
@@ -124,14 +124,14 @@ Expected columns:
 **Example:**
 ```csv
 name,frequency_tx,frequency_rx,mode,location,state,latitude,longitude,dmr_color_code,dmr_timeslot,dmr_talk_groups
-Chicago DMR 1,443.0625,448.0625,DMR,Chicago,IL,41.8781,-87.6298,1,1,"1,2,9,10"
-Chicago DMR 2,443.1375,448.1375,DMR,Chicago,IL,41.8781,-87.6298,1,2,"1,2,9,10"
+Chicago DMR 1,448.0625,443.0625,DMR,Chicago,IL,41.8781,-87.6298,1,1,"1,2,9,10"
+Chicago DMR 2,448.1375,443.1375,DMR,Chicago,IL,41.8781,-87.6298,1,2,"1,2,9,10"
 ```
 
 ### FM38 (AllStar/IRLP) CSV Requirements
 Expected columns:
-- `Output Freq` - Transmit frequency in MHz (repeater output/your input)
-- `Input Freq` - Receive frequency in MHz (repeater input/your output)
+- `Output Freq` - Repeater transmit frequency in MHz (your radio's receive frequency)
+- `Input Freq` - Repeater receive frequency in MHz (your radio's transmit frequency)
 - `Offset` - Frequency offset (optional, calculated if missing)
 - `Uplink Tone` - CTCSS tone frequency for transmission
 - `Downlink Tone` - CTCSS tone frequency for reception

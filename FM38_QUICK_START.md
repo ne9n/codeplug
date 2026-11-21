@@ -66,8 +66,9 @@ When you use the FM38 file, your code plug will have:
     {
       "number": 1,
       "name": "W9CVA",
-      "frequency_tx": 145.11,
-      "frequency_rx": 144.51,
+      "frequency_tx": 144.51,
+      "frequency_rx": 145.11,
+      "offset": -0.6,
       "mode": "FM"
     },
     ...

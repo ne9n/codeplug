@@ -79,8 +79,8 @@ radiofoundry-builder/
 @dataclass
 class Repeater:
     name: str
-    frequency_tx: float          # MHz
-    frequency_rx: float          # MHz
+    frequency_tx: float          # Radio transmit MHz (repeater input)
+    frequency_rx: float          # Radio receive MHz (repeater output)
     offset: float                # MHz
     mode: str                    # FM, DMR, etc.
     location: str

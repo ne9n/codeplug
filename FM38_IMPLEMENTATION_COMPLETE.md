@@ -206,8 +206,9 @@ python radiofoundry_builder.py \
     {
       "number": 8,
       "name": "W9CVA",
-      "frequency_tx": 145.11,
-      "frequency_rx": 144.51,
+      "frequency_tx": 144.51,
+      "frequency_rx": 145.11,
+      "offset": -0.6,
       "offset": 0.6,
       "mode": "FM",
       "power": "High",

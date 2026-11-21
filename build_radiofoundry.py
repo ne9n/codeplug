@@ -26,8 +26,8 @@ print(f"Highest DM32 channel number: {max_channel}")
 fm38_channels = []
 for idx, repeater in enumerate(fm38_data, start=max_channel + 1):
     # Parse the FM38 data
-    tx_freq = float(repeater['Output Freq'])
-    rx_freq = float(repeater['Input Freq'])
+    repeater_output_freq = float(repeater['Output Freq'])
+    repeater_input_freq = float(repeater['Input Freq'])
     call = repeater['Call']
     location = repeater['Location'].strip('"')
     uplink = repeater['Uplink Tone']
@@ -38,8 +38,8 @@ for idx, repeater in enumerate(fm38_data, start=max_channel + 1):
         'Number': str(idx),
         'Name': call,
         'Mode': 'FM',
-        'RX Frequency (MHz)': str(rx_freq),
-        'TX Frequency (MHz)': str(tx_freq),
+        'RX Frequency (MHz)': str(repeater_output_freq),
+        'TX Frequency (MHz)': str(repeater_input_freq),
         'Power': 'High',
         'Timeout (s)': '0',
         'Bandwidth (kHz)': '25',

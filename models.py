@@ -9,9 +9,9 @@ from typing import List, Optional
 class Repeater:
     """Unified repeater data model"""
     name: str
-    frequency_tx: float  # MHz
-    frequency_rx: float  # MHz
-    offset: float  # MHz (tx - rx)
+    frequency_tx: float  # Radio transmit frequency in MHz (repeater input)
+    frequency_rx: float  # Radio receive frequency in MHz (repeater output)
+    offset: float  # MHz (radio tx - radio rx)
     mode: str  # FM, DMR, D-STAR, Fusion, etc.
     location: str
     state: str

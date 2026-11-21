@@ -201,8 +201,8 @@ The tool automatically detects the mode from the FM38 data and creates appropria
 {
   "number": 42,
   "name": "W9CVA",
-  "frequency_tx": 145.11,
-  "frequency_rx": 144.51,
+  "frequency_tx": 144.51,
+  "frequency_rx": 145.11,
   "mode": "FM",
   "location": "Meteor",
   "power": "High"

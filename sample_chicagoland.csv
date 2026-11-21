@@ -1,4 +1,4 @@
 name,frequency_tx,frequency_rx,mode,location,state,latitude,longitude,dmr_color_code,dmr_timeslot,dmr_talk_groups
-Chicago DMR 1,443.0625,448.0625,DMR,Chicago,Illinois,41.8781,-87.6298,1,1,"1,2,9,10"
-Chicago DMR 2,443.1375,448.1375,DMR,Chicago,Illinois,41.8781,-87.6298,1,2,"1,2,9,10"
+Chicago DMR 1,448.0625,443.0625,DMR,Chicago,Illinois,41.8781,-87.6298,1,1,"1,2,9,10"
+Chicago DMR 2,448.1375,443.1375,DMR,Chicago,Illinois,41.8781,-87.6298,1,2,"1,2,9,10"
 Illinois FM,146.52,146.52,FM,Springfield,Illinois,39.7817,-89.6501,,,

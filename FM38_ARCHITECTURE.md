@@ -80,8 +80,8 @@ radiofoundry_builder.py (Main Entry Point)
 FM38 CSV Input
 └─ load_fm38_csv()
    ├─ Parse columns:
-   │  ├─ Output Freq → frequency_tx
-   │  ├─ Input Freq → frequency_rx
+   │  ├─ Output Freq → frequency_rx (radio receives repeater output)
+   │  ├─ Input Freq → frequency_tx (radio transmits to repeater input)
    │  ├─ Call → name
    │  ├─ Location → location
    │  ├─ State → state
@@ -127,9 +127,9 @@ Result: Organized zones with FM38 separate
 ```
 Repeater (from models.py)
 ├─ name: str           ← From 'Call' column
-├─ frequency_tx: float ← From 'Output Freq' column
-├─ frequency_rx: float ← From 'Input Freq' column
-├─ offset: float       ← Calculated: |tx - rx|
+├─ frequency_tx: float ← From 'Input Freq' column (repeater input)
+├─ frequency_rx: float ← From 'Output Freq' column (repeater output)
+├─ offset: float       ← Calculated: frequency_tx - frequency_rx
 ├─ mode: str           ← Detected from 'Modes'
 ├─ location: str       ← From 'Location' column
 ├─ state: str          ← From 'State' column
@@ -178,9 +178,9 @@ Repeater (from models.py)
     {
       "number": 10,
       "name": "W9CVA",
-      "frequency_tx": 145.11,
-      "frequency_rx": 144.51,
-      "offset": 0.6,
+      "frequency_tx": 144.51,
+      "frequency_rx": 145.11,
+      "offset": -0.6,
       "mode": "FM",
       "location": "Meteor",
       "latitude": 0,
@@ -242,14 +242,14 @@ Result: FM38 can be merged with other sources
 
 ```
 Input 1 (RepeaterBook):
-  Repeater("W9CVA", tx=145.11, rx=144.51, loc="Meteor", source="rb")
+Repeater("W9CVA", tx=144.51, rx=145.11, loc="Meteor", source="rb")
   
 Input 2 (FM38):
-  Repeater("W9CVA", tx=145.11, rx=144.51, loc="Meteor", 
+Repeater("W9CVA", tx=144.51, rx=145.11, loc="Meteor",
            source="fm38", notes="FM AllStar")
 
 Merge Process:
-  1. Find duplicate: (145.11, "Meteor")
+  1. Find duplicate: (144.51, "Meteor")
   2. Compare info count (both low)
   3. Combine: source = "rb+fm38"
   4. Add FM38 note: "AllStar/IRLP - FM AllStar"

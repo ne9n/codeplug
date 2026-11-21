@@ -98,8 +98,8 @@ python radiofoundry_builder.py \
 ### FM38 CSV Columns
 | Column | Required | Description | Example |
 |--------|----------|-------------|---------|
-| Output Freq | Yes | Transmit frequency (repeater output) | 145.110000 |
-| Input Freq | Yes | Receive frequency (repeater input) | 144.51000 |
+| Output Freq | Yes | Repeater transmit frequency (radio RX) | 145.110000 |
+| Input Freq | Yes | Repeater receive frequency (radio TX) | 144.51000 |
 | Offset | No | Frequency offset direction/amount | - or + |
 | Uplink Tone | Yes | CTCSS tone for transmission | 110.9 |
 | Downlink Tone | Yes | CTCSS tone for reception | 110.9 |

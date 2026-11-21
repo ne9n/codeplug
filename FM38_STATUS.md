@@ -105,15 +105,15 @@ This makes FM38 repeaters easy to find and manage separately from other sources.
 ## FM38 CSV Format
 
 **Required columns:**
-- Output Freq (transmit frequency)
-- Input Freq (receive frequency)
+- Output Freq (repeater transmit; radio receive)
+- Input Freq (repeater receive; radio transmit)
 - Call (repeater name)
 - Location (city/location)
 - State (state abbreviation)
 - Modes (FM, AllStar, EchoLink, etc.)
 - Plus optional: Offset, Uplink Tone, Downlink Tone, County, Digital Access
 
-**Example:**
+**Example (frequencies are from the repeater's perspective):**
 ```csv
 Output Freq,Input Freq,Offset,Uplink Tone,Downlink Tone,Call,Location,County,State,Modes,Digital Access
 145.110000,144.51000,-,110.9,110.9,W9CVA,Meteor,Sawyer,Wisconsin,FM AllStar,

@@ -95,7 +95,9 @@ def load_fm38_csv(filepath: str) -> List[Repeater]:
     """
     Load FM38 (AllStar/IRLP) repeater CSV data.
     
-    Expected columns: Output Freq, Input Freq, Offset, Uplink Tone, Downlink Tone, 
+    Output Freq is the repeater's transmit frequency (radio RX); Input Freq is
+    the repeater's receive frequency (radio TX).
+    Expected columns: Output Freq, Input Freq, Offset, Uplink Tone, Downlink Tone,
                       Call, Location, County, State, Modes, Digital Access
     """
     df = pd.read_csv(filepath)
@@ -103,12 +105,10 @@ def load_fm38_csv(filepath: str) -> List[Repeater]:
     
     for _, row in df.iterrows():
         try:
-            # Parse frequencies (they come as strings like "145.110000")
-            output_freq = float(row.get('Output Freq', 0))
-            input_freq = float(row.get('Input Freq', 0))
-            
-            # Determine offset direction and magnitude
-            offset = abs(output_freq - input_freq)
+            # FM38 frequencies are named from the repeater's perspective.
+            repeater_output = float(row.get('Output Freq', 0))
+            repeater_input = float(row.get('Input Freq', 0))
+            offset = repeater_input - repeater_output
             
             # Parse mode string - could contain multiple modes like "FM AllStar"
             modes_str = str(row.get('Modes', 'FM')).strip()
@@ -122,8 +122,8 @@ def load_fm38_csv(filepath: str) -> List[Repeater]:
             
             repeater = Repeater(
                 name=str(row.get('Call', 'FM38')).strip(),
-                frequency_tx=output_freq,
-                frequency_rx=input_freq,
+                frequency_tx=repeater_input,
+                frequency_rx=repeater_output,
                 offset=offset,
                 mode=mode,
                 location=str(row.get('Location', '')).strip(),
