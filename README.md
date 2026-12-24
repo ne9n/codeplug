@@ -2,6 +2,69 @@
 
 A simple command-line tool that converts repeater data from CSV exports (RepeaterBook, Chicago Control Center, and FM38/AllStar) into RadioFoundry-compatible code plug files.
 
+## Included hotspot zones
+
+The `radiofoundry_codeplug_*.csv` files in this repository contain these manually
+assembled DMR hotspot zones:
+
+| Zone | Channels | Hotspot RX/TX | Color code | Timeslot |
+| --- | ---: | --- | ---: | ---: |
+| BM Midews | 49 | 438.800 MHz simplex | 1 | 2 |
+| BM net | 65 | 438.800 MHz simplex | 1 | 2 |
+| AmComm | 66 | 434.550 MHz simplex | 1 | 2 |
+
+- **BM Midews** contains Wisconsin, Illinois, Michigan, and Iowa talkgroups
+  from the local BrandMeister list, US TAC 310-319, worldwide TAC 901-903,
+  and the state TACs. `BM Parrot` is a private call to 310997.
+- **BM net** contains unique BrandMeister talkgroup IDs selected from the
+  [DVNets DMR directory](https://dvnets.com/modes/dmr). Multiple nets can
+  share one talkgroup and channel. Entries explicitly excluding BrandMeister
+  were omitted.
+- **AmComm** copies the BM Midews group-call IDs and adds identifiable DMR
+  talkgroups from the [AmComm net schedule](https://amcomm.network/net_schedules),
+  including 31551, 31665, 470, and 320. `AC Echo 9990` is an AmComm group
+  call; the BrandMeister private parrot is not copied. The schedule did not
+  specify a talkgroup for DMR for Dummies.
+
+These are snapshots, not live subscriptions. Talkgroup IDs can identify
+different groups on different networks, and some copied IDs are not listed
+in the AmComm directory (including schedule entry 4338). Check current network
+listings and net schedules before use. Channels are labeled by network and ID;
+consult the directories for net names and times.
+
+Use the current channels, zones, and contacts CSVs together with the existing
+APRS, DTMF contacts, and RX group list CSVs when preparing the codeplug for
+import. The `radiofoundry_codeplug_complete_2026-12-24.zip` archive contains
+the current six CSVs; earlier archives do not include these updates. Rebuild
+the archive after changing the CSVs. Set your own DMR ID and configure each
+hotspot for its corresponding network, frequency, color code, and timeslot.
+The hotspot channels have blank
+per-channel DMR ID and RX group list fields; verify your radio's receive and
+ID settings. Confirm frequencies are permitted and appropriate for your
+location before transmitting.
+
+**Important:** These zones are manual edits to the CSVs, not output of the
+CLI builder. Running `build_radiofoundry.py` overwrites the channels, zones,
+and contacts files and removes the hotspot additions. Back up the current
+CSVs before regenerating. The JSON/CSV exports described below also do not
+automatically include these manually added zones.
+
+### ChicagoLand RF repeater talkgroups
+
+Wisconsin and Illinois repeater zones are split into `Wisconsin Analog`,
+`Wisconsin Digital`, `Illinois Analog`, and `Illinois Digital`. Analog zones
+contain FM channels, while digital zones contain DMR channels, regardless of
+band. The separate FM38 repeater zone remains available.
+
+The existing ChicagoLand RF DMR channels use each repeater's statewide group
+on timeslot 1: Illinois 3117, Wisconsin 3155, Michigan 3126, Florida 3112,
+or Texas 3148. Timeslot 2 uses Midwest Regional 3169. These assignments follow
+the [ChicagoLand talkgroup list](https://chicagoland-cc.net/?page_id=51);
+they are not the hotspot network assignments above. Individual repeater
+owners decide which talkgroups are enabled, so confirm availability with the
+repeater owner before use. Regenerating with `build_radiofoundry.py` also
+overwrites these RF channel and receive-group edits.
+
 ## Quick Start
 
 ```bash

@@ -9,6 +9,11 @@ This tool converts repeater frequency data from multiple sources:
 
 ...and combines them into a single RadioFoundry-compatible code plug file that you can use with your radio.
 
+For the already assembled hotspot CSVs, see
+[Included hotspot zones](README.md#included-hotspot-zones) in the README.
+Those manual zones are separate from the builder output described below;
+regenerating the CSVs with `build_radiofoundry.py` overwrites them.
+
 ## Why Use This Tool?
 
 - ✅ **Merge multiple sources** - Combine RepeaterBook, Chicago Control Center, and FM38 data
