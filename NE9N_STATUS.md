@@ -58,9 +58,9 @@ The FM38 (AllStar/IRLP repeater network) file has been successfully added to the
 - ✅ GETTING_STARTED.md - Added FM38 quick start guide
 
 **Created:**
-- ✅ FM38_INTEGRATION_SUMMARY.md - Technical documentation
-- ✅ FM38_QUICK_START.md - Quick reference card
-- ✅ FM38_IMPLEMENTATION_COMPLETE.md - Implementation details
+- ✅ NE9N_INTEGRATION_SUMMARY.md - Technical documentation
+- ✅ NE9N_QUICK_START.md - Quick reference card
+- ✅ NE9N_IMPLEMENTATION_COMPLETE.md - Implementation details
 
 ## Usage
 
@@ -163,9 +163,9 @@ Output Freq,Input Freq,Offset,Uplink Tone,Downlink Tone,Call,Location,County,Sta
 
 ## Documentation Files
 
-1. **FM38_INTEGRATION_SUMMARY.md** - Technical details
-2. **FM38_QUICK_START.md** - Quick reference
-3. **FM38_IMPLEMENTATION_COMPLETE.md** - Full implementation notes
+1. **NE9N_INTEGRATION_SUMMARY.md** - Technical details
+2. **NE9N_QUICK_START.md** - Quick reference
+3. **NE9N_IMPLEMENTATION_COMPLETE.md** - Full implementation notes
 
 ## Next Steps
 
@@ -187,10 +187,10 @@ Output Freq,Input Freq,Offset,Uplink Tone,Downlink Tone,Call,Location,County,Sta
 ## Support
 
 For detailed information, see:
-- **FM38_QUICK_START.md** - Quick reference card
+- **NE9N_QUICK_START.md** - Quick reference card
 - **README.md** - Full feature documentation
 - **GETTING_STARTED.md** - Comprehensive user guide
-- **FM38_INTEGRATION_SUMMARY.md** - Technical details
+- **NE9N_INTEGRATION_SUMMARY.md** - Technical details
 
 ---
 

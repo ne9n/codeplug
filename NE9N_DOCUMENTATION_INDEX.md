@@ -9,31 +9,31 @@ The FM38 (AllStar/IRLP repeater network) has been successfully integrated into t
 ## 📖 Documentation by Use Case
 
 ### I want to get started quickly
-→ Read **[FM38_QUICK_START.md](FM38_QUICK_START.md)**
+→ Read **[NE9N_QUICK_START.md](NE9N_QUICK_START.md)**
 - Quick commands
 - Expected output
 - Troubleshooting
 
 ### I want to understand what changed
-→ Read **[FM38_STATUS.md](FM38_STATUS.md)**
+→ Read **[NE9N_STATUS.md](NE9N_STATUS.md)**
 - Summary of changes
 - Files modified
 - Usage examples
 
 ### I want detailed technical information
-→ Read **[FM38_INTEGRATION_SUMMARY.md](FM38_INTEGRATION_SUMMARY.md)**
+→ Read **[NE9N_INTEGRATION_SUMMARY.md](NE9N_INTEGRATION_SUMMARY.md)**
 - Complete implementation details
 - CSV format specifications
 - Technical notes
 
 ### I want to understand the architecture
-→ Read **[FM38_ARCHITECTURE.md](FM38_ARCHITECTURE.md)**
+→ Read **[NE9N_ARCHITECTURE.md](NE9N_ARCHITECTURE.md)**
 - Data flow diagrams
 - Class hierarchies
 - Zone organization logic
 
 ### I want complete implementation details
-→ Read **[FM38_IMPLEMENTATION_COMPLETE.md](FM38_IMPLEMENTATION_COMPLETE.md)**
+→ Read **[NE9N_IMPLEMENTATION_COMPLETE.md](NE9N_IMPLEMENTATION_COMPLETE.md)**
 - Full technical overview
 - Usage examples
 - Integration details
@@ -87,12 +87,12 @@ Other repeaters → "{State} {Band}" zones
 - **GETTING_STARTED.md** - User guide with FM38 quickstart
 
 ### New Files (5)
-- **FM38_STATUS.md** - Implementation status summary
-- **FM38_QUICK_START.md** - Quick reference card
-- **FM38_INTEGRATION_SUMMARY.md** - Technical details
-- **FM38_ARCHITECTURE.md** - Architecture and data flow diagrams
-- **FM38_IMPLEMENTATION_COMPLETE.md** - Full implementation notes
-- **FM38_DOCUMENTATION_INDEX.md** - This file
+- **NE9N_STATUS.md** - Implementation status summary
+- **NE9N_QUICK_START.md** - Quick reference card
+- **NE9N_INTEGRATION_SUMMARY.md** - Technical details
+- **NE9N_ARCHITECTURE.md** - Architecture and data flow diagrams
+- **NE9N_IMPLEMENTATION_COMPLETE.md** - Full implementation notes
+- **NE9N_DOCUMENTATION_INDEX.md** - This file
 
 ---
 
@@ -209,15 +209,15 @@ Location,County,State,Modes,Digital Access
 ## 🎓 Learning Path
 
 ### For Users
-1. Start with [FM38_QUICK_START.md](FM38_QUICK_START.md)
+1. Start with [NE9N_QUICK_START.md](NE9N_QUICK_START.md)
 2. Try basic command: `python radiofoundry_builder.py --fm38 fm38.csv --output test.json`
 3. Read [README.md](README.md) for more options
 4. Check [GETTING_STARTED.md](GETTING_STARTED.md) for detailed guide
 
 ### For Developers
-1. Read [FM38_INTEGRATION_SUMMARY.md](FM38_INTEGRATION_SUMMARY.md) for technical details
-2. Review [FM38_ARCHITECTURE.md](FM38_ARCHITECTURE.md) for system design
-3. Check [FM38_IMPLEMENTATION_COMPLETE.md](FM38_IMPLEMENTATION_COMPLETE.md) for full notes
+1. Read [NE9N_INTEGRATION_SUMMARY.md](NE9N_INTEGRATION_SUMMARY.md) for technical details
+2. Review [NE9N_ARCHITECTURE.md](NE9N_ARCHITECTURE.md) for system design
+3. Check [NE9N_IMPLEMENTATION_COMPLETE.md](NE9N_IMPLEMENTATION_COMPLETE.md) for full notes
 4. Inspect the modified files:
    - [loader.py](loader.py)
    - [radiofoundry_builder.py](radiofoundry_builder.py)
@@ -265,7 +265,7 @@ For more troubleshooting, see [README.md](README.md) or [GETTING_STARTED.md](GET
 For questions or issues:
 1. Check the relevant documentation file above
 2. Review the troubleshooting section
-3. Check [FM38_QUICK_START.md](FM38_QUICK_START.md) for common commands
+3. Check [NE9N_QUICK_START.md](NE9N_QUICK_START.md) for common commands
 
 ---
 

@@ -139,7 +139,7 @@ All changes have been tested and verified:
 For detailed information, see:
 - **README.md** - Full feature documentation
 - **GETTING_STARTED.md** - Comprehensive guide
-- **FM38_INTEGRATION_SUMMARY.md** - Technical details
+- **NE9N_INTEGRATION_SUMMARY.md** - Technical details
 
 ---
 

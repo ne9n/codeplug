@@ -66,14 +66,14 @@ The FM38 (AllStar/IRLP repeater network) has been successfully integrated into t
 - Added FM38-specific troubleshooting tips
 - Added resource links for AllStar and EchoLink
 
-#### New: FM38_INTEGRATION_SUMMARY.md
+#### New: NE9N_INTEGRATION_SUMMARY.md
 - Detailed technical overview of changes
 - Implementation notes and logic
 - Complete CSV format reference with table
 - Testing validation results
 - File-by-file breakdown of changes
 
-#### New: FM38_QUICK_START.md
+#### New: NE9N_QUICK_START.md
 - Quick reference card
 - Command examples
 - Expected output structure
@@ -232,9 +232,9 @@ python radiofoundry_builder.py \
 ### Documentation Files (New/Updated)
 - **README.md** - Updated with FM38 information
 - **GETTING_STARTED.md** - Updated with FM38 guide
-- **FM38_INTEGRATION_SUMMARY.md** - New technical documentation
-- **FM38_QUICK_START.md** - New quick reference
-- **FM38_IMPLEMENTATION_COMPLETE.md** - This file
+- **NE9N_INTEGRATION_SUMMARY.md** - New technical documentation
+- **NE9N_QUICK_START.md** - New quick reference
+- **NE9N_IMPLEMENTATION_COMPLETE.md** - This file
 
 ### Sample Data
 - **fm38.csv** - Existing FM38 sample data (now fully integrated)
@@ -269,7 +269,7 @@ python radiofoundry_builder.py \
 ### Documentation
 - [README.md](README.md) - Full feature documentation
 - [GETTING_STARTED.md](GETTING_STARTED.md) - Comprehensive user guide
-- [FM38_QUICK_START.md](FM38_QUICK_START.md) - Quick reference card
+- [NE9N_QUICK_START.md](NE9N_QUICK_START.md) - Quick reference card
 
 ### External Resources
 - [RadioFoundry](https://radiofoundry.org) - Code plug tool
